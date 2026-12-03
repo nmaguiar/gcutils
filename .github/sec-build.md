@@ -543,8 +543,8 @@
 │                        │     │                          cosystem%3Ago 
 │                        │     ├ Fingerprint     : sha256:6651f5edcfde04cf175edc13d56da809459321ac07c0ffc1d7d02
 │                        │     │                   b5f675fed9a 
-│                        │     ├ Title           : OpenFGA: Request timeouts can cause OpenFGA to grant
-│                        │     │                   unauthorized access 
+│                        │     ├ Title           : github.com/openfga/openfga: OpenFGA: Unauthorized access via
+│                        │     │                    request evaluation timeouts and query caching 
 │                        │     ├ Description     : OpenFGA is an authorization and permission engine built for
 │                        │     │                   developers. From 1.10.3 until 1.23.0, Check and BatchCheck
 │                        │     │                   requests, and ListObjects and StreamedListObjects requests
@@ -562,12 +562,17 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-863
-│                        │     ├ VendorSeverity   ─ ghsa: 3 
-│                        │     ├ CVSS             ─ ghsa ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI
-│                        │     │                         │            :H/VA:N/SC:H/SI:H/SA:N 
-│                        │     │                         ╰ V40Score : 7.1 
+│                        │     ├ VendorSeverity   ╭ ghsa  : 3 
+│                        │     │                  ╰ redhat: 2 
+│                        │     ├ CVSS             ╭ ghsa   ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/
+│                        │     │                  │        │            VI:H/VA:N/SC:H/SI:H/SA:N 
+│                        │     │                  │        ╰ V40Score : 7.1 
+│                        │     │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H
+│                        │     │                           │           /A:N 
+│                        │     │                           ╰ V3Score : 6.8 
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
+│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-137181       
 │                        │     │                  https://github.com/openfga/openfga                           
 │                        │     │                  https://github.com/openfga/openfga/commit/9b420733fc2ef7607e3
 │                        │     │                  287405ebaad144c90775e                                        
@@ -576,6 +581,8 @@
 │                        │     │                  https://github.com/openfga/openfga/security/advisories/GHSA-6
 │                        │     │                  37h-v79h-mvqf                                                
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-137181             
+│                        │     │                                                                               
+│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-137181             
 │                        │     ├ PublishedDate   : 2026-11-30T18:18:37.987Z 
 │                        │     ╰ LastModifiedDate: 2026-12-01T14:18:12.513Z 
 │                        ╰ [1] ╭ VulnerabilityID : GO-2026-5932 
@@ -802,7 +809,7 @@
 │                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
 │                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
 │                              │                  https://creativecommons.org/licenses/by/4.0/                 
-│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                              │                  https://go.dev/cl/862185                                     
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
@@ -1639,9 +1646,9 @@
 │                        │     ├ PublishedDate   : 2026-10-27T22:19:22.613Z 
 │                        │     ╰ LastModifiedDate: 2026-11-04T17:17:38.33Z 
 │                        ╰ [2] ╭ VulnerabilityID : CVE-2026-97054 
-│                              ├ VendorIDs                    
-│                              │                  ────────────
-│                              │                  GO-2026-6859
+│                              ├ VendorIDs                                                         
+│                              │                  ─────────────────────────────────────────────────
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102592
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
@@ -2004,11 +2011,11 @@
 │                        │     │                   maintained fork that aims to be a drop-in replacement for
 │                        │     │                   this package. 
 │                        │     ├ Severity        : UNKNOWN 
-│                        │     ╰ References                                                            
-│                        │                        ─────────────────────────────────────────────────────
-│                        │                        https://access.redhat.com/security/cve/CVE-2026-78661
-│                        │                        https://go.dev/issue/81227                           
-│                        │                        https://pkg.go.dev/vuln/GO-2026-5932                 
+│                        │     ╰ References                                           
+│                        │                        ────────────────────────────────────
+│                        │                        https://go.dev/issue/44226          
+│                        │                        https://go.dev/issue/81227          
+│                        │                        https://pkg.go.dev/vuln/GO-2026-5932
 │                        ├ [4] ╭ VulnerabilityID : CVE-2026-78661 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -4833,7 +4840,7 @@
 │                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
 │                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
 │                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                              │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
 │                              │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
@@ -5068,7 +5075,7 @@
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                              │                  https://bugzilla.redhat.com/2571443                          
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
