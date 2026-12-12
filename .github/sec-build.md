@@ -3224,7 +3224,7 @@
 │                        │      ╰ References                                                                
 │                        │                         ─────────────────────────────────────────────────────────
 │                        │                         https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │                         https://bugzilla.redhat.com/2571444                      
+│                        │                         https://go.dev/cl/862201                                 
 │                        │                         https://go.dev/cl/868107                                 
 │                        │                         https://go.dev/cl/868481                                 
 │                        │                         https://go.dev/cl/868821                                 
@@ -3582,7 +3582,7 @@
 │                        ├ [3]  ╭ VulnerabilityID : CVE-2026-97047 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
-│                        │      │                  CWE-362     
+│                        │      │                  GO-2026-7052
 │                        │      ├ PkgID           : golang.org/x/net@v0.63.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.63.0 
@@ -3998,7 +3998,7 @@
 │                        │      │                  https://go.dev/issue/82224                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/sqrs2vTx_Xs
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78661          
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-6860                     
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-78661          
 │                        │      ├ PublishedDate   : 2026-10-27T22:18:05.93Z 
 │                        │      ╰ LastModifiedDate: 2026-11-04T17:17:37.673Z 
@@ -8640,12 +8640,12 @@
 │                        │      │                   net/http/httputil.ReverseProxy, and
 │                        │      │                   mime/multipart.Reader. 
 │                        │      ├ Severity        : UNKNOWN 
-│                        │      ╰ References                                                                
-│                        │                         ─────────────────────────────────────────────────────────
-│                        │                         https://go.dev/cl/870223                                 
-│                        │                         https://go.dev/issue/83243                               
-│                        │                         https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │                         https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │      ╰ References                                                                    
+│                        │                         ─────────────────────────────────────────────────────────────
+│                        │                         https://go.dev/cl/870223                                     
+│                        │                         https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                        │                         https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI    
+│                        │                         https://pkg.go.dev/vuln/GO-2026-7037                         
 │                        ├ [8]  ╭ VulnerabilityID : CVE-2026-97049 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
@@ -9450,7 +9450,7 @@
 │                        │     ├ Severity        : UNKNOWN 
 │                        │     ╰ References                                                                
 │                        │                        ─────────────────────────────────────────────────────────
-│                        │                        GO-2026-7038                                             
+│                        │                        https://advisory.echohq.com/cve/CVE-2026-97047           
 │                        │                        https://go.dev/cl/862201                                 
 │                        │                        https://go.dev/cl/868107                                 
 │                        │                        https://go.dev/cl/868481                                 
@@ -9848,7 +9848,7 @@
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-97045    
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97045           
 │                        │      │                  https://go.dev/cl/855121                                 
-│                        │      │                  https://go.dev/issue/82622                               
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452      
 │                        │      │                  https://groups.google.com/g/golang-announce/c/sqrs2vTx_Xs
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97045          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-6866                     
