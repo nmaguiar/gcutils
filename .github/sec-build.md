@@ -1129,7 +1129,7 @@
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
 │                        │     │                  https://bugzilla.redhat.com/2571444                          
 │                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://go.dev/cl/868821                                     
+│                        │     │                  https://bugzilla.redhat.com/2571446                          
 │                        │     │                  https://bugzilla.redhat.com/2571447                          
 │                        │     │                  https://bugzilla.redhat.com/2571448                          
 │                        │     │                  https://bugzilla.redhat.com/2571449                          
@@ -3799,9 +3799,9 @@
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 │                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
+│                        │     ├ VendorIDs                                            
+│                        │     │                  ────────────────────────────────────
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049
 │                        │     ├ PkgID           : stdlib@v1.27.3 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
@@ -4346,9 +4346,9 @@
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
 │                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                           
-│                        │     │                  ───────────────────
-│                        │     │                  GHSA-p4r4-xvrq-gvmc
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
 │                        │     ├ PkgID           : stdlib@v1.27.3 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
@@ -4766,7 +4766,7 @@
 │                        │     ├ Severity        : UNKNOWN 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
@@ -5738,7 +5738,7 @@
 │                              ├ Severity        : UNKNOWN 
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  GO-2026-7039                                             
+│                              │                  https://go.dev/cl/865664                                 
 │                              │                  https://go.dev/cl/865947                                 
 │                              │                  https://go.dev/cl/867325                                 
 │                              │                  https://go.dev/issue/83349                               
@@ -7151,7 +7151,7 @@
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://go.dev/cl/870225                                 
-│                        │      │                  https://go.dev/issue/83243                               
+│                        │      │                  https://go.dev/cl/871243                                 
 │                        │      │                  https://go.dev/issue/83251                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7038                     
