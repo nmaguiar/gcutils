@@ -42,7 +42,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -54,7 +58,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -83,7 +87,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -95,7 +103,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
 │                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -124,7 +132,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -136,7 +148,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -165,7 +177,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -177,7 +193,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
 │                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -207,7 +223,11 @@
 │                        │     │                   parameters. This affects net/http.Request form parsing,
 │                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
 │                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
@@ -215,7 +235,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
 │                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -244,7 +264,8 @@
 │                        │     │                   other parameters) pinned the entire header in memory while
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
@@ -253,88 +274,95 @@
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
 │                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
+│                        │     │                  GO-2026-7049
 │                        │     ├ PkgID           : stdlib@v1.27.4 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                        │     │                  ╰ UID : 2076d26db3c2c4fa 
 │                        │     ├ InstalledVersion: v1.27.4 
-│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
 │                        │     ├ Status          : fixed 
 │                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                        │     │                  │         344b4a3b31a7a94032e6 
 │                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
 │                        │     ├ DataSource       ╭ ID  : govulndb 
 │                        │     │                  ├ Name: The Go Vulnerability Database 
 │                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:0e265501db8349719525aed580facc069a62f2f7f368e3411e675
-│                        │     │                   a198ee778ec 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Fingerprint     : sha256:bc2740eb341ec93143eb5d97c986ae59f74e5ce91e9cbb3fdbc51
+│                        │     │                   fd3fbb5d49f 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.4 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                              │                  ╰ UID : 2076d26db3c2c4fa 
 │                              ├ InstalledVersion: v1.27.4 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:bc2740eb341ec93143eb5d97c986ae59f74e5ce91e9cbb3fdbc51
-│                              │                   fd3fbb5d49f 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:0e265501db8349719525aed580facc069a62f2f7f368e3411e675
+│                              │                   a198ee778ec 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [4]  ╭ Target         : usr/bin/promtool 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -367,7 +395,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -379,7 +411,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -408,7 +440,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -420,7 +456,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
 │                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -449,7 +485,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -461,7 +501,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -490,7 +530,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -502,7 +546,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
 │                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -532,7 +576,11 @@
 │                        │     │                   parameters. This affects net/http.Request form parsing,
 │                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
 │                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
@@ -540,7 +588,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
 │                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -569,7 +617,8 @@
 │                        │     │                   other parameters) pinned the entire header in memory while
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
@@ -578,88 +627,95 @@
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
 │                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
+│                        │     │                  GO-2026-7049
 │                        │     ├ PkgID           : stdlib@v1.27.4 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                        │     │                  ╰ UID : 7aa912e51a881ac2 
 │                        │     ├ InstalledVersion: v1.27.4 
-│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
 │                        │     ├ Status          : fixed 
 │                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                        │     │                  │         344b4a3b31a7a94032e6 
 │                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
 │                        │     ├ DataSource       ╭ ID  : govulndb 
 │                        │     │                  ├ Name: The Go Vulnerability Database 
 │                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:f437730d1a35e2fa63b1c6f0c0f3a0e8f3420f88010c5c1f060bf
-│                        │     │                   f92bca253e0 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Fingerprint     : sha256:44256ccf7730149c6056030bc68126060a12adba306e53038f124
+│                        │     │                   aff9d2f6599 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.4 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                              │                  ╰ UID : 7aa912e51a881ac2 
 │                              ├ InstalledVersion: v1.27.4 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:44256ccf7730149c6056030bc68126060a12adba306e53038f124
-│                              │                   aff9d2f6599 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:f437730d1a35e2fa63b1c6f0c0f3a0e8f3420f88010c5c1f060bf
+│                              │                   f92bca253e0 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [5]  ╭ Target         : usr/share/grafana/bin/grafana 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -692,7 +748,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -704,7 +764,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -733,7 +793,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -745,7 +809,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
 │                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -774,7 +838,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -786,7 +854,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -815,7 +883,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -827,7 +899,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
 │                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -857,7 +929,11 @@
 │                        │     │                   parameters. This affects net/http.Request form parsing,
 │                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
 │                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
@@ -865,7 +941,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
 │                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -894,7 +970,8 @@
 │                        │     │                   other parameters) pinned the entire header in memory while
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
@@ -903,88 +980,95 @@
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
 │                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
+│                        │     │                  GO-2026-7049
 │                        │     ├ PkgID           : stdlib@v1.27.4 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                        │     │                  ╰ UID : b54fb7aef4f36323 
 │                        │     ├ InstalledVersion: v1.27.4 
-│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
 │                        │     ├ Status          : fixed 
 │                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                        │     │                  │         344b4a3b31a7a94032e6 
 │                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
 │                        │     ├ DataSource       ╭ ID  : govulndb 
 │                        │     │                  ├ Name: The Go Vulnerability Database 
 │                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:c2a64dccf1b6de92e3115515671c68b57af611de890373db49224
-│                        │     │                   9a440a4dcf9 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Fingerprint     : sha256:f596c66604ee42290c49701a06760ab6fa99ddd959ad38d196a73
+│                        │     │                   f49b8b73cb8 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.4 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                              │                  ╰ UID : b54fb7aef4f36323 
 │                              ├ InstalledVersion: v1.27.4 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:f596c66604ee42290c49701a06760ab6fa99ddd959ad38d196a73
-│                              │                   f49b8b73cb8 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:c2a64dccf1b6de92e3115515671c68b57af611de890373db49224
+│                              │                   9a440a4dcf9 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [6]  ╭ Target         : usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_l
 │      │                  inux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -1018,7 +1102,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -1030,7 +1118,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -1059,7 +1147,101 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │     │                  https://go.dev/cl/862201                                 
+│                        │     │                  https://go.dev/cl/868107                                 
+│                        │     │                  https://go.dev/cl/868481                                 
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://go.dev/issue/82948                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:698845c41a4e0e13bb9ec3b9bcc786942ce9688ab0fbc554c761c
+│                        │     │                   9de600de3b2 
+│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum siz ... 
+│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum size of DNS labels, resulting in potential excessive
+│                        │     │                    CPU consumption while processing a long, invalid hostname.
+│                        │     │                   IDNA processing now checks the length of labels for validity
+│                        │     │                    before conversion. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │     │                  https://go.dev/cl/851666                                 
+│                        │     │                  https://go.dev/cl/851765                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/cl/868822                                 
+│                        │     │                  https://go.dev/issue/82374                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:9b7f9554e7410af5ac04a372286e08dccbe1ef83cd34336a8dd9c
+│                        │     │                   1a7a37f4019 
+│                        │     ├ Title           : A malicious backend returning a very large number of
+│                        │     │                   trailers could ca ... 
+│                        │     ├ Description     : A malicious backend returning a very large number of
+│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │     │                   due to inefficient trailer deduplication in the net/http
+│                        │     │                   server. The server now handles deduplication of large
+│                        │     │                   numbers of trailers more efficiently. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -1071,8 +1253,135 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97054 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:d07798c38c2754345fd5ae4dda558eff1b547d718808a4adaf480
+│                        │     │                   91a0df07399 
+│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could ... 
+│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could cause excessive allocations in parsing, by
+│                        │     │                   including large numbers of unused RFC 2231 continuation
+│                        │     │                   parameters. This affects net/http.Request form parsing,
+│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+│                        │     │                   m 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870223                                 
+│                        │     │                  https://go.dev/issue/83243                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:e76b13d6ae0aa20f91de60beb29c1544658df3c775b074d0d4e37
+│                        │     │                   1b8ec9ba4ce 
+│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name ... 
+│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name in a long header value (filled with spaces or
+│                        │     │                   other parameters) pinned the entire header in memory while
+│                        │     │                   only counting the field and file name against parsing
+│                        │     │                   limits. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870224                                 
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7049
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:dd60f6abcd5b8a31fa9c3e18917329acd1c6ee7afc1c635d8134d
+│                        │     │                   40673698f89 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-6859
@@ -1123,7 +1432,6 @@
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
@@ -1163,7 +1471,7 @@
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │     │                  https://go.dev/cl/862185                                     
 │                        │     │                  https://go.dev/issue/82563                                   
 │                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -1174,245 +1482,48 @@
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:698845c41a4e0e13bb9ec3b9bcc786942ce9688ab0fbc554c761c
-│                        │     │                   9de600de3b2 
-│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum siz ... 
-│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum size of DNS labels, resulting in potential excessive
-│                        │     │                    CPU consumption while processing a long, invalid hostname.
-│                        │     │                   IDNA processing now checks the length of labels for validity
-│                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │     │                  https://go.dev/cl/851666                                 
-│                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://go.dev/issue/82374                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:9b7f9554e7410af5ac04a372286e08dccbe1ef83cd34336a8dd9c
-│                        │     │                   1a7a37f4019 
-│                        │     ├ Title           : A malicious backend returning a very large number of
-│                        │     │                   trailers could ca ... 
-│                        │     ├ Description     : A malicious backend returning a very large number of
-│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │     │                   due to inefficient trailer deduplication in the net/http
-│                        │     │                   server. The server now handles deduplication of large
-│                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://go.dev/cl/862201                                 
-│                        │     │                  https://go.dev/cl/868107                                 
-│                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/issue/82948                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7037
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:d07798c38c2754345fd5ae4dda558eff1b547d718808a4adaf480
-│                        │     │                   91a0df07399 
-│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could ... 
-│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could cause excessive allocations in parsing, by
-│                        │     │                   including large numbers of unused RFC 2231 continuation
-│                        │     │                   parameters. This affects net/http.Request form parsing,
-│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-│                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7039
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:e76b13d6ae0aa20f91de60beb29c1544658df3c775b074d0d4e37
-│                        │     │                   1b8ec9ba4ce 
-│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name ... 
-│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name in a long header value (filled with spaces or
-│                        │     │                   other parameters) pinned the entire header in memory while
-│                        │     │                   only counting the field and file name against parsing
-│                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870224                                 
-│                        │     │                  https://go.dev/issue/83244                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:9a8a4038f3baa55a6bcd7b320c4f7aa3d95b9a539199f088e0b61
-│                        │     │                   e0a4496da54 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : 1dd1a71c78bd7fc2 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:dd60f6abcd5b8a31fa9c3e18917329acd1c6ee7afc1c635d8134d
-│                              │                   40673698f89 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:9a8a4038f3baa55a6bcd7b320c4f7aa3d95b9a539199f088e0b61
+│                              │                   e0a4496da54 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [7]  ╭ Target         : usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_dataso
 │      │                  urce_linux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -1446,7 +1557,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -1458,7 +1573,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -1487,7 +1602,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -1499,8 +1618,225 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97054 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 42c697bd1adfd28c 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:ff1608f6af86f4aaf8aca75de7a65c115c0681a284efc354eb6ed
+│                        │     │                   ad1f54c8442 
+│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum siz ... 
+│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum size of DNS labels, resulting in potential excessive
+│                        │     │                    CPU consumption while processing a long, invalid hostname.
+│                        │     │                   IDNA processing now checks the length of labels for validity
+│                        │     │                    before conversion. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │     │                  https://go.dev/cl/851666                                 
+│                        │     │                  https://go.dev/cl/851765                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/cl/868822                                 
+│                        │     │                  https://go.dev/issue/82374                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 42c697bd1adfd28c 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:4e78fc55f6ab1683b923c2888d4ba1f6ddc81245ec6fcd2244b2f
+│                        │     │                   252f40a3f63 
+│                        │     ├ Title           : A malicious backend returning a very large number of
+│                        │     │                   trailers could ca ... 
+│                        │     ├ Description     : A malicious backend returning a very large number of
+│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │     │                   due to inefficient trailer deduplication in the net/http
+│                        │     │                   server. The server now handles deduplication of large
+│                        │     │                   numbers of trailers more efficiently. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │     │                  https://go.dev/cl/862201                                 
+│                        │     │                  https://go.dev/cl/868107                                 
+│                        │     │                  https://go.dev/cl/868481                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/issue/82948                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 42c697bd1adfd28c 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:1338917fa544d15d5393997c879d0f960323657670289fba2e3a2
+│                        │     │                   77b0cab62de 
+│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could ... 
+│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could cause excessive allocations in parsing, by
+│                        │     │                   including large numbers of unused RFC 2231 continuation
+│                        │     │                   parameters. This affects net/http.Request form parsing,
+│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+│                        │     │                   m 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870223                                 
+│                        │     │                  https://go.dev/issue/83243                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 42c697bd1adfd28c 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:b5d8812a0fc1fb6ea8875b5338214479cc9319587f3543412ddb4
+│                        │     │                   dd0b7a3c44a 
+│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name ... 
+│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name in a long header value (filled with spaces or
+│                        │     │                   other parameters) pinned the entire header in memory while
+│                        │     │                   only counting the field and file name against parsing
+│                        │     │                   limits. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870224                                 
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7049
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 42c697bd1adfd28c 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:7b2fef4bcd503526e56998f69b0c0358d399e4edd23102f9724af
+│                        │     │                   f43003bf63c 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-6859
@@ -1551,12 +1887,11 @@
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
 │                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                        │     │                  https://bugzilla.redhat.com/2571445                          
 │                        │     │                  https://bugzilla.redhat.com/2571446                          
 │                        │     │                  https://bugzilla.redhat.com/2571447                          
 │                        │     │                  https://bugzilla.redhat.com/2571448                          
@@ -1591,7 +1926,7 @@
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │     │                  https://go.dev/cl/862185                                     
 │                        │     │                  https://go.dev/issue/82563                                   
 │                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -1602,245 +1937,48 @@
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 42c697bd1adfd28c 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:ff1608f6af86f4aaf8aca75de7a65c115c0681a284efc354eb6ed
-│                        │     │                   ad1f54c8442 
-│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum siz ... 
-│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum size of DNS labels, resulting in potential excessive
-│                        │     │                    CPU consumption while processing a long, invalid hostname.
-│                        │     │                   IDNA processing now checks the length of labels for validity
-│                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │     │                  https://go.dev/cl/851666                                 
-│                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://go.dev/issue/82374                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 42c697bd1adfd28c 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:4e78fc55f6ab1683b923c2888d4ba1f6ddc81245ec6fcd2244b2f
-│                        │     │                   252f40a3f63 
-│                        │     ├ Title           : A malicious backend returning a very large number of
-│                        │     │                   trailers could ca ... 
-│                        │     ├ Description     : A malicious backend returning a very large number of
-│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │     │                   due to inefficient trailer deduplication in the net/http
-│                        │     │                   server. The server now handles deduplication of large
-│                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://go.dev/cl/862201                                 
-│                        │     │                  https://go.dev/cl/868107                                 
-│                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/issue/82948                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7037
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 42c697bd1adfd28c 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:1338917fa544d15d5393997c879d0f960323657670289fba2e3a2
-│                        │     │                   77b0cab62de 
-│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could ... 
-│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could cause excessive allocations in parsing, by
-│                        │     │                   including large numbers of unused RFC 2231 continuation
-│                        │     │                   parameters. This affects net/http.Request form parsing,
-│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-│                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7039
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 42c697bd1adfd28c 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:b5d8812a0fc1fb6ea8875b5338214479cc9319587f3543412ddb4
-│                        │     │                   dd0b7a3c44a 
-│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name ... 
-│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name in a long header value (filled with spaces or
-│                        │     │                   other parameters) pinned the entire header in memory while
-│                        │     │                   only counting the field and file name against parsing
-│                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870224                                 
-│                        │     │                  https://go.dev/issue/83244                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 42c697bd1adfd28c 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:7a3bbff32c7107d268d816bb117065d61042986c00b89c5506e55
-│                        │     │                   68eed2244ab 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : 42c697bd1adfd28c 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:7b2fef4bcd503526e56998f69b0c0358d399e4edd23102f9724af
-│                              │                   f43003bf63c 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:7a3bbff32c7107d268d816bb117065d61042986c00b89c5506e55
+│                              │                   68eed2244ab 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [8]  ╭ Target         : usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-a
 │      │                  zure-monitor-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -1874,7 +2012,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -1886,7 +2028,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -1915,7 +2057,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -1927,7 +2073,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
 │                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -1956,7 +2102,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -1968,7 +2118,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -1997,7 +2147,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -2009,7 +2163,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
 │                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -2039,7 +2193,11 @@
 │                        │     │                   parameters. This affects net/http.Request form parsing,
 │                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
 │                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
@@ -2047,7 +2205,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
 │                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -2076,7 +2234,8 @@
 │                        │     │                   other parameters) pinned the entire header in memory while
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
@@ -2085,88 +2244,95 @@
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
 │                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
+│                        │     │                  GO-2026-7049
 │                        │     ├ PkgID           : stdlib@v1.27.4 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                        │     │                  ╰ UID : e49cd6d72da35608 
 │                        │     ├ InstalledVersion: v1.27.4 
-│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
 │                        │     ├ Status          : fixed 
 │                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                        │     │                  │         344b4a3b31a7a94032e6 
 │                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
 │                        │     ├ DataSource       ╭ ID  : govulndb 
 │                        │     │                  ├ Name: The Go Vulnerability Database 
 │                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:c2bcd6c65d81f12e915ef3e530db454c6c1be0c1012bddc5f0a67
-│                        │     │                   b735aaf681e 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Fingerprint     : sha256:61c72df900bfa988e96e8b5b0c1823d63798693136c44488305a0
+│                        │     │                   e5e1db2d3d2 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.4 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                              │                  ╰ UID : e49cd6d72da35608 
 │                              ├ InstalledVersion: v1.27.4 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:61c72df900bfa988e96e8b5b0c1823d63798693136c44488305a0
-│                              │                   e5e1db2d3d2 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:c2bcd6c65d81f12e915ef3e530db454c6c1be0c1012bddc5f0a67
+│                              │                   b735aaf681e 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [9]  ╭ Target         : usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_post
 │      │                  gresql_datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -2200,7 +2366,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -2212,7 +2382,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -2241,7 +2411,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -2253,8 +2427,225 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97054 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:ee60ab4efb8d2e2ba91f74b05d1d75673dd94ad592c45295f8307
+│                        │     │                   91d20e20fab 
+│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum siz ... 
+│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum size of DNS labels, resulting in potential excessive
+│                        │     │                    CPU consumption while processing a long, invalid hostname.
+│                        │     │                   IDNA processing now checks the length of labels for validity
+│                        │     │                    before conversion. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │     │                  https://go.dev/cl/851666                                 
+│                        │     │                  https://go.dev/cl/851765                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/cl/868822                                 
+│                        │     │                  https://go.dev/issue/82374                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:b95047b165791cfd161422d25684592a2e143da8a0e742feea5ad
+│                        │     │                   9e2f12d8cf7 
+│                        │     ├ Title           : A malicious backend returning a very large number of
+│                        │     │                   trailers could ca ... 
+│                        │     ├ Description     : A malicious backend returning a very large number of
+│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │     │                   due to inefficient trailer deduplication in the net/http
+│                        │     │                   server. The server now handles deduplication of large
+│                        │     │                   numbers of trailers more efficiently. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │     │                  https://go.dev/cl/862201                                 
+│                        │     │                  https://go.dev/cl/868107                                 
+│                        │     │                  https://go.dev/cl/868481                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/issue/82948                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:a3ef990814047f04ce392af37ca99499cc620e70d65913e1b2d69
+│                        │     │                   1bd397fd1c7 
+│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could ... 
+│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could cause excessive allocations in parsing, by
+│                        │     │                   including large numbers of unused RFC 2231 continuation
+│                        │     │                   parameters. This affects net/http.Request form parsing,
+│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+│                        │     │                   m 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870223                                 
+│                        │     │                  https://go.dev/issue/83243                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:25f0991bbfb642561c3b01ffe1aa42178199eae86e9d1dd9d7dec
+│                        │     │                   546037b6ea2 
+│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name ... 
+│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name in a long header value (filled with spaces or
+│                        │     │                   other parameters) pinned the entire header in memory while
+│                        │     │                   only counting the field and file name against parsing
+│                        │     │                   limits. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870224                                 
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7049
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:02c2cd8ca5b37f77804ec8efde22166205256f3ab32ad9ae3d0b8
+│                        │     │                   79688fcb9ac 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-6859
@@ -2305,7 +2696,6 @@
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
@@ -2345,7 +2735,7 @@
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │     │                  https://go.dev/cl/862185                                     
 │                        │     │                  https://go.dev/issue/82563                                   
 │                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -2356,245 +2746,48 @@
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:ee60ab4efb8d2e2ba91f74b05d1d75673dd94ad592c45295f8307
-│                        │     │                   91d20e20fab 
-│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum siz ... 
-│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum size of DNS labels, resulting in potential excessive
-│                        │     │                    CPU consumption while processing a long, invalid hostname.
-│                        │     │                   IDNA processing now checks the length of labels for validity
-│                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │     │                  https://go.dev/cl/851666                                 
-│                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://go.dev/issue/82374                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:b95047b165791cfd161422d25684592a2e143da8a0e742feea5ad
-│                        │     │                   9e2f12d8cf7 
-│                        │     ├ Title           : A malicious backend returning a very large number of
-│                        │     │                   trailers could ca ... 
-│                        │     ├ Description     : A malicious backend returning a very large number of
-│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │     │                   due to inefficient trailer deduplication in the net/http
-│                        │     │                   server. The server now handles deduplication of large
-│                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://go.dev/cl/862201                                 
-│                        │     │                  https://go.dev/cl/868107                                 
-│                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/issue/82948                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7037
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:a3ef990814047f04ce392af37ca99499cc620e70d65913e1b2d69
-│                        │     │                   1bd397fd1c7 
-│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could ... 
-│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could cause excessive allocations in parsing, by
-│                        │     │                   including large numbers of unused RFC 2231 continuation
-│                        │     │                   parameters. This affects net/http.Request form parsing,
-│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-│                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7039
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:25f0991bbfb642561c3b01ffe1aa42178199eae86e9d1dd9d7dec
-│                        │     │                   546037b6ea2 
-│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name ... 
-│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name in a long header value (filled with spaces or
-│                        │     │                   other parameters) pinned the entire header in memory while
-│                        │     │                   only counting the field and file name against parsing
-│                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870224                                 
-│                        │     │                  https://go.dev/issue/83244                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:ad19a32c227fd4ec5179b2967420668be84f58acb4219672f59d2
-│                        │     │                   badf3b6346b 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : 78ff9acc83d4ee90 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:02c2cd8ca5b37f77804ec8efde22166205256f3ab32ad9ae3d0b8
-│                              │                   79688fcb9ac 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:ad19a32c227fd4ec5179b2967420668be84f58acb4219672f59d2
+│                              │                   badf3b6346b 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [10] ╭ Target         : usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyros
 │      │                  cope-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -2628,7 +2821,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -2640,7 +2837,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -2669,7 +2866,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -2681,8 +2882,225 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97054 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:ab9fc95bdaadda57e89e52fc1d79db295eafe2007fa7d6a78cdbe
+│                        │     │                   258be991f0a 
+│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum siz ... 
+│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum size of DNS labels, resulting in potential excessive
+│                        │     │                    CPU consumption while processing a long, invalid hostname.
+│                        │     │                   IDNA processing now checks the length of labels for validity
+│                        │     │                    before conversion. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │     │                  https://go.dev/cl/851666                                 
+│                        │     │                  https://go.dev/cl/851765                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/cl/868822                                 
+│                        │     │                  https://go.dev/issue/82374                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:9a9ba1075c9d9175c426ef03b568b1a586e0f9e9f529f50c734d6
+│                        │     │                   3a8f501b1f6 
+│                        │     ├ Title           : A malicious backend returning a very large number of
+│                        │     │                   trailers could ca ... 
+│                        │     ├ Description     : A malicious backend returning a very large number of
+│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │     │                   due to inefficient trailer deduplication in the net/http
+│                        │     │                   server. The server now handles deduplication of large
+│                        │     │                   numbers of trailers more efficiently. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │     │                  https://go.dev/cl/862201                                 
+│                        │     │                  https://go.dev/cl/868107                                 
+│                        │     │                  https://go.dev/cl/868481                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/issue/82948                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:64cf1746c5256f7f0b8591dad6adb95e1947eeb417ea9afcc2095
+│                        │     │                   cfc8343334a 
+│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could ... 
+│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could cause excessive allocations in parsing, by
+│                        │     │                   including large numbers of unused RFC 2231 continuation
+│                        │     │                   parameters. This affects net/http.Request form parsing,
+│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+│                        │     │                   m 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870223                                 
+│                        │     │                  https://go.dev/issue/83243                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:02875207bb5abc82998752267246d4cb99284099a9b4efcf0d3b6
+│                        │     │                   89d5e3582e3 
+│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name ... 
+│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name in a long header value (filled with spaces or
+│                        │     │                   other parameters) pinned the entire header in memory while
+│                        │     │                   only counting the field and file name against parsing
+│                        │     │                   limits. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870224                                 
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7049
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:3d21d8c32089f6adb802b7a6e3c5e3879c70644260cb746b7c20d
+│                        │     │                   6e7b4e367e0 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-6859
@@ -2733,7 +3151,6 @@
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
@@ -2773,7 +3190,7 @@
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │     │                  https://go.dev/cl/862185                                     
 │                        │     │                  https://go.dev/issue/82563                                   
 │                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -2784,245 +3201,48 @@
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:ab9fc95bdaadda57e89e52fc1d79db295eafe2007fa7d6a78cdbe
-│                        │     │                   258be991f0a 
-│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum siz ... 
-│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum size of DNS labels, resulting in potential excessive
-│                        │     │                    CPU consumption while processing a long, invalid hostname.
-│                        │     │                   IDNA processing now checks the length of labels for validity
-│                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │     │                  https://go.dev/cl/851666                                 
-│                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://go.dev/issue/82374                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:9a9ba1075c9d9175c426ef03b568b1a586e0f9e9f529f50c734d6
-│                        │     │                   3a8f501b1f6 
-│                        │     ├ Title           : A malicious backend returning a very large number of
-│                        │     │                   trailers could ca ... 
-│                        │     ├ Description     : A malicious backend returning a very large number of
-│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │     │                   due to inefficient trailer deduplication in the net/http
-│                        │     │                   server. The server now handles deduplication of large
-│                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://go.dev/cl/862201                                 
-│                        │     │                  https://go.dev/cl/868107                                 
-│                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/issue/82948                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7037
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:64cf1746c5256f7f0b8591dad6adb95e1947eeb417ea9afcc2095
-│                        │     │                   cfc8343334a 
-│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could ... 
-│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could cause excessive allocations in parsing, by
-│                        │     │                   including large numbers of unused RFC 2231 continuation
-│                        │     │                   parameters. This affects net/http.Request form parsing,
-│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-│                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7039
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:02875207bb5abc82998752267246d4cb99284099a9b4efcf0d3b6
-│                        │     │                   89d5e3582e3 
-│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name ... 
-│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name in a long header value (filled with spaces or
-│                        │     │                   other parameters) pinned the entire header in memory while
-│                        │     │                   only counting the field and file name against parsing
-│                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870224                                 
-│                        │     │                  https://go.dev/issue/83244                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:5cf297e3fd41366c2d91f527527dac21996268d2e6dd89599b9b9
-│                        │     │                   b3398d83cb1 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : 85ec2cf042eec6bd 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:3d21d8c32089f6adb802b7a6e3c5e3879c70644260cb746b7c20d
-│                              │                   6e7b4e367e0 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:5cf297e3fd41366c2d91f527527dac21996268d2e6dd89599b9b9
+│                              │                   b3398d83cb1 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [11] ╭ Target         : usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux
 │      │                  _amd64 
 │      ├ Class          : lang-pkgs 
@@ -3031,7 +3251,7 @@
 │      ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-128085 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
-│                        │      │                  GHSA-q7gw-24fr-5p69
+│                        │      │                  GO-2026-7051       
 │                        │      ├ PkgID           : go.opentelemetry.io/otel/sdk@v1.45.0 
 │                        │      ├ PkgName         : go.opentelemetry.io/otel/sdk 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/sdk@v1.45.0 
@@ -3214,7 +3434,11 @@
 │                        │      │                   excessive CPU consumption while processing a long, invalid
 │                        │      │                   hostname. IDNA processing now checks the length of labels
 │                        │      │                   for validity before conversion. 
-│                        │      ├ Severity        : UNKNOWN 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-770
+│                        │      ├ VendorSeverity   ─ amazon: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -3226,7 +3450,7 @@
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [3]  ╭ VulnerabilityID : CVE-2026-97047 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
@@ -3255,7 +3479,11 @@
 │                        │      │                    due to inefficient trailer deduplication in the net/http
 │                        │      │                   server. The server now handles deduplication of large
 │                        │      │                   numbers of trailers more efficiently. 
-│                        │      ├ Severity        : UNKNOWN 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-407
+│                        │      ├ VendorSeverity   ─ amazon: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -3267,8 +3495,225 @@
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [4]  ╭ VulnerabilityID : CVE-2026-97054 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4]  ╭ VulnerabilityID : CVE-2026-97044 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7051
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : f9d23ae3a2c57249 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:7f8dec7557531c461a5628d75d8101cfbae28c0d14ec99225ef7
+│                        │      │                   26be193604c9 
+│                        │      ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │      │                   maximum siz ... 
+│                        │      ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │      │                   maximum size of DNS labels, resulting in potential
+│                        │      │                   excessive CPU consumption while processing a long, invalid
+│                        │      │                   hostname. IDNA processing now checks the length of labels
+│                        │      │                   for validity before conversion. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-770
+│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │      │                  https://go.dev/cl/851666                                 
+│                        │      │                  https://go.dev/cl/851765                                 
+│                        │      │                  https://go.dev/cl/868821                                 
+│                        │      │                  https://go.dev/cl/868822                                 
+│                        │      │                  https://go.dev/issue/82374                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [5]  ╭ VulnerabilityID : CVE-2026-97047 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7052
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : f9d23ae3a2c57249 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:dcc79546e4b9f9c4212b71674d808587a342cd717a4d63d2905b
+│                        │      │                   75ea28db60fc 
+│                        │      ├ Title           : A malicious backend returning a very large number of
+│                        │      │                   trailers could ca ... 
+│                        │      ├ Description     : A malicious backend returning a very large number of
+│                        │      │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │      │                    due to inefficient trailer deduplication in the net/http
+│                        │      │                   server. The server now handles deduplication of large
+│                        │      │                   numbers of trailers more efficiently. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-407
+│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │      │                  https://go.dev/cl/862201                                 
+│                        │      │                  https://go.dev/cl/868107                                 
+│                        │      │                  https://go.dev/cl/868481                                 
+│                        │      │                  https://go.dev/cl/868821                                 
+│                        │      │                  https://go.dev/issue/82948                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [6]  ╭ VulnerabilityID : CVE-2026-97048 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7037
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : f9d23ae3a2c57249 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:e02b9048a267d2bf9712cc80bc50eb0b225ea71bf29dbe342be4
+│                        │      │                   8fcd24f57e39 
+│                        │      ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │      │                   header could ... 
+│                        │      ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │      │                   header could cause excessive allocations in parsing, by
+│                        │      │                   including large numbers of unused RFC 2231 continuation
+│                        │      │                   parameters. This affects net/http.Request form parsing,
+│                        │      │                   net/http/httputil.ReverseProxy, and
+│                        │      │                   mime/multipart.Reader. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                   
+│                        │      │                  ────────
+│                        │      │                  CWE-1325
+│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://go.dev/cl/870223                                 
+│                        │      │                  https://go.dev/issue/83243                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [7]  ╭ VulnerabilityID : CVE-2026-97049 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7039
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : f9d23ae3a2c57249 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:0f7f57915208ca0fde3f9f55b80a9d5354eed43997b85442e9c3
+│                        │      │                   36cb71d66ce3 
+│                        │      ├ Title           : A Content-Disposition header containing a small field
+│                        │      │                   and/or file name ... 
+│                        │      ├ Description     : A Content-Disposition header containing a small field
+│                        │      │                   and/or file name in a long header value (filled with spaces
+│                        │      │                    or other parameters) pinned the entire header in memory
+│                        │      │                   while only counting the field and file name against parsing
+│                        │      │                    limits. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://go.dev/cl/870224                                 
+│                        │      │                  https://go.dev/issue/83244                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [8]  ╭ VulnerabilityID : CVE-2026-97053 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7049
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : f9d23ae3a2c57249 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:59451d2f1c2af235cf24d3c2d7cecf95f9ef41bddc1cb12cdc02
+│                        │      │                   4285be2b8f99 
+│                        │      ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │      │                   the content  ... 
+│                        │      ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │      │                   the content of HTTPS requests sent by a net/http client. If
+│                        │      │                    the client is configured to use an https:// proxy, and the
+│                        │      │                    client sends an unencrypted HTTP request to some target
+│                        │      │                   host via the proxy, the encrypted connection to the proxy
+│                        │      │                   was improperly placed in the client connection pool under
+│                        │      │                   the address of the target host. A subsequent encrypted
+│                        │      │                   HTTPS request to that target would then be sent directly to
+│                        │      │                    the proxy. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-923
+│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://go.dev/cl/865664                                 
+│                        │      │                  https://go.dev/cl/865947                                 
+│                        │      │                  https://go.dev/cl/867325                                 
+│                        │      │                  https://go.dev/issue/83349                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [9]  ╭ VulnerabilityID : CVE-2026-97054 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
 │                        │      │                  GO-2026-6859
@@ -3320,7 +3765,6 @@
 │                        │      ├ References                                                                    
 │                        │      │                  ─────────────────────────────────────────────────────────────
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │      │                  https://bugzilla.redhat.com/2571442                          
 │                        │      │                  https://bugzilla.redhat.com/2571443                          
@@ -3360,7 +3804,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │      │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │      │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │      │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │      │                  https://go.dev/cl/862185                                     
 │                        │      │                  https://go.dev/issue/82563                                   
 │                        │      │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -3371,245 +3815,48 @@
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │      ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │      ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [5]  ╭ VulnerabilityID : CVE-2026-97044 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-7051
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : f9d23ae3a2c57249 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:7f8dec7557531c461a5628d75d8101cfbae28c0d14ec99225ef7
-│                        │      │                   26be193604c9 
-│                        │      ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │      │                   maximum siz ... 
-│                        │      ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │      │                   maximum size of DNS labels, resulting in potential
-│                        │      │                   excessive CPU consumption while processing a long, invalid
-│                        │      │                   hostname. IDNA processing now checks the length of labels
-│                        │      │                   for validity before conversion. 
-│                        │      ├ Severity        : UNKNOWN 
-│                        │      ├ References                                                                
-│                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │      │                  https://go.dev/cl/851666                                 
-│                        │      │                  https://go.dev/cl/851765                                 
-│                        │      │                  https://go.dev/cl/868821                                 
-│                        │      │                  https://go.dev/cl/868822                                 
-│                        │      │                  https://go.dev/issue/82374                               
-│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [6]  ╭ VulnerabilityID : CVE-2026-97047 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-7052
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : f9d23ae3a2c57249 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:dcc79546e4b9f9c4212b71674d808587a342cd717a4d63d2905b
-│                        │      │                   75ea28db60fc 
-│                        │      ├ Title           : A malicious backend returning a very large number of
-│                        │      │                   trailers could ca ... 
-│                        │      ├ Description     : A malicious backend returning a very large number of
-│                        │      │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │      │                    due to inefficient trailer deduplication in the net/http
-│                        │      │                   server. The server now handles deduplication of large
-│                        │      │                   numbers of trailers more efficiently. 
-│                        │      ├ Severity        : UNKNOWN 
-│                        │      ├ References                                                                
-│                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │      │                  https://go.dev/cl/862201                                 
-│                        │      │                  https://go.dev/cl/868107                                 
-│                        │      │                  https://go.dev/cl/868481                                 
-│                        │      │                  https://go.dev/cl/868821                                 
-│                        │      │                  https://go.dev/issue/82948                               
-│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [7]  ╭ VulnerabilityID : CVE-2026-97048 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-7037
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : f9d23ae3a2c57249 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:e02b9048a267d2bf9712cc80bc50eb0b225ea71bf29dbe342be4
-│                        │      │                   8fcd24f57e39 
-│                        │      ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │      │                   header could ... 
-│                        │      ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │      │                   header could cause excessive allocations in parsing, by
-│                        │      │                   including large numbers of unused RFC 2231 continuation
-│                        │      │                   parameters. This affects net/http.Request form parsing,
-│                        │      │                   net/http/httputil.ReverseProxy, and
-│                        │      │                   mime/multipart.Reader. 
-│                        │      ├ Severity        : UNKNOWN 
-│                        │      ├ References                                                                
-│                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://go.dev/cl/870223                                 
-│                        │      │                  https://go.dev/issue/83243                               
-│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [8]  ╭ VulnerabilityID : CVE-2026-97049 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-7039
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : f9d23ae3a2c57249 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:0f7f57915208ca0fde3f9f55b80a9d5354eed43997b85442e9c3
-│                        │      │                   36cb71d66ce3 
-│                        │      ├ Title           : A Content-Disposition header containing a small field
-│                        │      │                   and/or file name ... 
-│                        │      ├ Description     : A Content-Disposition header containing a small field
-│                        │      │                   and/or file name in a long header value (filled with spaces
-│                        │      │                    or other parameters) pinned the entire header in memory
-│                        │      │                   while only counting the field and file name against parsing
-│                        │      │                    limits. 
-│                        │      ├ Severity        : UNKNOWN 
-│                        │      ├ References                                                                
-│                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://go.dev/cl/870224                                 
-│                        │      │                  https://go.dev/issue/83244                               
-│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [9]  ╭ VulnerabilityID : CVE-2026-97050 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-7038
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : f9d23ae3a2c57249 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.27.5 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:dfcd99db18761bba1f2995d33b47d9b4df459317768c48c811e9
-│                        │      │                   565c94971032 
-│                        │      ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │      │                    (always se ... 
-│                        │      ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │      │                    (always set by encoding/json, off by default in
-│                        │      │                   encoding/json/v2), a malicious input could cause decoding
-│                        │      │                   to construct a large number of error values, leading to CPU
-│                        │      │                    and/or memory consumption disproportionate to the input
-│                        │      │                   size. 
-│                        │      ├ Severity        : UNKNOWN 
-│                        │      ├ References                                                                
-│                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://go.dev/cl/870225                                 
-│                        │      │                  https://go.dev/cl/871243                                 
-│                        │      │                  https://go.dev/issue/83251                               
-│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │      ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [10] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [10] ╭ VulnerabilityID : CVE-2026-97050 
 │                               ├ VendorIDs                    
 │                               │                  ────────────
-│                               │                  GO-2026-7049
+│                               │                  GO-2026-7038
 │                               ├ PkgID           : stdlib@v1.27.3 
 │                               ├ PkgName         : stdlib 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                               │                  ╰ UID : f9d23ae3a2c57249 
 │                               ├ InstalledVersion: v1.27.3 
-│                               ├ FixedVersion    : 1.26.12, 1.27.5 
+│                               ├ FixedVersion    : 1.27.5 
 │                               ├ Status          : fixed 
 │                               ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
 │                               │                  │         d344b4a3b31a7a94032e6 
 │                               │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
 │                               │                            0fcda4dae9a767e27dd3b 
-│                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                               ├ DataSource       ╭ ID  : govulndb 
 │                               │                  ├ Name: The Go Vulnerability Database 
 │                               │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                               ├ Fingerprint     : sha256:59451d2f1c2af235cf24d3c2d7cecf95f9ef41bddc1cb12cdc02
-│                               │                   4285be2b8f99 
-│                               ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                               │                   the content  ... 
-│                               ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                               │                   the content of HTTPS requests sent by a net/http client. If
-│                               │                    the client is configured to use an https:// proxy, and the
-│                               │                    client sends an unencrypted HTTP request to some target
-│                               │                   host via the proxy, the encrypted connection to the proxy
-│                               │                   was improperly placed in the client connection pool under
-│                               │                   the address of the target host. A subsequent encrypted
-│                               │                   HTTPS request to that target would then be sent directly to
-│                               │                    the proxy. 
+│                               ├ Fingerprint     : sha256:dfcd99db18761bba1f2995d33b47d9b4df459317768c48c811e9
+│                               │                   565c94971032 
+│                               ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                               │                    (always se ... 
+│                               ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                               │                    (always set by encoding/json, off by default in
+│                               │                   encoding/json/v2), a malicious input could cause decoding
+│                               │                   to construct a large number of error values, leading to CPU
+│                               │                    and/or memory consumption disproportionate to the input
+│                               │                   size. 
 │                               ├ Severity        : UNKNOWN 
+│                               ├ CweIDs                  
+│                               │                  ───────
+│                               │                  CWE-405
 │                               ├ References                                                                
 │                               │                  ─────────────────────────────────────────────────────────
-│                               │                  https://go.dev/cl/865664                                 
-│                               │                  https://go.dev/cl/865947                                 
-│                               │                  https://go.dev/cl/867325                                 
-│                               │                  https://go.dev/issue/83349                               
+│                               │                  https://go.dev/cl/870225                                 
+│                               │                  https://go.dev/cl/871243                                 
+│                               │                  https://go.dev/issue/83251                               
 │                               │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                               │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                               ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                               ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                               │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                               ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                               ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [12] ╭ Target         : usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -3642,7 +3889,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -3654,7 +3905,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -3683,7 +3934,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -3695,8 +3950,225 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97054 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f1bce7629babe35a 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:d87dd0ea1854f1a8ef7f46ec337e400743a88a3b2b0fbd24a989d
+│                        │     │                   a03c73a8f5f 
+│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum siz ... 
+│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum size of DNS labels, resulting in potential excessive
+│                        │     │                    CPU consumption while processing a long, invalid hostname.
+│                        │     │                   IDNA processing now checks the length of labels for validity
+│                        │     │                    before conversion. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │     │                  https://go.dev/cl/851666                                 
+│                        │     │                  https://go.dev/cl/851765                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/cl/868822                                 
+│                        │     │                  https://go.dev/issue/82374                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f1bce7629babe35a 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:91ae4edb6768a63439c3c7440e9f0b1127d3371e52b81847ee040
+│                        │     │                   d2313086fd3 
+│                        │     ├ Title           : A malicious backend returning a very large number of
+│                        │     │                   trailers could ca ... 
+│                        │     ├ Description     : A malicious backend returning a very large number of
+│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │     │                   due to inefficient trailer deduplication in the net/http
+│                        │     │                   server. The server now handles deduplication of large
+│                        │     │                   numbers of trailers more efficiently. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │     │                  https://go.dev/cl/862201                                 
+│                        │     │                  https://go.dev/cl/868107                                 
+│                        │     │                  https://go.dev/cl/868481                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/issue/82948                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f1bce7629babe35a 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:0bb2b63b5d5aab19a510ad8a8bc36be26c236e122bf71da573716
+│                        │     │                   e8236b27bb8 
+│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could ... 
+│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could cause excessive allocations in parsing, by
+│                        │     │                   including large numbers of unused RFC 2231 continuation
+│                        │     │                   parameters. This affects net/http.Request form parsing,
+│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+│                        │     │                   m 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870223                                 
+│                        │     │                  https://go.dev/issue/83243                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f1bce7629babe35a 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:8ef9f2001f664a0f749751c9776d31ff2865f4c856ffa47c2bb82
+│                        │     │                   0c713bcf89e 
+│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name ... 
+│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name in a long header value (filled with spaces or
+│                        │     │                   other parameters) pinned the entire header in memory while
+│                        │     │                   only counting the field and file name against parsing
+│                        │     │                   limits. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870224                                 
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7049
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f1bce7629babe35a 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:af6dfa4135963c2820dd51a307227cda032429bf5eadca7cce1b1
+│                        │     │                   833815b28be 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-6859
@@ -3747,7 +4219,6 @@
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
@@ -3787,7 +4258,7 @@
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │     │                  https://go.dev/cl/862185                                     
 │                        │     │                  https://go.dev/issue/82563                                   
 │                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -3798,245 +4269,48 @@
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f1bce7629babe35a 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:d87dd0ea1854f1a8ef7f46ec337e400743a88a3b2b0fbd24a989d
-│                        │     │                   a03c73a8f5f 
-│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum siz ... 
-│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum size of DNS labels, resulting in potential excessive
-│                        │     │                    CPU consumption while processing a long, invalid hostname.
-│                        │     │                   IDNA processing now checks the length of labels for validity
-│                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │     │                  https://go.dev/cl/851666                                 
-│                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://go.dev/issue/82374                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f1bce7629babe35a 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:91ae4edb6768a63439c3c7440e9f0b1127d3371e52b81847ee040
-│                        │     │                   d2313086fd3 
-│                        │     ├ Title           : A malicious backend returning a very large number of
-│                        │     │                   trailers could ca ... 
-│                        │     ├ Description     : A malicious backend returning a very large number of
-│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │     │                   due to inefficient trailer deduplication in the net/http
-│                        │     │                   server. The server now handles deduplication of large
-│                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://go.dev/cl/862201                                 
-│                        │     │                  https://go.dev/cl/868107                                 
-│                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/issue/82948                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7037
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f1bce7629babe35a 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:0bb2b63b5d5aab19a510ad8a8bc36be26c236e122bf71da573716
-│                        │     │                   e8236b27bb8 
-│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could ... 
-│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could cause excessive allocations in parsing, by
-│                        │     │                   including large numbers of unused RFC 2231 continuation
-│                        │     │                   parameters. This affects net/http.Request form parsing,
-│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-│                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7039
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f1bce7629babe35a 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:8ef9f2001f664a0f749751c9776d31ff2865f4c856ffa47c2bb82
-│                        │     │                   0c713bcf89e 
-│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name ... 
-│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name in a long header value (filled with spaces or
-│                        │     │                   other parameters) pinned the entire header in memory while
-│                        │     │                   only counting the field and file name against parsing
-│                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870224                                 
-│                        │     │                  https://go.dev/issue/83244                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f1bce7629babe35a 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:125711b6d8c02c2aaa26179585d31b2e8a6fdcdb8570d06a4d39b
-│                        │     │                   bee4e1eb5da 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : f1bce7629babe35a 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:af6dfa4135963c2820dd51a307227cda032429bf5eadca7cce1b1
-│                              │                   833815b28be 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:125711b6d8c02c2aaa26179585d31b2e8a6fdcdb8570d06a4d39b
+│                              │                   bee4e1eb5da 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [13] ╭ Target         : usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -4069,7 +4343,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -4081,7 +4359,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -4110,7 +4388,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -4122,8 +4404,225 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97054 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0e003c1978537b4 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:f377ea19dfd8bd39690ede41e9de2f4628d204607a6485318fc19
+│                        │     │                   6248de8105a 
+│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum siz ... 
+│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum size of DNS labels, resulting in potential excessive
+│                        │     │                    CPU consumption while processing a long, invalid hostname.
+│                        │     │                   IDNA processing now checks the length of labels for validity
+│                        │     │                    before conversion. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │     │                  https://go.dev/cl/851666                                 
+│                        │     │                  https://go.dev/cl/851765                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/cl/868822                                 
+│                        │     │                  https://go.dev/issue/82374                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0e003c1978537b4 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:1169d89fded7cb4aa7480dadf07a84728aedeecbe00d5fe1ea6ee
+│                        │     │                   0099b55b557 
+│                        │     ├ Title           : A malicious backend returning a very large number of
+│                        │     │                   trailers could ca ... 
+│                        │     ├ Description     : A malicious backend returning a very large number of
+│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │     │                   due to inefficient trailer deduplication in the net/http
+│                        │     │                   server. The server now handles deduplication of large
+│                        │     │                   numbers of trailers more efficiently. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │     │                  https://go.dev/cl/862201                                 
+│                        │     │                  https://go.dev/cl/868107                                 
+│                        │     │                  https://go.dev/cl/868481                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/issue/82948                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0e003c1978537b4 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:e07300be004981e31baca9cccf2bcef25313b5c0166204b40f19e
+│                        │     │                   34d6c95a4ab 
+│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could ... 
+│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could cause excessive allocations in parsing, by
+│                        │     │                   including large numbers of unused RFC 2231 continuation
+│                        │     │                   parameters. This affects net/http.Request form parsing,
+│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+│                        │     │                   m 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870223                                 
+│                        │     │                  https://go.dev/issue/83243                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0e003c1978537b4 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:4bafd4c631d2072bf0867791f1e9c31dadab60544fcb5e6ff93e2
+│                        │     │                   b45086ab452 
+│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name ... 
+│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name in a long header value (filled with spaces or
+│                        │     │                   other parameters) pinned the entire header in memory while
+│                        │     │                   only counting the field and file name against parsing
+│                        │     │                   limits. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870224                                 
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7049
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0e003c1978537b4 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:d93cf2e342067687cc0fb50b2cbcabeb7a8b8b6fed9b77a66a53d
+│                        │     │                   df64688dd0a 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-6859
@@ -4174,7 +4673,6 @@
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
@@ -4214,7 +4712,7 @@
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │     │                  https://go.dev/cl/862185                                     
 │                        │     │                  https://go.dev/issue/82563                                   
 │                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -4225,245 +4723,48 @@
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0e003c1978537b4 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:f377ea19dfd8bd39690ede41e9de2f4628d204607a6485318fc19
-│                        │     │                   6248de8105a 
-│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum siz ... 
-│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum size of DNS labels, resulting in potential excessive
-│                        │     │                    CPU consumption while processing a long, invalid hostname.
-│                        │     │                   IDNA processing now checks the length of labels for validity
-│                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │     │                  https://go.dev/cl/851666                                 
-│                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://go.dev/issue/82374                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0e003c1978537b4 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:1169d89fded7cb4aa7480dadf07a84728aedeecbe00d5fe1ea6ee
-│                        │     │                   0099b55b557 
-│                        │     ├ Title           : A malicious backend returning a very large number of
-│                        │     │                   trailers could ca ... 
-│                        │     ├ Description     : A malicious backend returning a very large number of
-│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │     │                   due to inefficient trailer deduplication in the net/http
-│                        │     │                   server. The server now handles deduplication of large
-│                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://go.dev/cl/862201                                 
-│                        │     │                  https://go.dev/cl/868107                                 
-│                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/issue/82948                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7037
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0e003c1978537b4 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:e07300be004981e31baca9cccf2bcef25313b5c0166204b40f19e
-│                        │     │                   34d6c95a4ab 
-│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could ... 
-│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could cause excessive allocations in parsing, by
-│                        │     │                   including large numbers of unused RFC 2231 continuation
-│                        │     │                   parameters. This affects net/http.Request form parsing,
-│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-│                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7039
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0e003c1978537b4 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:4bafd4c631d2072bf0867791f1e9c31dadab60544fcb5e6ff93e2
-│                        │     │                   b45086ab452 
-│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name ... 
-│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name in a long header value (filled with spaces or
-│                        │     │                   other parameters) pinned the entire header in memory while
-│                        │     │                   only counting the field and file name against parsing
-│                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870224                                 
-│                        │     │                  https://go.dev/issue/83244                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0e003c1978537b4 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:ce1f48ac1568fd005c769d646fc8197c6791ed4275fccbdc5d1a4
-│                        │     │                   456d63e5b28 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : f0e003c1978537b4 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:d93cf2e342067687cc0fb50b2cbcabeb7a8b8b6fed9b77a66a53d
-│                              │                   df64688dd0a 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:ce1f48ac1568fd005c769d646fc8197c6791ed4275fccbdc5d1a4
+│                              │                   456d63e5b28 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [14] ╭ Target         : usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -4496,7 +4797,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -4508,7 +4813,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -4537,7 +4842,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -4549,8 +4858,225 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97054 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ca9811e69a206d44 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:efc1be3f7968306b9894d9b6b166bd60e6fab0b96590f0a64ecc7
+│                        │     │                   255250a27ac 
+│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum siz ... 
+│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum size of DNS labels, resulting in potential excessive
+│                        │     │                    CPU consumption while processing a long, invalid hostname.
+│                        │     │                   IDNA processing now checks the length of labels for validity
+│                        │     │                    before conversion. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │     │                  https://go.dev/cl/851666                                 
+│                        │     │                  https://go.dev/cl/851765                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/cl/868822                                 
+│                        │     │                  https://go.dev/issue/82374                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ca9811e69a206d44 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:b32e38415f91499b084f097140834238397b1884e94e9c9148aec
+│                        │     │                   2776ce8ae52 
+│                        │     ├ Title           : A malicious backend returning a very large number of
+│                        │     │                   trailers could ca ... 
+│                        │     ├ Description     : A malicious backend returning a very large number of
+│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │     │                   due to inefficient trailer deduplication in the net/http
+│                        │     │                   server. The server now handles deduplication of large
+│                        │     │                   numbers of trailers more efficiently. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │     │                  https://go.dev/cl/862201                                 
+│                        │     │                  https://go.dev/cl/868107                                 
+│                        │     │                  https://go.dev/cl/868481                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/issue/82948                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ca9811e69a206d44 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:c7972d710fac4b5430238717d81228d33e80789cba8e4384726b4
+│                        │     │                   a74d189431c 
+│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could ... 
+│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could cause excessive allocations in parsing, by
+│                        │     │                   including large numbers of unused RFC 2231 continuation
+│                        │     │                   parameters. This affects net/http.Request form parsing,
+│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+│                        │     │                   m 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870223                                 
+│                        │     │                  https://go.dev/issue/83243                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ca9811e69a206d44 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:bffe9feb73417f495cfadf4fee208b35f35accc7c6a9cd702f4b8
+│                        │     │                   9ec77db4804 
+│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name ... 
+│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name in a long header value (filled with spaces or
+│                        │     │                   other parameters) pinned the entire header in memory while
+│                        │     │                   only counting the field and file name against parsing
+│                        │     │                   limits. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870224                                 
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7049
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ca9811e69a206d44 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:45d727b501d741ec9c6c9302ec8dd7aef12b287dff6f6a02c45cc
+│                        │     │                   a3fdf0eae24 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-6859
@@ -4601,7 +5127,6 @@
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
@@ -4641,7 +5166,7 @@
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │     │                  https://go.dev/cl/862185                                     
 │                        │     │                  https://go.dev/issue/82563                                   
 │                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -4652,245 +5177,48 @@
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ca9811e69a206d44 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:efc1be3f7968306b9894d9b6b166bd60e6fab0b96590f0a64ecc7
-│                        │     │                   255250a27ac 
-│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum siz ... 
-│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum size of DNS labels, resulting in potential excessive
-│                        │     │                    CPU consumption while processing a long, invalid hostname.
-│                        │     │                   IDNA processing now checks the length of labels for validity
-│                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │     │                  https://go.dev/cl/851666                                 
-│                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://go.dev/issue/82374                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ca9811e69a206d44 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:b32e38415f91499b084f097140834238397b1884e94e9c9148aec
-│                        │     │                   2776ce8ae52 
-│                        │     ├ Title           : A malicious backend returning a very large number of
-│                        │     │                   trailers could ca ... 
-│                        │     ├ Description     : A malicious backend returning a very large number of
-│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │     │                   due to inefficient trailer deduplication in the net/http
-│                        │     │                   server. The server now handles deduplication of large
-│                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://go.dev/cl/862201                                 
-│                        │     │                  https://go.dev/cl/868107                                 
-│                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/issue/82948                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7037
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ca9811e69a206d44 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:c7972d710fac4b5430238717d81228d33e80789cba8e4384726b4
-│                        │     │                   a74d189431c 
-│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could ... 
-│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could cause excessive allocations in parsing, by
-│                        │     │                   including large numbers of unused RFC 2231 continuation
-│                        │     │                   parameters. This affects net/http.Request form parsing,
-│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-│                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7039
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ca9811e69a206d44 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:bffe9feb73417f495cfadf4fee208b35f35accc7c6a9cd702f4b8
-│                        │     │                   9ec77db4804 
-│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name ... 
-│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name in a long header value (filled with spaces or
-│                        │     │                   other parameters) pinned the entire header in memory while
-│                        │     │                   only counting the field and file name against parsing
-│                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870224                                 
-│                        │     │                  https://go.dev/issue/83244                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ca9811e69a206d44 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:922f7837e9a36e3a5a540311cfc5f00d430cb0af271c0e1ff1498
-│                        │     │                   7b54b111dd4 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : ca9811e69a206d44 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:45d727b501d741ec9c6c9302ec8dd7aef12b287dff6f6a02c45cc
-│                              │                   a3fdf0eae24 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:922f7837e9a36e3a5a540311cfc5f00d430cb0af271c0e1ff1498
+│                              │                   7b54b111dd4 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [15] ╭ Target         : usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -4923,7 +5251,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -4935,7 +5267,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -4964,7 +5296,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -4976,8 +5312,225 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97054 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : b744321f498edb18 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:da4e4322032799a0022ed9d5497226603c8153bf2d25826cb71d5
+│                        │     │                   4cba2da6eac 
+│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum siz ... 
+│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum size of DNS labels, resulting in potential excessive
+│                        │     │                    CPU consumption while processing a long, invalid hostname.
+│                        │     │                   IDNA processing now checks the length of labels for validity
+│                        │     │                    before conversion. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │     │                  https://go.dev/cl/851666                                 
+│                        │     │                  https://go.dev/cl/851765                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/cl/868822                                 
+│                        │     │                  https://go.dev/issue/82374                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : b744321f498edb18 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:1c6a5b92d890110d1fd7a668d518e57bbc70b7ef6830200a0652b
+│                        │     │                   101876b91ff 
+│                        │     ├ Title           : A malicious backend returning a very large number of
+│                        │     │                   trailers could ca ... 
+│                        │     ├ Description     : A malicious backend returning a very large number of
+│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │     │                   due to inefficient trailer deduplication in the net/http
+│                        │     │                   server. The server now handles deduplication of large
+│                        │     │                   numbers of trailers more efficiently. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │     │                  https://go.dev/cl/862201                                 
+│                        │     │                  https://go.dev/cl/868107                                 
+│                        │     │                  https://go.dev/cl/868481                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/issue/82948                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : b744321f498edb18 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:467be1a07ad3f33ced6b92939e97c86d5216da1cdd81c330e6a3c
+│                        │     │                   096dabb0671 
+│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could ... 
+│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could cause excessive allocations in parsing, by
+│                        │     │                   including large numbers of unused RFC 2231 continuation
+│                        │     │                   parameters. This affects net/http.Request form parsing,
+│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+│                        │     │                   m 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870223                                 
+│                        │     │                  https://go.dev/issue/83243                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : b744321f498edb18 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:9d1332ed1905c6df3e0544a125804b7310832025ab24c367f83dd
+│                        │     │                   59e05a4cb20 
+│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name ... 
+│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name in a long header value (filled with spaces or
+│                        │     │                   other parameters) pinned the entire header in memory while
+│                        │     │                   only counting the field and file name against parsing
+│                        │     │                   limits. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870224                                 
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7049
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : b744321f498edb18 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:ce6da78b7b4b468c6b24d2a08535acab721d6a8cbff09f102923b
+│                        │     │                   4b66be625cf 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-6859
@@ -5028,7 +5581,6 @@
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
@@ -5068,7 +5620,7 @@
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │     │                  https://go.dev/cl/862185                                     
 │                        │     │                  https://go.dev/issue/82563                                   
 │                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -5079,245 +5631,48 @@
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : b744321f498edb18 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:da4e4322032799a0022ed9d5497226603c8153bf2d25826cb71d5
-│                        │     │                   4cba2da6eac 
-│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum siz ... 
-│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum size of DNS labels, resulting in potential excessive
-│                        │     │                    CPU consumption while processing a long, invalid hostname.
-│                        │     │                   IDNA processing now checks the length of labels for validity
-│                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │     │                  https://go.dev/cl/851666                                 
-│                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://go.dev/issue/82374                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : b744321f498edb18 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:1c6a5b92d890110d1fd7a668d518e57bbc70b7ef6830200a0652b
-│                        │     │                   101876b91ff 
-│                        │     ├ Title           : A malicious backend returning a very large number of
-│                        │     │                   trailers could ca ... 
-│                        │     ├ Description     : A malicious backend returning a very large number of
-│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │     │                   due to inefficient trailer deduplication in the net/http
-│                        │     │                   server. The server now handles deduplication of large
-│                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://go.dev/cl/862201                                 
-│                        │     │                  https://go.dev/cl/868107                                 
-│                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/issue/82948                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7037
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : b744321f498edb18 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:467be1a07ad3f33ced6b92939e97c86d5216da1cdd81c330e6a3c
-│                        │     │                   096dabb0671 
-│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could ... 
-│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could cause excessive allocations in parsing, by
-│                        │     │                   including large numbers of unused RFC 2231 continuation
-│                        │     │                   parameters. This affects net/http.Request form parsing,
-│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-│                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7039
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : b744321f498edb18 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:9d1332ed1905c6df3e0544a125804b7310832025ab24c367f83dd
-│                        │     │                   59e05a4cb20 
-│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name ... 
-│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name in a long header value (filled with spaces or
-│                        │     │                   other parameters) pinned the entire header in memory while
-│                        │     │                   only counting the field and file name against parsing
-│                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870224                                 
-│                        │     │                  https://go.dev/issue/83244                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : b744321f498edb18 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:c4cb70fecab4001ed2f27d49888a637321a78ca230ef13dedbdaa
-│                        │     │                   f37dab40a86 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : b744321f498edb18 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:ce6da78b7b4b468c6b24d2a08535acab721d6a8cbff09f102923b
-│                              │                   4b66be625cf 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:c4cb70fecab4001ed2f27d49888a637321a78ca230ef13dedbdaa
+│                              │                   f37dab40a86 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [16] ╭ Target         : usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux
 │      │                  _amd64 
 │      ├ Class          : lang-pkgs 
@@ -5351,7 +5706,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -5363,7 +5722,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -5392,7 +5751,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -5404,8 +5767,225 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97054 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:c290b306df71288f6be824bcab97e8a8803ee77b3515018e4bee3
+│                        │     │                   bed10802ee7 
+│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum siz ... 
+│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum size of DNS labels, resulting in potential excessive
+│                        │     │                    CPU consumption while processing a long, invalid hostname.
+│                        │     │                   IDNA processing now checks the length of labels for validity
+│                        │     │                    before conversion. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │     │                  https://go.dev/cl/851666                                 
+│                        │     │                  https://go.dev/cl/851765                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/cl/868822                                 
+│                        │     │                  https://go.dev/issue/82374                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:824144f23789fbb16cb8a794a521381220e7f69be5b16116cfc2b
+│                        │     │                   b43b28f3405 
+│                        │     ├ Title           : A malicious backend returning a very large number of
+│                        │     │                   trailers could ca ... 
+│                        │     ├ Description     : A malicious backend returning a very large number of
+│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │     │                   due to inefficient trailer deduplication in the net/http
+│                        │     │                   server. The server now handles deduplication of large
+│                        │     │                   numbers of trailers more efficiently. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │     │                  https://go.dev/cl/862201                                 
+│                        │     │                  https://go.dev/cl/868107                                 
+│                        │     │                  https://go.dev/cl/868481                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/issue/82948                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:37f813eaf28f48f006ef9fae9c18aaa43c61754fe5d7cfa2b17f5
+│                        │     │                   f39e26e809e 
+│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could ... 
+│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could cause excessive allocations in parsing, by
+│                        │     │                   including large numbers of unused RFC 2231 continuation
+│                        │     │                   parameters. This affects net/http.Request form parsing,
+│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+│                        │     │                   m 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870223                                 
+│                        │     │                  https://go.dev/issue/83243                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:e4e42852ecbb8b9ecd5004ddd8143debfc6355e4a865c7e73b007
+│                        │     │                   d9fbb33aee6 
+│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name ... 
+│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name in a long header value (filled with spaces or
+│                        │     │                   other parameters) pinned the entire header in memory while
+│                        │     │                   only counting the field and file name against parsing
+│                        │     │                   limits. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870224                                 
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7049
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:34aeb367b29e279c0d2c325c9e7ebec3dc62aed52e777b0ec4201
+│                        │     │                   bc87e58d41b 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-6859
@@ -5456,7 +6036,6 @@
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
@@ -5496,7 +6075,7 @@
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │     │                  https://go.dev/cl/862185                                     
 │                        │     │                  https://go.dev/issue/82563                                   
 │                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -5507,245 +6086,48 @@
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:c290b306df71288f6be824bcab97e8a8803ee77b3515018e4bee3
-│                        │     │                   bed10802ee7 
-│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum siz ... 
-│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum size of DNS labels, resulting in potential excessive
-│                        │     │                    CPU consumption while processing a long, invalid hostname.
-│                        │     │                   IDNA processing now checks the length of labels for validity
-│                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │     │                  https://go.dev/cl/851666                                 
-│                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://go.dev/issue/82374                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:824144f23789fbb16cb8a794a521381220e7f69be5b16116cfc2b
-│                        │     │                   b43b28f3405 
-│                        │     ├ Title           : A malicious backend returning a very large number of
-│                        │     │                   trailers could ca ... 
-│                        │     ├ Description     : A malicious backend returning a very large number of
-│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │     │                   due to inefficient trailer deduplication in the net/http
-│                        │     │                   server. The server now handles deduplication of large
-│                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://go.dev/cl/862201                                 
-│                        │     │                  https://go.dev/cl/868107                                 
-│                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/issue/82948                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7037
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:37f813eaf28f48f006ef9fae9c18aaa43c61754fe5d7cfa2b17f5
-│                        │     │                   f39e26e809e 
-│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could ... 
-│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could cause excessive allocations in parsing, by
-│                        │     │                   including large numbers of unused RFC 2231 continuation
-│                        │     │                   parameters. This affects net/http.Request form parsing,
-│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-│                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7039
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:e4e42852ecbb8b9ecd5004ddd8143debfc6355e4a865c7e73b007
-│                        │     │                   d9fbb33aee6 
-│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name ... 
-│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name in a long header value (filled with spaces or
-│                        │     │                   other parameters) pinned the entire header in memory while
-│                        │     │                   only counting the field and file name against parsing
-│                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870224                                 
-│                        │     │                  https://go.dev/issue/83244                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:4977152d73b8cb8bdf41222bac37c149013adcdaec2ab82066194
-│                        │     │                   17461c0def0 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : 52c09fc8b7fb6f6f 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:34aeb367b29e279c0d2c325c9e7ebec3dc62aed52e777b0ec4201
-│                              │                   bc87e58d41b 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:4977152d73b8cb8bdf41222bac37c149013adcdaec2ab82066194
+│                              │                   17461c0def0 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [17] ╭ Target         : usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_l
 │      │                  inux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -5779,7 +6161,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -5791,7 +6177,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -5820,7 +6206,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -5832,8 +6222,225 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97054 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:8eb56839c092e9a8508c2d07af925afe7ca871facc4e22b902ffa
+│                        │     │                   50081710bab 
+│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum siz ... 
+│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum size of DNS labels, resulting in potential excessive
+│                        │     │                    CPU consumption while processing a long, invalid hostname.
+│                        │     │                   IDNA processing now checks the length of labels for validity
+│                        │     │                    before conversion. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │     │                  https://go.dev/cl/851666                                 
+│                        │     │                  https://go.dev/cl/851765                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/cl/868822                                 
+│                        │     │                  https://go.dev/issue/82374                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:7d02f7033b9cb666489919ad3da718690976f39638cfb5924b1dc
+│                        │     │                   64663914b9a 
+│                        │     ├ Title           : A malicious backend returning a very large number of
+│                        │     │                   trailers could ca ... 
+│                        │     ├ Description     : A malicious backend returning a very large number of
+│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │     │                   due to inefficient trailer deduplication in the net/http
+│                        │     │                   server. The server now handles deduplication of large
+│                        │     │                   numbers of trailers more efficiently. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │     │                  https://go.dev/cl/862201                                 
+│                        │     │                  https://go.dev/cl/868107                                 
+│                        │     │                  https://go.dev/cl/868481                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/issue/82948                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:13aecab25c0a88c82d503d7ca2ebc4450c6371688b56bfa3301d6
+│                        │     │                   221df189b25 
+│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could ... 
+│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could cause excessive allocations in parsing, by
+│                        │     │                   including large numbers of unused RFC 2231 continuation
+│                        │     │                   parameters. This affects net/http.Request form parsing,
+│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+│                        │     │                   m 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870223                                 
+│                        │     │                  https://go.dev/issue/83243                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:c848716295cec87389aeb805237eb35cbccd41a9c7a7ff507d017
+│                        │     │                   fa18bce8304 
+│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name ... 
+│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name in a long header value (filled with spaces or
+│                        │     │                   other parameters) pinned the entire header in memory while
+│                        │     │                   only counting the field and file name against parsing
+│                        │     │                   limits. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870224                                 
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7049
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:fc296da71970ce49d6de8dd307ca49911cf851ec9b2652d3ebb32
+│                        │     │                   52bbbe052f5 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-6859
@@ -5884,7 +6491,6 @@
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
@@ -5924,7 +6530,7 @@
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │     │                  https://go.dev/cl/862185                                     
 │                        │     │                  https://go.dev/issue/82563                                   
 │                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -5935,245 +6541,48 @@
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:8eb56839c092e9a8508c2d07af925afe7ca871facc4e22b902ffa
-│                        │     │                   50081710bab 
-│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum siz ... 
-│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum size of DNS labels, resulting in potential excessive
-│                        │     │                    CPU consumption while processing a long, invalid hostname.
-│                        │     │                   IDNA processing now checks the length of labels for validity
-│                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │     │                  https://go.dev/cl/851666                                 
-│                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://go.dev/issue/82374                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:7d02f7033b9cb666489919ad3da718690976f39638cfb5924b1dc
-│                        │     │                   64663914b9a 
-│                        │     ├ Title           : A malicious backend returning a very large number of
-│                        │     │                   trailers could ca ... 
-│                        │     ├ Description     : A malicious backend returning a very large number of
-│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │     │                   due to inefficient trailer deduplication in the net/http
-│                        │     │                   server. The server now handles deduplication of large
-│                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://go.dev/cl/862201                                 
-│                        │     │                  https://go.dev/cl/868107                                 
-│                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/issue/82948                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7037
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:13aecab25c0a88c82d503d7ca2ebc4450c6371688b56bfa3301d6
-│                        │     │                   221df189b25 
-│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could ... 
-│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could cause excessive allocations in parsing, by
-│                        │     │                   including large numbers of unused RFC 2231 continuation
-│                        │     │                   parameters. This affects net/http.Request form parsing,
-│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-│                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7039
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:c848716295cec87389aeb805237eb35cbccd41a9c7a7ff507d017
-│                        │     │                   fa18bce8304 
-│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name ... 
-│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name in a long header value (filled with spaces or
-│                        │     │                   other parameters) pinned the entire header in memory while
-│                        │     │                   only counting the field and file name against parsing
-│                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870224                                 
-│                        │     │                  https://go.dev/issue/83244                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:88bd316c54050b0e7adaac27f0ef8de3a69e4d07865c7297ac17c
-│                        │     │                   da73cc91a76 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : ce4af04ba0ce8c57 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:fc296da71970ce49d6de8dd307ca49911cf851ec9b2652d3ebb32
-│                              │                   52bbbe052f5 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:88bd316c54050b0e7adaac27f0ef8de3a69e4d07865c7297ac17c
+│                              │                   da73cc91a76 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [18] ╭ Target         : usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_dataso
 │      │                  urce_linux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -6241,7 +6650,11 @@
 │                        │     │                    CPU consumption while processing a long, invalid hostname.
 │                        │     │                   IDNA processing now checks the length of labels for validity
 │                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -6253,7 +6666,7 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [2] ╭ VulnerabilityID : CVE-2026-97047 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
@@ -6282,7 +6695,11 @@
 │                        │     │                   due to inefficient trailer deduplication in the net/http
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -6294,8 +6711,225 @@
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97054 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0c39c3481aefdd7 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:f8f4b3f2933bf84871c016ef84b0117b4231999632540c7ba91d8
+│                        │     │                   ca6597bba4b 
+│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum siz ... 
+│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │     │                   maximum size of DNS labels, resulting in potential excessive
+│                        │     │                    CPU consumption while processing a long, invalid hostname.
+│                        │     │                   IDNA processing now checks the length of labels for validity
+│                        │     │                    before conversion. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-770
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │     │                  https://go.dev/cl/851666                                 
+│                        │     │                  https://go.dev/cl/851765                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/cl/868822                                 
+│                        │     │                  https://go.dev/issue/82374                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0c39c3481aefdd7 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:f6d589865c48f47c2173fab08ad491f85d209d0d1a061217b8694
+│                        │     │                   1efd6444d09 
+│                        │     ├ Title           : A malicious backend returning a very large number of
+│                        │     │                   trailers could ca ... 
+│                        │     ├ Description     : A malicious backend returning a very large number of
+│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │     │                   due to inefficient trailer deduplication in the net/http
+│                        │     │                   server. The server now handles deduplication of large
+│                        │     │                   numbers of trailers more efficiently. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │     │                  https://go.dev/cl/862201                                 
+│                        │     │                  https://go.dev/cl/868107                                 
+│                        │     │                  https://go.dev/cl/868481                                 
+│                        │     │                  https://go.dev/cl/868821                                 
+│                        │     │                  https://go.dev/issue/82948                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0c39c3481aefdd7 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:f8898b2d396ad8bcce845e07ccb1b3e155675fab2050c3b22511d
+│                        │     │                   986329485e4 
+│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could ... 
+│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │     │                   header could cause excessive allocations in parsing, by
+│                        │     │                   including large numbers of unused RFC 2231 continuation
+│                        │     │                   parameters. This affects net/http.Request form parsing,
+│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+│                        │     │                   m 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                   
+│                        │     │                  ────────
+│                        │     │                  CWE-1325
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870223                                 
+│                        │     │                  https://go.dev/issue/83243                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7039
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0c39c3481aefdd7 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:3e2e7bf2899bbc4a0442c2a6aa3cc6ac080fd029abff34d1e029e
+│                        │     │                   7cdd2a3d5d3 
+│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name ... 
+│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
+│                        │     │                    file name in a long header value (filled with spaces or
+│                        │     │                   other parameters) pinned the entire header in memory while
+│                        │     │                   only counting the field and file name against parsing
+│                        │     │                   limits. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870224                                 
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7049
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0c39c3481aefdd7 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:7ee92b27d023060df742281fede10035a74a01821ac35161a5f43
+│                        │     │                   b542834ff6a 
+│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content  ... 
+│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │     │                   the content of HTTPS requests sent by a net/http client. If
+│                        │     │                   the client is configured to use an https:// proxy, and the
+│                        │     │                   client sends an unencrypted HTTP request to some target host
+│                        │     │                    via the proxy, the encrypted connection to the proxy was
+│                        │     │                   improperly placed in the client connection pool under the
+│                        │     │                   address of the target host. A subsequent encrypted HTTPS
+│                        │     │                   request to that target would then be sent directly to the
+│                        │     │                   proxy. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-923
+│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/865664                                 
+│                        │     │                  https://go.dev/cl/865947                                 
+│                        │     │                  https://go.dev/cl/867325                                 
+│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [8] ╭ VulnerabilityID : CVE-2026-97054 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-6859
@@ -6346,7 +6980,6 @@
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
@@ -6386,7 +7019,7 @@
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │     │                  https://go.dev/cl/862185                                     
 │                        │     │                  https://go.dev/issue/82563                                   
 │                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -6397,245 +7030,48 @@
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [4] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0c39c3481aefdd7 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:f8f4b3f2933bf84871c016ef84b0117b4231999632540c7ba91d8
-│                        │     │                   ca6597bba4b 
-│                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum siz ... 
-│                        │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │     │                   maximum size of DNS labels, resulting in potential excessive
-│                        │     │                    CPU consumption while processing a long, invalid hostname.
-│                        │     │                   IDNA processing now checks the length of labels for validity
-│                        │     │                    before conversion. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │     │                  https://go.dev/cl/851666                                 
-│                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://go.dev/issue/82374                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [5] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7052
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0c39c3481aefdd7 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:f6d589865c48f47c2173fab08ad491f85d209d0d1a061217b8694
-│                        │     │                   1efd6444d09 
-│                        │     ├ Title           : A malicious backend returning a very large number of
-│                        │     │                   trailers could ca ... 
-│                        │     ├ Description     : A malicious backend returning a very large number of
-│                        │     │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │     │                   due to inefficient trailer deduplication in the net/http
-│                        │     │                   server. The server now handles deduplication of large
-│                        │     │                   numbers of trailers more efficiently. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://go.dev/cl/862201                                 
-│                        │     │                  https://go.dev/cl/868107                                 
-│                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://go.dev/cl/868821                                 
-│                        │     │                  https://go.dev/issue/82948                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97048 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7037
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0c39c3481aefdd7 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:f8898b2d396ad8bcce845e07ccb1b3e155675fab2050c3b22511d
-│                        │     │                   986329485e4 
-│                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could ... 
-│                        │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │     │                   header could cause excessive allocations in parsing, by
-│                        │     │                   including large numbers of unused RFC 2231 continuation
-│                        │     │                   parameters. This affects net/http.Request form parsing,
-│                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-│                        │     │                   m 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97049 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7039
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0c39c3481aefdd7 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:3e2e7bf2899bbc4a0442c2a6aa3cc6ac080fd029abff34d1e029e
-│                        │     │                   7cdd2a3d5d3 
-│                        │     ├ Title           : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name ... 
-│                        │     ├ Description     : A Content-Disposition header containing a small field and/or
-│                        │     │                    file name in a long header value (filled with spaces or
-│                        │     │                   other parameters) pinned the entire header in memory while
-│                        │     │                   only counting the field and file name against parsing
-│                        │     │                   limits. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870224                                 
-│                        │     │                  https://go.dev/issue/83244                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [8] ╭ VulnerabilityID : CVE-2026-97050 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0c39c3481aefdd7 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.27.5 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:7b2170ac96ec5132a5145d001daba5f2398351f09c66afd3f1873
-│                        │     │                   44cf8e85306 
-│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always se ... 
-│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │     │                   (always set by encoding/json, off by default in
-│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
-│                        │     │                    construct a large number of error values, leading to CPU
-│                        │     │                   and/or memory consumption disproportionate to the input
-│                        │     │                   size. 
-│                        │     ├ Severity        : UNKNOWN 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870225                                 
-│                        │     │                  https://go.dev/cl/871243                                 
-│                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [9] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [9] ╭ VulnerabilityID : CVE-2026-97050 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7049
+│                              │                  GO-2026-7038
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : f0c39c3481aefdd7 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.26.12, 1.27.5 
+│                              ├ FixedVersion    : 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:7ee92b27d023060df742281fede10035a74a01821ac35161a5f43
-│                              │                   b542834ff6a 
-│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content  ... 
-│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                              │                   the content of HTTPS requests sent by a net/http client. If
-│                              │                   the client is configured to use an https:// proxy, and the
-│                              │                   client sends an unencrypted HTTP request to some target host
-│                              │                    via the proxy, the encrypted connection to the proxy was
-│                              │                   improperly placed in the client connection pool under the
-│                              │                   address of the target host. A subsequent encrypted HTTPS
-│                              │                   request to that target would then be sent directly to the
-│                              │                   proxy. 
+│                              ├ Fingerprint     : sha256:7b2170ac96ec5132a5145d001daba5f2398351f09c66afd3f1873
+│                              │                   44cf8e85306 
+│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always se ... 
+│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                              │                   (always set by encoding/json, off by default in
+│                              │                   encoding/json/v2), a malicious input could cause decoding to
+│                              │                    construct a large number of error values, leading to CPU
+│                              │                   and/or memory consumption disproportionate to the input
+│                              │                   size. 
 │                              ├ Severity        : UNKNOWN 
+│                              ├ CweIDs                  
+│                              │                  ───────
+│                              │                  CWE-405
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/865664                                 
-│                              │                  https://go.dev/cl/865947                                 
-│                              │                  https://go.dev/cl/867325                                 
-│                              │                  https://go.dev/issue/83349                               
+│                              │                  https://go.dev/cl/870225                                 
+│                              │                  https://go.dev/cl/871243                                 
+│                              │                  https://go.dev/issue/83251                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ├ [19] ╭ Target         : usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -6804,7 +7240,11 @@
 │                        │      │                   excessive CPU consumption while processing a long, invalid
 │                        │      │                   hostname. IDNA processing now checks the length of labels
 │                        │      │                   for validity before conversion. 
-│                        │      ├ Severity        : UNKNOWN 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-770
+│                        │      ├ VendorSeverity   ─ amazon: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -6816,7 +7256,7 @@
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
 │                        ├ [3]  ╭ VulnerabilityID : CVE-2026-97047 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
@@ -6845,7 +7285,11 @@
 │                        │      │                    due to inefficient trailer deduplication in the net/http
 │                        │      │                   server. The server now handles deduplication of large
 │                        │      │                   numbers of trailers more efficiently. 
-│                        │      ├ Severity        : UNKNOWN 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-407
+│                        │      ├ VendorSeverity   ─ amazon: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -6857,8 +7301,225 @@
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [4]  ╭ VulnerabilityID : CVE-2026-97054 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [4]  ╭ VulnerabilityID : CVE-2026-97044 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7051
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : 227ea72f486f7562 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:d5308d16cae4d2763c1c438be09b7d9377cb3d9a1584314f66b8
+│                        │      │                   1a6c082c734e 
+│                        │      ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │      │                   maximum siz ... 
+│                        │      ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+│                        │      │                   maximum size of DNS labels, resulting in potential
+│                        │      │                   excessive CPU consumption while processing a long, invalid
+│                        │      │                   hostname. IDNA processing now checks the length of labels
+│                        │      │                   for validity before conversion. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-770
+│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+│                        │      │                  https://go.dev/cl/851666                                 
+│                        │      │                  https://go.dev/cl/851765                                 
+│                        │      │                  https://go.dev/cl/868821                                 
+│                        │      │                  https://go.dev/cl/868822                                 
+│                        │      │                  https://go.dev/issue/82374                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+│                        ├ [5]  ╭ VulnerabilityID : CVE-2026-97047 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7052
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : 227ea72f486f7562 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:1db710a40e7156106c0560c9c679fe98728df15a85f208cd53ed
+│                        │      │                   ed78dbe83d3d 
+│                        │      ├ Title           : A malicious backend returning a very large number of
+│                        │      │                   trailers could ca ... 
+│                        │      ├ Description     : A malicious backend returning a very large number of
+│                        │      │                   trailers could cause excessive consumption in ReverseProxy,
+│                        │      │                    due to inefficient trailer deduplication in the net/http
+│                        │      │                   server. The server now handles deduplication of large
+│                        │      │                   numbers of trailers more efficiently. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-407
+│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+│                        │      │                  https://go.dev/cl/862201                                 
+│                        │      │                  https://go.dev/cl/868107                                 
+│                        │      │                  https://go.dev/cl/868481                                 
+│                        │      │                  https://go.dev/cl/868821                                 
+│                        │      │                  https://go.dev/issue/82948                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+│                        ├ [6]  ╭ VulnerabilityID : CVE-2026-97048 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7037
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : 227ea72f486f7562 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:8f11c4a95e5e31f15262c7a676fdc2444b716ddd3c7d686760ae
+│                        │      │                   06a3d0ee9bd8 
+│                        │      ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+│                        │      │                   header could ... 
+│                        │      ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+│                        │      │                   header could cause excessive allocations in parsing, by
+│                        │      │                   including large numbers of unused RFC 2231 continuation
+│                        │      │                   parameters. This affects net/http.Request form parsing,
+│                        │      │                   net/http/httputil.ReverseProxy, and
+│                        │      │                   mime/multipart.Reader. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                   
+│                        │      │                  ────────
+│                        │      │                  CWE-1325
+│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://go.dev/cl/870223                                 
+│                        │      │                  https://go.dev/issue/83243                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+│                        ├ [7]  ╭ VulnerabilityID : CVE-2026-97049 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7039
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : 227ea72f486f7562 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:b82fc7a27e705e8d07d3a0be22df4f2c95dc2b9f6b5086143197
+│                        │      │                   4730835a3b15 
+│                        │      ├ Title           : A Content-Disposition header containing a small field
+│                        │      │                   and/or file name ... 
+│                        │      ├ Description     : A Content-Disposition header containing a small field
+│                        │      │                   and/or file name in a long header value (filled with spaces
+│                        │      │                    or other parameters) pinned the entire header in memory
+│                        │      │                   while only counting the field and file name against parsing
+│                        │      │                    limits. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://go.dev/cl/870224                                 
+│                        │      │                  https://go.dev/issue/83244                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+│                        ├ [8]  ╭ VulnerabilityID : CVE-2026-97053 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7049
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : 227ea72f486f7562 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:8df77f2289ccde6710e66e4ac2e11291b89c365d0f26b90b1204
+│                        │      │                   aa60d38da265 
+│                        │      ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                        │      │                   the content  ... 
+│                        │      ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                        │      │                   the content of HTTPS requests sent by a net/http client. If
+│                        │      │                    the client is configured to use an https:// proxy, and the
+│                        │      │                    client sends an unencrypted HTTP request to some target
+│                        │      │                   host via the proxy, the encrypted connection to the proxy
+│                        │      │                   was improperly placed in the client connection pool under
+│                        │      │                   the address of the target host. A subsequent encrypted
+│                        │      │                   HTTPS request to that target would then be sent directly to
+│                        │      │                    the proxy. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-923
+│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://go.dev/cl/865664                                 
+│                        │      │                  https://go.dev/cl/865947                                 
+│                        │      │                  https://go.dev/cl/867325                                 
+│                        │      │                  https://go.dev/issue/83349                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+│                        ├ [9]  ╭ VulnerabilityID : CVE-2026-97054 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
 │                        │      │                  GO-2026-6859
@@ -6910,7 +7571,6 @@
 │                        │      ├ References                                                                    
 │                        │      │                  ─────────────────────────────────────────────────────────────
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                        │      │                  https://bugzilla.redhat.com/2571442                          
 │                        │      │                  https://bugzilla.redhat.com/2571443                          
@@ -6950,7 +7610,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
 │                        │      │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │      │                  https://errata.rockylinux.org/RLSA-2026:102592               
+│                        │      │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                        │      │                  https://go.dev/cl/862185                                     
 │                        │      │                  https://go.dev/issue/82563                                   
 │                        │      │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -6961,245 +7621,48 @@
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
 │                        │      ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │      ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ├ [5]  ╭ VulnerabilityID : CVE-2026-97044 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-7051
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : 227ea72f486f7562 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:d5308d16cae4d2763c1c438be09b7d9377cb3d9a1584314f66b8
-│                        │      │                   1a6c082c734e 
-│                        │      ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │      │                   maximum siz ... 
-│                        │      ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-│                        │      │                   maximum size of DNS labels, resulting in potential
-│                        │      │                   excessive CPU consumption while processing a long, invalid
-│                        │      │                   hostname. IDNA processing now checks the length of labels
-│                        │      │                   for validity before conversion. 
-│                        │      ├ Severity        : UNKNOWN 
-│                        │      ├ References                                                                
-│                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-│                        │      │                  https://go.dev/cl/851666                                 
-│                        │      │                  https://go.dev/cl/851765                                 
-│                        │      │                  https://go.dev/cl/868821                                 
-│                        │      │                  https://go.dev/cl/868822                                 
-│                        │      │                  https://go.dev/issue/82374                               
-│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-│                        ├ [6]  ╭ VulnerabilityID : CVE-2026-97047 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-7052
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : 227ea72f486f7562 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:1db710a40e7156106c0560c9c679fe98728df15a85f208cd53ed
-│                        │      │                   ed78dbe83d3d 
-│                        │      ├ Title           : A malicious backend returning a very large number of
-│                        │      │                   trailers could ca ... 
-│                        │      ├ Description     : A malicious backend returning a very large number of
-│                        │      │                   trailers could cause excessive consumption in ReverseProxy,
-│                        │      │                    due to inefficient trailer deduplication in the net/http
-│                        │      │                   server. The server now handles deduplication of large
-│                        │      │                   numbers of trailers more efficiently. 
-│                        │      ├ Severity        : UNKNOWN 
-│                        │      ├ References                                                                
-│                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │      │                  https://go.dev/cl/862201                                 
-│                        │      │                  https://go.dev/cl/868107                                 
-│                        │      │                  https://go.dev/cl/868481                                 
-│                        │      │                  https://go.dev/cl/868821                                 
-│                        │      │                  https://go.dev/issue/82948                               
-│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-│                        ├ [7]  ╭ VulnerabilityID : CVE-2026-97048 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-7037
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : 227ea72f486f7562 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:8f11c4a95e5e31f15262c7a676fdc2444b716ddd3c7d686760ae
-│                        │      │                   06a3d0ee9bd8 
-│                        │      ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-│                        │      │                   header could ... 
-│                        │      ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-│                        │      │                   header could cause excessive allocations in parsing, by
-│                        │      │                   including large numbers of unused RFC 2231 continuation
-│                        │      │                   parameters. This affects net/http.Request form parsing,
-│                        │      │                   net/http/httputil.ReverseProxy, and
-│                        │      │                   mime/multipart.Reader. 
-│                        │      ├ Severity        : UNKNOWN 
-│                        │      ├ References                                                                
-│                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://go.dev/cl/870223                                 
-│                        │      │                  https://go.dev/issue/83243                               
-│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-│                        ├ [8]  ╭ VulnerabilityID : CVE-2026-97049 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-7039
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : 227ea72f486f7562 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.26.12, 1.27.5 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:b82fc7a27e705e8d07d3a0be22df4f2c95dc2b9f6b5086143197
-│                        │      │                   4730835a3b15 
-│                        │      ├ Title           : A Content-Disposition header containing a small field
-│                        │      │                   and/or file name ... 
-│                        │      ├ Description     : A Content-Disposition header containing a small field
-│                        │      │                   and/or file name in a long header value (filled with spaces
-│                        │      │                    or other parameters) pinned the entire header in memory
-│                        │      │                   while only counting the field and file name against parsing
-│                        │      │                    limits. 
-│                        │      ├ Severity        : UNKNOWN 
-│                        │      ├ References                                                                
-│                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://go.dev/cl/870224                                 
-│                        │      │                  https://go.dev/issue/83244                               
-│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [9]  ╭ VulnerabilityID : CVE-2026-97050 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-7038
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : 227ea72f486f7562 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.27.5 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:c64d43174b37ac614ee48ed5a3fbfc8108931a8d28f3cb631037
-│                        │      │                   9c65e23ec049 
-│                        │      ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │      │                    (always se ... 
-│                        │      ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                        │      │                    (always set by encoding/json, off by default in
-│                        │      │                   encoding/json/v2), a malicious input could cause decoding
-│                        │      │                   to construct a large number of error values, leading to CPU
-│                        │      │                    and/or memory consumption disproportionate to the input
-│                        │      │                   size. 
-│                        │      ├ Severity        : UNKNOWN 
-│                        │      ├ References                                                                
-│                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://go.dev/cl/870225                                 
-│                        │      │                  https://go.dev/cl/871243                                 
-│                        │      │                  https://go.dev/issue/83251                               
-│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                        │      ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-│                        ╰ [10] ╭ VulnerabilityID : CVE-2026-97053 
+│                        ╰ [10] ╭ VulnerabilityID : CVE-2026-97050 
 │                               ├ VendorIDs                    
 │                               │                  ────────────
-│                               │                  GO-2026-7049
+│                               │                  GO-2026-7038
 │                               ├ PkgID           : stdlib@v1.27.3 
 │                               ├ PkgName         : stdlib 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                               │                  ╰ UID : 227ea72f486f7562 
 │                               ├ InstalledVersion: v1.27.3 
-│                               ├ FixedVersion    : 1.26.12, 1.27.5 
+│                               ├ FixedVersion    : 1.27.5 
 │                               ├ Status          : fixed 
 │                               ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
 │                               │                  │         d344b4a3b31a7a94032e6 
 │                               │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
 │                               │                            0fcda4dae9a767e27dd3b 
-│                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                               ├ DataSource       ╭ ID  : govulndb 
 │                               │                  ├ Name: The Go Vulnerability Database 
 │                               │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                               ├ Fingerprint     : sha256:8df77f2289ccde6710e66e4ac2e11291b89c365d0f26b90b1204
-│                               │                   aa60d38da265 
-│                               ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                               │                   the content  ... 
-│                               ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                               │                   the content of HTTPS requests sent by a net/http client. If
-│                               │                    the client is configured to use an https:// proxy, and the
-│                               │                    client sends an unencrypted HTTP request to some target
-│                               │                   host via the proxy, the encrypted connection to the proxy
-│                               │                   was improperly placed in the client connection pool under
-│                               │                   the address of the target host. A subsequent encrypted
-│                               │                   HTTPS request to that target would then be sent directly to
-│                               │                    the proxy. 
+│                               ├ Fingerprint     : sha256:c64d43174b37ac614ee48ed5a3fbfc8108931a8d28f3cb631037
+│                               │                   9c65e23ec049 
+│                               ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                               │                    (always se ... 
+│                               ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                               │                    (always set by encoding/json, off by default in
+│                               │                   encoding/json/v2), a malicious input could cause decoding
+│                               │                   to construct a large number of error values, leading to CPU
+│                               │                    and/or memory consumption disproportionate to the input
+│                               │                   size. 
 │                               ├ Severity        : UNKNOWN 
+│                               ├ CweIDs                  
+│                               │                  ───────
+│                               │                  CWE-405
 │                               ├ References                                                                
 │                               │                  ─────────────────────────────────────────────────────────
-│                               │                  https://go.dev/cl/865664                                 
-│                               │                  https://go.dev/cl/865947                                 
-│                               │                  https://go.dev/cl/867325                                 
-│                               │                  https://go.dev/issue/83349                               
+│                               │                  https://go.dev/cl/870225                                 
+│                               │                  https://go.dev/cl/871243                                 
+│                               │                  https://go.dev/issue/83251                               
 │                               │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                               │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                               ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                               ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+│                               │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                               ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                               ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ╰ [20] ╭ Target         : usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64 
        ├ Class          : lang-pkgs 
        ├ Type           : gobinary 
@@ -7232,7 +7695,11 @@
                          │     │                    CPU consumption while processing a long, invalid hostname.
                          │     │                   IDNA processing now checks the length of labels for validity
                          │     │                    before conversion. 
-                         │     ├ Severity        : UNKNOWN 
+                         │     ├ Severity        : HIGH 
+                         │     ├ CweIDs                  
+                         │     │                  ───────
+                         │     │                  CWE-770
+                         │     ├ VendorSeverity   ─ amazon: 3 
                          │     ├ References                                                                
                          │     │                  ─────────────────────────────────────────────────────────
                          │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -7244,7 +7711,7 @@
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-                         │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
+                         │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
                          ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
                          │     ├ VendorIDs                    
                          │     │                  ────────────
@@ -7273,7 +7740,11 @@
                          │     │                   due to inefficient trailer deduplication in the net/http
                          │     │                   server. The server now handles deduplication of large
                          │     │                   numbers of trailers more efficiently. 
-                         │     ├ Severity        : UNKNOWN 
+                         │     ├ Severity        : HIGH 
+                         │     ├ CweIDs                  
+                         │     │                  ───────
+                         │     │                  CWE-407
+                         │     ├ VendorSeverity   ─ amazon: 3 
                          │     ├ References                                                                
                          │     │                  ─────────────────────────────────────────────────────────
                          │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -7285,8 +7756,225 @@
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-                         │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-                         ├ [2] ╭ VulnerabilityID : CVE-2026-97054 
+                         │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+                         ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
+                         │     ├ VendorIDs                    
+                         │     │                  ────────────
+                         │     │                  GO-2026-7051
+                         │     ├ PkgID           : stdlib@v1.27.3 
+                         │     ├ PkgName         : stdlib 
+                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+                         │     │                  ╰ UID : 7182452de0c4fa6 
+                         │     ├ InstalledVersion: v1.27.3 
+                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
+                         │     ├ Status          : fixed 
+                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+                         │     │                  │         344b4a3b31a7a94032e6 
+                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+                         │     │                            fcda4dae9a767e27dd3b 
+                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
+                         │     ├ DataSource       ╭ ID  : govulndb 
+                         │     │                  ├ Name: The Go Vulnerability Database 
+                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+                         │     ├ Fingerprint     : sha256:07426963c27223afe67fbe1714cf4f855d9959f290c0b28e7cd22
+                         │     │                   3f7f2f9739c 
+                         │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+                         │     │                   maximum siz ... 
+                         │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
+                         │     │                   maximum size of DNS labels, resulting in potential excessive
+                         │     │                    CPU consumption while processing a long, invalid hostname.
+                         │     │                   IDNA processing now checks the length of labels for validity
+                         │     │                    before conversion. 
+                         │     ├ Severity        : HIGH 
+                         │     ├ CweIDs                  
+                         │     │                  ───────
+                         │     │                  CWE-770
+                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ References                                                                
+                         │     │                  ─────────────────────────────────────────────────────────
+                         │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+                         │     │                  https://go.dev/cl/851666                                 
+                         │     │                  https://go.dev/cl/851765                                 
+                         │     │                  https://go.dev/cl/868821                                 
+                         │     │                  https://go.dev/cl/868822                                 
+                         │     │                  https://go.dev/issue/82374                               
+                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+                         │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+                         │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+                         ├ [3] ╭ VulnerabilityID : CVE-2026-97047 
+                         │     ├ VendorIDs                    
+                         │     │                  ────────────
+                         │     │                  GO-2026-7052
+                         │     ├ PkgID           : stdlib@v1.27.3 
+                         │     ├ PkgName         : stdlib 
+                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+                         │     │                  ╰ UID : 7182452de0c4fa6 
+                         │     ├ InstalledVersion: v1.27.3 
+                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
+                         │     ├ Status          : fixed 
+                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+                         │     │                  │         344b4a3b31a7a94032e6 
+                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+                         │     │                            fcda4dae9a767e27dd3b 
+                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
+                         │     ├ DataSource       ╭ ID  : govulndb 
+                         │     │                  ├ Name: The Go Vulnerability Database 
+                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+                         │     ├ Fingerprint     : sha256:1db0984aa4876535e71f0f4b6fc1e8784cfed243b87ea8338b658
+                         │     │                   0129cdc870d 
+                         │     ├ Title           : A malicious backend returning a very large number of
+                         │     │                   trailers could ca ... 
+                         │     ├ Description     : A malicious backend returning a very large number of
+                         │     │                   trailers could cause excessive consumption in ReverseProxy,
+                         │     │                   due to inefficient trailer deduplication in the net/http
+                         │     │                   server. The server now handles deduplication of large
+                         │     │                   numbers of trailers more efficiently. 
+                         │     ├ Severity        : HIGH 
+                         │     ├ CweIDs                  
+                         │     │                  ───────
+                         │     │                  CWE-407
+                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ References                                                                
+                         │     │                  ─────────────────────────────────────────────────────────
+                         │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+                         │     │                  https://go.dev/cl/862201                                 
+                         │     │                  https://go.dev/cl/868107                                 
+                         │     │                  https://go.dev/cl/868481                                 
+                         │     │                  https://go.dev/cl/868821                                 
+                         │     │                  https://go.dev/issue/82948                               
+                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+                         │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+                         │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+                         ├ [4] ╭ VulnerabilityID : CVE-2026-97048 
+                         │     ├ VendorIDs                    
+                         │     │                  ────────────
+                         │     │                  GO-2026-7037
+                         │     ├ PkgID           : stdlib@v1.27.3 
+                         │     ├ PkgName         : stdlib 
+                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+                         │     │                  ╰ UID : 7182452de0c4fa6 
+                         │     ├ InstalledVersion: v1.27.3 
+                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
+                         │     ├ Status          : fixed 
+                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+                         │     │                  │         344b4a3b31a7a94032e6 
+                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+                         │     │                            fcda4dae9a767e27dd3b 
+                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
+                         │     ├ DataSource       ╭ ID  : govulndb 
+                         │     │                  ├ Name: The Go Vulnerability Database 
+                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+                         │     ├ Fingerprint     : sha256:2819756c5369c6df262dc4d4b3fd6900d6271065a632953781117
+                         │     │                   4fffdd658fe 
+                         │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+                         │     │                   header could ... 
+                         │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
+                         │     │                   header could cause excessive allocations in parsing, by
+                         │     │                   including large numbers of unused RFC 2231 continuation
+                         │     │                   parameters. This affects net/http.Request form parsing,
+                         │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
+                         │     │                   m 
+                         │     ├ Severity        : HIGH 
+                         │     ├ CweIDs                   
+                         │     │                  ────────
+                         │     │                  CWE-1325
+                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ References                                                                
+                         │     │                  ─────────────────────────────────────────────────────────
+                         │     │                  https://go.dev/cl/870223                                 
+                         │     │                  https://go.dev/issue/83243                               
+                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+                         │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+                         │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+                         ├ [5] ╭ VulnerabilityID : CVE-2026-97049 
+                         │     ├ VendorIDs                    
+                         │     │                  ────────────
+                         │     │                  GO-2026-7039
+                         │     ├ PkgID           : stdlib@v1.27.3 
+                         │     ├ PkgName         : stdlib 
+                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+                         │     │                  ╰ UID : 7182452de0c4fa6 
+                         │     ├ InstalledVersion: v1.27.3 
+                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
+                         │     ├ Status          : fixed 
+                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+                         │     │                  │         344b4a3b31a7a94032e6 
+                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+                         │     │                            fcda4dae9a767e27dd3b 
+                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
+                         │     ├ DataSource       ╭ ID  : govulndb 
+                         │     │                  ├ Name: The Go Vulnerability Database 
+                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+                         │     ├ Fingerprint     : sha256:89b84db263ecd9a84a5aaf829fd3565303e385f9768e3cb2f77c0
+                         │     │                   1fbd2f03760 
+                         │     ├ Title           : A Content-Disposition header containing a small field and/or
+                         │     │                    file name ... 
+                         │     ├ Description     : A Content-Disposition header containing a small field and/or
+                         │     │                    file name in a long header value (filled with spaces or
+                         │     │                   other parameters) pinned the entire header in memory while
+                         │     │                   only counting the field and file name against parsing
+                         │     │                   limits. 
+                         │     ├ Severity        : HIGH 
+                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ References                                                                
+                         │     │                  ─────────────────────────────────────────────────────────
+                         │     │                  https://go.dev/cl/870224                                 
+                         │     │                  https://go.dev/issue/83244                               
+                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+                         │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+                         │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
+                         ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+                         │     ├ VendorIDs                    
+                         │     │                  ────────────
+                         │     │                  GO-2026-7049
+                         │     ├ PkgID           : stdlib@v1.27.3 
+                         │     ├ PkgName         : stdlib 
+                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+                         │     │                  ╰ UID : 7182452de0c4fa6 
+                         │     ├ InstalledVersion: v1.27.3 
+                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
+                         │     ├ Status          : fixed 
+                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+                         │     │                  │         344b4a3b31a7a94032e6 
+                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+                         │     │                            fcda4dae9a767e27dd3b 
+                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+                         │     ├ DataSource       ╭ ID  : govulndb 
+                         │     │                  ├ Name: The Go Vulnerability Database 
+                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+                         │     ├ Fingerprint     : sha256:c6dc70bf2c2a4f6381320094a828fbea9f70f5ad2c248fbf724dc
+                         │     │                   b0082f19c7c 
+                         │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+                         │     │                   the content  ... 
+                         │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+                         │     │                   the content of HTTPS requests sent by a net/http client. If
+                         │     │                   the client is configured to use an https:// proxy, and the
+                         │     │                   client sends an unencrypted HTTP request to some target host
+                         │     │                    via the proxy, the encrypted connection to the proxy was
+                         │     │                   improperly placed in the client connection pool under the
+                         │     │                   address of the target host. A subsequent encrypted HTTPS
+                         │     │                   request to that target would then be sent directly to the
+                         │     │                   proxy. 
+                         │     ├ Severity        : HIGH 
+                         │     ├ CweIDs                  
+                         │     │                  ───────
+                         │     │                  CWE-923
+                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ References                                                                
+                         │     │                  ─────────────────────────────────────────────────────────
+                         │     │                  https://go.dev/cl/865664                                 
+                         │     │                  https://go.dev/cl/865947                                 
+                         │     │                  https://go.dev/cl/867325                                 
+                         │     │                  https://go.dev/issue/83349                               
+                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+                         │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+                         │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+                         ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
                          │     ├ VendorIDs                    
                          │     │                  ────────────
                          │     │                  GO-2026-6859
@@ -7337,7 +8025,6 @@
                          │     ├ References                                                                    
                          │     │                  ─────────────────────────────────────────────────────────────
                          │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-                         │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
                          │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
                          │     │                  https://bugzilla.redhat.com/2571442                          
                          │     │                  https://bugzilla.redhat.com/2571443                          
@@ -7377,7 +8064,7 @@
                          │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
                          │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
                          │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-                         │     │                  https://errata.rockylinux.org/RLSA-2026:102592               
+                         │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
                          │     │                  https://go.dev/cl/862185                                     
                          │     │                  https://go.dev/issue/82563                                   
                          │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -7388,243 +8075,46 @@
                          │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
                          │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
                          │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-                         ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-                         │     ├ VendorIDs                    
-                         │     │                  ────────────
-                         │     │                  GO-2026-7051
-                         │     ├ PkgID           : stdlib@v1.27.3 
-                         │     ├ PkgName         : stdlib 
-                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-                         │     │                  ╰ UID : 7182452de0c4fa6 
-                         │     ├ InstalledVersion: v1.27.3 
-                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
-                         │     ├ Status          : fixed 
-                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-                         │     │                  │         344b4a3b31a7a94032e6 
-                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-                         │     │                            fcda4dae9a767e27dd3b 
-                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
-                         │     ├ DataSource       ╭ ID  : govulndb 
-                         │     │                  ├ Name: The Go Vulnerability Database 
-                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                         │     ├ Fingerprint     : sha256:07426963c27223afe67fbe1714cf4f855d9959f290c0b28e7cd22
-                         │     │                   3f7f2f9739c 
-                         │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
-                         │     │                   maximum siz ... 
-                         │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
-                         │     │                   maximum size of DNS labels, resulting in potential excessive
-                         │     │                    CPU consumption while processing a long, invalid hostname.
-                         │     │                   IDNA processing now checks the length of labels for validity
-                         │     │                    before conversion. 
-                         │     ├ Severity        : UNKNOWN 
-                         │     ├ References                                                                
-                         │     │                  ─────────────────────────────────────────────────────────
-                         │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
-                         │     │                  https://go.dev/cl/851666                                 
-                         │     │                  https://go.dev/cl/851765                                 
-                         │     │                  https://go.dev/cl/868821                                 
-                         │     │                  https://go.dev/cl/868822                                 
-                         │     │                  https://go.dev/issue/82374                               
-                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                         │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
-                         │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-                         │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
-                         ├ [4] ╭ VulnerabilityID : CVE-2026-97047 
-                         │     ├ VendorIDs                    
-                         │     │                  ────────────
-                         │     │                  GO-2026-7052
-                         │     ├ PkgID           : stdlib@v1.27.3 
-                         │     ├ PkgName         : stdlib 
-                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-                         │     │                  ╰ UID : 7182452de0c4fa6 
-                         │     ├ InstalledVersion: v1.27.3 
-                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
-                         │     ├ Status          : fixed 
-                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-                         │     │                  │         344b4a3b31a7a94032e6 
-                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-                         │     │                            fcda4dae9a767e27dd3b 
-                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
-                         │     ├ DataSource       ╭ ID  : govulndb 
-                         │     │                  ├ Name: The Go Vulnerability Database 
-                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                         │     ├ Fingerprint     : sha256:1db0984aa4876535e71f0f4b6fc1e8784cfed243b87ea8338b658
-                         │     │                   0129cdc870d 
-                         │     ├ Title           : A malicious backend returning a very large number of
-                         │     │                   trailers could ca ... 
-                         │     ├ Description     : A malicious backend returning a very large number of
-                         │     │                   trailers could cause excessive consumption in ReverseProxy,
-                         │     │                   due to inefficient trailer deduplication in the net/http
-                         │     │                   server. The server now handles deduplication of large
-                         │     │                   numbers of trailers more efficiently. 
-                         │     ├ Severity        : UNKNOWN 
-                         │     ├ References                                                                
-                         │     │                  ─────────────────────────────────────────────────────────
-                         │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-                         │     │                  https://go.dev/cl/862201                                 
-                         │     │                  https://go.dev/cl/868107                                 
-                         │     │                  https://go.dev/cl/868481                                 
-                         │     │                  https://go.dev/cl/868821                                 
-                         │     │                  https://go.dev/issue/82948                               
-                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                         │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
-                         │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-                         │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
-                         ├ [5] ╭ VulnerabilityID : CVE-2026-97048 
-                         │     ├ VendorIDs                    
-                         │     │                  ────────────
-                         │     │                  GO-2026-7037
-                         │     ├ PkgID           : stdlib@v1.27.3 
-                         │     ├ PkgName         : stdlib 
-                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-                         │     │                  ╰ UID : 7182452de0c4fa6 
-                         │     ├ InstalledVersion: v1.27.3 
-                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
-                         │     ├ Status          : fixed 
-                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-                         │     │                  │         344b4a3b31a7a94032e6 
-                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-                         │     │                            fcda4dae9a767e27dd3b 
-                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
-                         │     ├ DataSource       ╭ ID  : govulndb 
-                         │     │                  ├ Name: The Go Vulnerability Database 
-                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                         │     ├ Fingerprint     : sha256:2819756c5369c6df262dc4d4b3fd6900d6271065a632953781117
-                         │     │                   4fffdd658fe 
-                         │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
-                         │     │                   header could ... 
-                         │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
-                         │     │                   header could cause excessive allocations in parsing, by
-                         │     │                   including large numbers of unused RFC 2231 continuation
-                         │     │                   parameters. This affects net/http.Request form parsing,
-                         │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
-                         │     │                   m 
-                         │     ├ Severity        : UNKNOWN 
-                         │     ├ References                                                                
-                         │     │                  ─────────────────────────────────────────────────────────
-                         │     │                  https://go.dev/cl/870223                                 
-                         │     │                  https://go.dev/issue/83243                               
-                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                         │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
-                         │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-                         │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
-                         ├ [6] ╭ VulnerabilityID : CVE-2026-97049 
-                         │     ├ VendorIDs                    
-                         │     │                  ────────────
-                         │     │                  GO-2026-7039
-                         │     ├ PkgID           : stdlib@v1.27.3 
-                         │     ├ PkgName         : stdlib 
-                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-                         │     │                  ╰ UID : 7182452de0c4fa6 
-                         │     ├ InstalledVersion: v1.27.3 
-                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
-                         │     ├ Status          : fixed 
-                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-                         │     │                  │         344b4a3b31a7a94032e6 
-                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-                         │     │                            fcda4dae9a767e27dd3b 
-                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
-                         │     ├ DataSource       ╭ ID  : govulndb 
-                         │     │                  ├ Name: The Go Vulnerability Database 
-                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                         │     ├ Fingerprint     : sha256:89b84db263ecd9a84a5aaf829fd3565303e385f9768e3cb2f77c0
-                         │     │                   1fbd2f03760 
-                         │     ├ Title           : A Content-Disposition header containing a small field and/or
-                         │     │                    file name ... 
-                         │     ├ Description     : A Content-Disposition header containing a small field and/or
-                         │     │                    file name in a long header value (filled with spaces or
-                         │     │                   other parameters) pinned the entire header in memory while
-                         │     │                   only counting the field and file name against parsing
-                         │     │                   limits. 
-                         │     ├ Severity        : UNKNOWN 
-                         │     ├ References                                                                
-                         │     │                  ─────────────────────────────────────────────────────────
-                         │     │                  https://go.dev/cl/870224                                 
-                         │     │                  https://go.dev/issue/83244                               
-                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                         │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
-                         │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-                         │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-                         ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
-                         │     ├ VendorIDs                    
-                         │     │                  ────────────
-                         │     │                  GO-2026-7038
-                         │     ├ PkgID           : stdlib@v1.27.3 
-                         │     ├ PkgName         : stdlib 
-                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-                         │     │                  ╰ UID : 7182452de0c4fa6 
-                         │     ├ InstalledVersion: v1.27.3 
-                         │     ├ FixedVersion    : 1.27.5 
-                         │     ├ Status          : fixed 
-                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-                         │     │                  │         344b4a3b31a7a94032e6 
-                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-                         │     │                            fcda4dae9a767e27dd3b 
-                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
-                         │     ├ DataSource       ╭ ID  : govulndb 
-                         │     │                  ├ Name: The Go Vulnerability Database 
-                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                         │     ├ Fingerprint     : sha256:cd05948470c2eca4c0c542a0e89c46f6f7930fbbc08d0921ae92c
-                         │     │                   54a762c1c0c 
-                         │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-                         │     │                   (always se ... 
-                         │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-                         │     │                   (always set by encoding/json, off by default in
-                         │     │                   encoding/json/v2), a malicious input could cause decoding to
-                         │     │                    construct a large number of error values, leading to CPU
-                         │     │                   and/or memory consumption disproportionate to the input
-                         │     │                   size. 
-                         │     ├ Severity        : UNKNOWN 
-                         │     ├ References                                                                
-                         │     │                  ─────────────────────────────────────────────────────────
-                         │     │                  https://go.dev/cl/870225                                 
-                         │     │                  https://go.dev/cl/871243                                 
-                         │     │                  https://go.dev/issue/83251                               
-                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                         │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-                         │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-                         │     ╰ LastModifiedDate: 2026-12-11T23:17:56.623Z 
-                         ╰ [8] ╭ VulnerabilityID : CVE-2026-97053 
+                         ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
                                ├ VendorIDs                    
                                │                  ────────────
-                               │                  GO-2026-7049
+                               │                  GO-2026-7038
                                ├ PkgID           : stdlib@v1.27.3 
                                ├ PkgName         : stdlib 
                                ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
                                │                  ╰ UID : 7182452de0c4fa6 
                                ├ InstalledVersion: v1.27.3 
-                               ├ FixedVersion    : 1.26.12, 1.27.5 
+                               ├ FixedVersion    : 1.27.5 
                                ├ Status          : fixed 
                                ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
                                │                  │         344b4a3b31a7a94032e6 
                                │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
                                │                            fcda4dae9a767e27dd3b 
-                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
                                ├ DataSource       ╭ ID  : govulndb 
                                │                  ├ Name: The Go Vulnerability Database 
                                │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                               ├ Fingerprint     : sha256:c6dc70bf2c2a4f6381320094a828fbea9f70f5ad2c248fbf724dc
-                               │                   b0082f19c7c 
-                               ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-                               │                   the content  ... 
-                               ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-                               │                   the content of HTTPS requests sent by a net/http client. If
-                               │                   the client is configured to use an https:// proxy, and the
-                               │                   client sends an unencrypted HTTP request to some target host
-                               │                    via the proxy, the encrypted connection to the proxy was
-                               │                   improperly placed in the client connection pool under the
-                               │                   address of the target host. A subsequent encrypted HTTPS
-                               │                   request to that target would then be sent directly to the
-                               │                   proxy. 
+                               ├ Fingerprint     : sha256:cd05948470c2eca4c0c542a0e89c46f6f7930fbbc08d0921ae92c
+                               │                   54a762c1c0c 
+                               ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+                               │                   (always se ... 
+                               ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+                               │                   (always set by encoding/json, off by default in
+                               │                   encoding/json/v2), a malicious input could cause decoding to
+                               │                    construct a large number of error values, leading to CPU
+                               │                   and/or memory consumption disproportionate to the input
+                               │                   size. 
                                ├ Severity        : UNKNOWN 
+                               ├ CweIDs                  
+                               │                  ───────
+                               │                  CWE-405
                                ├ References                                                                
                                │                  ─────────────────────────────────────────────────────────
-                               │                  https://go.dev/cl/865664                                 
-                               │                  https://go.dev/cl/865947                                 
-                               │                  https://go.dev/cl/867325                                 
-                               │                  https://go.dev/issue/83349                               
+                               │                  https://go.dev/cl/870225                                 
+                               │                  https://go.dev/cl/871243                                 
+                               │                  https://go.dev/issue/83251                               
                                │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                               │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-                               ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-                               ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
+                               │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+                               ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+                               ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
 ```
