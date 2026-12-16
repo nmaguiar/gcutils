@@ -1556,7 +1556,7 @@
 │                        │     │                  https://bugzilla.redhat.com/2571442                          
 │                        │     │                  https://bugzilla.redhat.com/2571443                          
 │                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
+│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
 │                        │     │                  https://bugzilla.redhat.com/2571446                          
 │                        │     │                  https://bugzilla.redhat.com/2571447                          
 │                        │     │                  https://bugzilla.redhat.com/2571448                          
@@ -3799,9 +3799,9 @@
 │                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
 │                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 │                        ├ [3] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                                            
-│                        │     │                  ────────────────────────────────────
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
 │                        │     ├ PkgID           : stdlib@v1.27.3 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
@@ -3958,7 +3958,7 @@
 │                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-7038
+│                        │     │                  GO-2026-7052
 │                        │     ├ PkgID           : stdlib@v1.27.3 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
