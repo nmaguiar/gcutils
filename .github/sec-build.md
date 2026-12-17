@@ -46,7 +46,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -56,6 +57,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -91,7 +94,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -101,6 +105,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -136,7 +142,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -146,6 +153,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -181,7 +190,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -191,6 +201,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -224,15 +236,18 @@
 │                        │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader.[
 │                        │     │                   m 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ CweIDs                   
-│                        │     │                  ────────
-│                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                       
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7038
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -265,104 +280,116 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-7049
+│                        │     │                  GO-2026-7038
 │                        │     ├ PkgID           : stdlib@v1.27.4 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                        │     │                  ╰ UID : 2076d26db3c2c4fa 
 │                        │     ├ InstalledVersion: v1.27.4 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ FixedVersion    : 1.27.5 
 │                        │     ├ Status          : fixed 
 │                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                        │     │                  │         344b4a3b31a7a94032e6 
 │                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                        │     ├ DataSource       ╭ ID  : govulndb 
 │                        │     │                  ├ Name: The Go Vulnerability Database 
 │                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:bc2740eb341ec93143eb5d97c986ae59f74e5ce91e9cbb3fdbc51
-│                        │     │                   fd3fbb5d49f 
-│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                        │     │                   the content  ... 
-│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                        │     │                   the content of HTTPS requests sent by a net/http client. If
-│                        │     │                   the client is configured to use an https:// proxy, and the
-│                        │     │                   client sends an unencrypted HTTP request to some target host
-│                        │     │                    via the proxy, the encrypted connection to the proxy was
-│                        │     │                   improperly placed in the client connection pool under the
-│                        │     │                   address of the target host. A subsequent encrypted HTTPS
-│                        │     │                   request to that target would then be sent directly to the
-│                        │     │                   proxy. 
+│                        │     ├ Fingerprint     : sha256:0e265501db8349719525aed580facc069a62f2f7f368e3411e675
+│                        │     │                   a198ee778ec 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
 │                        │     ├ Severity        : HIGH 
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
-│                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/865664                                 
-│                        │     │                  https://go.dev/cl/865947                                 
-│                        │     │                  https://go.dev/cl/867325                                 
-│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-7049
 │                              ├ PkgID           : stdlib@v1.27.4 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                              │                  ╰ UID : 2076d26db3c2c4fa 
 │                              ├ InstalledVersion: v1.27.4 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.12, 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:0e265501db8349719525aed580facc069a62f2f7f368e3411e675
-│                              │                   a198ee778ec 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:bc2740eb341ec93143eb5d97c986ae59f74e5ce91e9cbb3fdbc51
+│                              │                   fd3fbb5d49f 
+│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                              │                   the content  ... 
+│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                              │                   the content of HTTPS requests sent by a net/http client. If
+│                              │                   the client is configured to use an https:// proxy, and the
+│                              │                   client sends an unencrypted HTTP request to some target host
+│                              │                    via the proxy, the encrypted connection to the proxy was
+│                              │                   improperly placed in the client connection pool under the
+│                              │                   address of the target host. A subsequent encrypted HTTPS
+│                              │                   request to that target would then be sent directly to the
+│                              │                   proxy. 
+│                              ├ Severity        : HIGH 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
+│                              │                  CWE-923
+│                              ├ VendorSeverity   ╭ amazon     : 3 
+│                              │                  ╰ oracle-oval: 3 
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
+│                              │                  https://go.dev/cl/865664                                 
+│                              │                  https://go.dev/cl/865947                                 
+│                              │                  https://go.dev/cl/867325                                 
+│                              │                  https://go.dev/issue/83349                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
 ├ [4]  ╭ Target         : usr/bin/promtool 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -399,7 +426,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -409,6 +437,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -444,7 +474,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -454,6 +485,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -489,7 +522,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -499,6 +533,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -534,7 +570,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -544,6 +581,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -580,12 +619,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -618,104 +660,116 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-7049
+│                        │     │                  GO-2026-7038
 │                        │     ├ PkgID           : stdlib@v1.27.4 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                        │     │                  ╰ UID : 7aa912e51a881ac2 
 │                        │     ├ InstalledVersion: v1.27.4 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ FixedVersion    : 1.27.5 
 │                        │     ├ Status          : fixed 
 │                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                        │     │                  │         344b4a3b31a7a94032e6 
 │                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                        │     ├ DataSource       ╭ ID  : govulndb 
 │                        │     │                  ├ Name: The Go Vulnerability Database 
 │                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:44256ccf7730149c6056030bc68126060a12adba306e53038f124
-│                        │     │                   aff9d2f6599 
-│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                        │     │                   the content  ... 
-│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                        │     │                   the content of HTTPS requests sent by a net/http client. If
-│                        │     │                   the client is configured to use an https:// proxy, and the
-│                        │     │                   client sends an unencrypted HTTP request to some target host
-│                        │     │                    via the proxy, the encrypted connection to the proxy was
-│                        │     │                   improperly placed in the client connection pool under the
-│                        │     │                   address of the target host. A subsequent encrypted HTTPS
-│                        │     │                   request to that target would then be sent directly to the
-│                        │     │                   proxy. 
+│                        │     ├ Fingerprint     : sha256:f437730d1a35e2fa63b1c6f0c0f3a0e8f3420f88010c5c1f060bf
+│                        │     │                   f92bca253e0 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
 │                        │     ├ Severity        : HIGH 
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
-│                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/865664                                 
-│                        │     │                  https://go.dev/cl/865947                                 
-│                        │     │                  https://go.dev/cl/867325                                 
-│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://go.dev/issue/83244                               
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-7049
 │                              ├ PkgID           : stdlib@v1.27.4 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                              │                  ╰ UID : 7aa912e51a881ac2 
 │                              ├ InstalledVersion: v1.27.4 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.12, 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:f437730d1a35e2fa63b1c6f0c0f3a0e8f3420f88010c5c1f060bf
-│                              │                   f92bca253e0 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:44256ccf7730149c6056030bc68126060a12adba306e53038f124
+│                              │                   aff9d2f6599 
+│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                              │                   the content  ... 
+│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                              │                   the content of HTTPS requests sent by a net/http client. If
+│                              │                   the client is configured to use an https:// proxy, and the
+│                              │                   client sends an unencrypted HTTP request to some target host
+│                              │                    via the proxy, the encrypted connection to the proxy was
+│                              │                   improperly placed in the client connection pool under the
+│                              │                   address of the target host. A subsequent encrypted HTTPS
+│                              │                   request to that target would then be sent directly to the
+│                              │                   proxy. 
+│                              ├ Severity        : HIGH 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
+│                              │                  CWE-923
+│                              ├ VendorSeverity   ╭ amazon     : 3 
+│                              │                  ╰ oracle-oval: 3 
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
+│                              │                  https://go.dev/cl/865664                                 
+│                              │                  https://go.dev/cl/865947                                 
+│                              │                  https://go.dev/cl/867325                                 
+│                              │                  https://go.dev/issue/83349                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
 ├ [5]  ╭ Target         : usr/share/grafana/bin/grafana 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -752,7 +806,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -762,6 +817,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -797,7 +854,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -807,6 +865,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -842,7 +902,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -852,6 +913,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -887,7 +950,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -897,6 +961,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -933,12 +999,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -971,104 +1040,116 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                       
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-7049
+│                        │     │                  GO-2026-7038
 │                        │     ├ PkgID           : stdlib@v1.27.4 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                        │     │                  ╰ UID : b54fb7aef4f36323 
 │                        │     ├ InstalledVersion: v1.27.4 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ FixedVersion    : 1.27.5 
 │                        │     ├ Status          : fixed 
 │                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                        │     │                  │         344b4a3b31a7a94032e6 
 │                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                        │     ├ DataSource       ╭ ID  : govulndb 
 │                        │     │                  ├ Name: The Go Vulnerability Database 
 │                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:f596c66604ee42290c49701a06760ab6fa99ddd959ad38d196a73
-│                        │     │                   f49b8b73cb8 
-│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                        │     │                   the content  ... 
-│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                        │     │                   the content of HTTPS requests sent by a net/http client. If
-│                        │     │                   the client is configured to use an https:// proxy, and the
-│                        │     │                   client sends an unencrypted HTTP request to some target host
-│                        │     │                    via the proxy, the encrypted connection to the proxy was
-│                        │     │                   improperly placed in the client connection pool under the
-│                        │     │                   address of the target host. A subsequent encrypted HTTPS
-│                        │     │                   request to that target would then be sent directly to the
-│                        │     │                   proxy. 
+│                        │     ├ Fingerprint     : sha256:c2a64dccf1b6de92e3115515671c68b57af611de890373db49224
+│                        │     │                   9a440a4dcf9 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
 │                        │     ├ Severity        : HIGH 
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
-│                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/865664                                 
-│                        │     │                  https://go.dev/cl/865947                                 
-│                        │     │                  https://go.dev/cl/867325                                 
-│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-7049
 │                              ├ PkgID           : stdlib@v1.27.4 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                              │                  ╰ UID : b54fb7aef4f36323 
 │                              ├ InstalledVersion: v1.27.4 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.12, 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:c2a64dccf1b6de92e3115515671c68b57af611de890373db49224
-│                              │                   9a440a4dcf9 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:f596c66604ee42290c49701a06760ab6fa99ddd959ad38d196a73
+│                              │                   f49b8b73cb8 
+│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                              │                   the content  ... 
+│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                              │                   the content of HTTPS requests sent by a net/http client. If
+│                              │                   the client is configured to use an https:// proxy, and the
+│                              │                   client sends an unencrypted HTTP request to some target host
+│                              │                    via the proxy, the encrypted connection to the proxy was
+│                              │                   improperly placed in the client connection pool under the
+│                              │                   address of the target host. A subsequent encrypted HTTPS
+│                              │                   request to that target would then be sent directly to the
+│                              │                   proxy. 
+│                              ├ Severity        : HIGH 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
+│                              │                  CWE-923
+│                              ├ VendorSeverity   ╭ amazon     : 3 
+│                              │                  ╰ oracle-oval: 3 
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
+│                              │                  https://go.dev/cl/865664                                 
+│                              │                  https://go.dev/cl/865947                                 
+│                              │                  https://go.dev/cl/867325                                 
+│                              │                  https://go.dev/issue/83349                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
 ├ [6]  ╭ Target         : usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_l
 │      │                  inux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -1106,7 +1187,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -1116,6 +1198,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -1151,16 +1235,19 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
 │                        │     │                  https://go.dev/cl/862201                                 
 │                        │     │                  https://go.dev/cl/868107                                 
 │                        │     │                  https://go.dev/cl/868481                                 
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -1196,7 +1283,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -1206,6 +1294,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -1241,7 +1331,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -1251,6 +1342,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -1287,12 +1380,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -1325,16 +1421,67 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7038
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:9a8a4038f3baa55a6bcd7b320c4f7aa3d95b9a539199f088e0b61
+│                        │     │                   e0a4496da54 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-7049
@@ -1370,7 +1517,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/865664                                 
@@ -1378,152 +1526,113 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-6859
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 1dd1a71c78bd7fc2 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:5b138ee8c3967eec64bb80b7c0fdeea640f3197c30d3806eab615
-│                        │     │                   e1ef895aaf6 
-│                        │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │     │                   condition when handling oversized HTTP/1 requests 
-│                        │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-│                        │     │                    "Connection: close" header is automatically set without
-│                        │     │                   synchronization, which might race with another header being
-│                        │     │                   set explicitly in the server handler. As a result, an HTTP/1
-│                        │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-│                        │     │                   crash due to runtime panic if its handler reads the request
-│                        │     │                   body concurrently with writing the response header. 
-│                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-362
-│                        │     │                  CWE-820
-│                        │     ├ VendorSeverity   ╭ alma       : 2 
-│                        │     │                  ├ amazon     : 3 
-│                        │     │                  ├ bitnami    : 2 
-│                        │     │                  ├ oracle-oval: 2 
-│                        │     │                  ├ photon     : 2 
-│                        │     │                  ├ redhat     : 2 
-│                        │     │                  ╰ rocky      : 2 
-│                        │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                  │         │           N/A:H 
-│                        │     │                  │         ╰ V3Score : 5.9 
-│                        │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                            │           N/A:H 
-│                        │     │                            ╰ V3Score : 5.9 
-│                        │     ├ References                                                                    
-│                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │     │                  https://bugzilla.redhat.com/2571442                          
-│                        │     │                  https://bugzilla.redhat.com/2571443                          
-│                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://bugzilla.redhat.com/2571446                          
-│                        │     │                  https://bugzilla.redhat.com/2571447                          
-│                        │     │                  https://bugzilla.redhat.com/2571448                          
-│                        │     │                  https://bugzilla.redhat.com/2571449                          
-│                        │     │                  https://bugzilla.redhat.com/2571450                          
-│                        │     │                  https://bugzilla.redhat.com/2571451                          
-│                        │     │                  https://bugzilla.redhat.com/2571452                          
-│                        │     │                  https://bugzilla.redhat.com/2571453                          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │     │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │     │                  https://go.dev/cl/862185                                     
-│                        │     │                  https://go.dev/issue/82563                                   
-│                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97054 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-6859
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : 1dd1a71c78bd7fc2 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.11, 1.27.4 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:9a8a4038f3baa55a6bcd7b320c4f7aa3d95b9a539199f088e0b61
-│                              │                   e0a4496da54 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:5b138ee8c3967eec64bb80b7c0fdeea640f3197c30d3806eab615
+│                              │                   e1ef895aaf6 
+│                              ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                              │                   condition when handling oversized HTTP/1 requests 
+│                              ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+│                              │                    "Connection: close" header is automatically set without
+│                              │                   synchronization, which might race with another header being
+│                              │                   set explicitly in the server handler. As a result, an HTTP/1
+│                              │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+│                              │                   crash due to runtime panic if its handler reads the request
+│                              │                   body concurrently with writing the response header. 
+│                              ├ Severity        : MEDIUM 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
-│                              ├ References                                                                
-│                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  CWE-362
+│                              │                  CWE-820
+│                              ├ VendorSeverity   ╭ alma       : 2 
+│                              │                  ├ amazon     : 3 
+│                              │                  ├ bitnami    : 2 
+│                              │                  ├ oracle-oval: 2 
+│                              │                  ├ photon     : 2 
+│                              │                  ├ redhat     : 2 
+│                              │                  ╰ rocky      : 2 
+│                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                  │         │           N/A:H 
+│                              │                  │         ╰ V3Score : 5.9 
+│                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                            │           N/A:H 
+│                              │                            ╰ V3Score : 5.9 
+│                              ├ References                                                                    
+│                              │                  ─────────────────────────────────────────────────────────────
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                              │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                              │                  https://bugzilla.redhat.com/2571442                          
+│                              │                  https://bugzilla.redhat.com/2571443                          
+│                              │                  https://bugzilla.redhat.com/2571444                          
+│                              │                  https://bugzilla.redhat.com/2571445                          
+│                              │                  https://bugzilla.redhat.com/2571446                          
+│                              │                  https://bugzilla.redhat.com/2571447                          
+│                              │                  https://bugzilla.redhat.com/2571448                          
+│                              │                  https://bugzilla.redhat.com/2571449                          
+│                              │                  https://bugzilla.redhat.com/2571450                          
+│                              │                  https://bugzilla.redhat.com/2571451                          
+│                              │                  https://bugzilla.redhat.com/2571452                          
+│                              │                  https://bugzilla.redhat.com/2571453                          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                              │                  https://creativecommons.org/licenses/by/4.0/                 
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                              │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                              │                  https://go.dev/cl/862185                                     
+│                              │                  https://go.dev/issue/82563                                   
+│                              │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                              │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                              │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [7]  ╭ Target         : usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_dataso
 │      │                  urce_linux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -1561,7 +1670,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -1571,6 +1681,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -1606,7 +1718,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -1616,6 +1729,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -1651,7 +1766,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -1661,6 +1777,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -1696,7 +1814,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -1706,6 +1825,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -1742,12 +1863,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -1780,16 +1904,67 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7038
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 42c697bd1adfd28c 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:7a3bbff32c7107d268d816bb117065d61042986c00b89c5506e55
+│                        │     │                   68eed2244ab 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-7049
@@ -1825,7 +2000,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/865664                                 
@@ -1833,152 +2009,113 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-6859
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 42c697bd1adfd28c 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:416babd31f88bf59bca43f6809e1fba5edd1dbb42f9f03491e4a8
-│                        │     │                   51c16efa94f 
-│                        │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │     │                   condition when handling oversized HTTP/1 requests 
-│                        │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-│                        │     │                    "Connection: close" header is automatically set without
-│                        │     │                   synchronization, which might race with another header being
-│                        │     │                   set explicitly in the server handler. As a result, an HTTP/1
-│                        │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-│                        │     │                   crash due to runtime panic if its handler reads the request
-│                        │     │                   body concurrently with writing the response header. 
-│                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-362
-│                        │     │                  CWE-820
-│                        │     ├ VendorSeverity   ╭ alma       : 2 
-│                        │     │                  ├ amazon     : 3 
-│                        │     │                  ├ bitnami    : 2 
-│                        │     │                  ├ oracle-oval: 2 
-│                        │     │                  ├ photon     : 2 
-│                        │     │                  ├ redhat     : 2 
-│                        │     │                  ╰ rocky      : 2 
-│                        │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                  │         │           N/A:H 
-│                        │     │                  │         ╰ V3Score : 5.9 
-│                        │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                            │           N/A:H 
-│                        │     │                            ╰ V3Score : 5.9 
-│                        │     ├ References                                                                    
-│                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │     │                  https://bugzilla.redhat.com/2571442                          
-│                        │     │                  https://bugzilla.redhat.com/2571443                          
-│                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://bugzilla.redhat.com/2571446                          
-│                        │     │                  https://bugzilla.redhat.com/2571447                          
-│                        │     │                  https://bugzilla.redhat.com/2571448                          
-│                        │     │                  https://bugzilla.redhat.com/2571449                          
-│                        │     │                  https://bugzilla.redhat.com/2571450                          
-│                        │     │                  https://bugzilla.redhat.com/2571451                          
-│                        │     │                  https://bugzilla.redhat.com/2571452                          
-│                        │     │                  https://bugzilla.redhat.com/2571453                          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │     │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │     │                  https://go.dev/cl/862185                                     
-│                        │     │                  https://go.dev/issue/82563                                   
-│                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97054 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-6859
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : 42c697bd1adfd28c 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.11, 1.27.4 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:7a3bbff32c7107d268d816bb117065d61042986c00b89c5506e55
-│                              │                   68eed2244ab 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:416babd31f88bf59bca43f6809e1fba5edd1dbb42f9f03491e4a8
+│                              │                   51c16efa94f 
+│                              ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                              │                   condition when handling oversized HTTP/1 requests 
+│                              ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+│                              │                    "Connection: close" header is automatically set without
+│                              │                   synchronization, which might race with another header being
+│                              │                   set explicitly in the server handler. As a result, an HTTP/1
+│                              │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+│                              │                   crash due to runtime panic if its handler reads the request
+│                              │                   body concurrently with writing the response header. 
+│                              ├ Severity        : MEDIUM 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
-│                              ├ References                                                                
-│                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  CWE-362
+│                              │                  CWE-820
+│                              ├ VendorSeverity   ╭ alma       : 2 
+│                              │                  ├ amazon     : 3 
+│                              │                  ├ bitnami    : 2 
+│                              │                  ├ oracle-oval: 2 
+│                              │                  ├ photon     : 2 
+│                              │                  ├ redhat     : 2 
+│                              │                  ╰ rocky      : 2 
+│                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                  │         │           N/A:H 
+│                              │                  │         ╰ V3Score : 5.9 
+│                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                            │           N/A:H 
+│                              │                            ╰ V3Score : 5.9 
+│                              ├ References                                                                    
+│                              │                  ─────────────────────────────────────────────────────────────
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                              │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                              │                  https://bugzilla.redhat.com/2571442                          
+│                              │                  https://bugzilla.redhat.com/2571443                          
+│                              │                  https://bugzilla.redhat.com/2571444                          
+│                              │                  https://bugzilla.redhat.com/2571445                          
+│                              │                  https://bugzilla.redhat.com/2571446                          
+│                              │                  https://bugzilla.redhat.com/2571447                          
+│                              │                  https://bugzilla.redhat.com/2571448                          
+│                              │                  https://bugzilla.redhat.com/2571449                          
+│                              │                  https://bugzilla.redhat.com/2571450                          
+│                              │                  https://bugzilla.redhat.com/2571451                          
+│                              │                  https://bugzilla.redhat.com/2571452                          
+│                              │                  https://bugzilla.redhat.com/2571453                          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                              │                  https://creativecommons.org/licenses/by/4.0/                 
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                              │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                              │                  https://go.dev/cl/862185                                     
+│                              │                  https://go.dev/issue/82563                                   
+│                              │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                              │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                              │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [8]  ╭ Target         : usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-a
 │      │                  zure-monitor-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -2016,7 +2153,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -2026,6 +2164,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -2061,7 +2201,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -2071,6 +2212,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -2106,7 +2249,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -2116,6 +2260,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -2151,7 +2297,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -2161,6 +2308,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -2197,12 +2346,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -2235,104 +2387,116 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-7049
+│                        │     │                  GO-2026-7038
 │                        │     ├ PkgID           : stdlib@v1.27.4 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                        │     │                  ╰ UID : e49cd6d72da35608 
 │                        │     ├ InstalledVersion: v1.27.4 
-│                        │     ├ FixedVersion    : 1.26.12, 1.27.5 
+│                        │     ├ FixedVersion    : 1.27.5 
 │                        │     ├ Status          : fixed 
 │                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                        │     │                  │         344b4a3b31a7a94032e6 
 │                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
 │                        │     ├ DataSource       ╭ ID  : govulndb 
 │                        │     │                  ├ Name: The Go Vulnerability Database 
 │                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:61c72df900bfa988e96e8b5b0c1823d63798693136c44488305a0
-│                        │     │                   e5e1db2d3d2 
-│                        │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe
-│                        │     │                   the content  ... 
-│                        │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe
-│                        │     │                   the content of HTTPS requests sent by a net/http client. If
-│                        │     │                   the client is configured to use an https:// proxy, and the
-│                        │     │                   client sends an unencrypted HTTP request to some target host
-│                        │     │                    via the proxy, the encrypted connection to the proxy was
-│                        │     │                   improperly placed in the client connection pool under the
-│                        │     │                   address of the target host. A subsequent encrypted HTTPS
-│                        │     │                   request to that target would then be sent directly to the
-│                        │     │                   proxy. 
+│                        │     ├ Fingerprint     : sha256:c2bcd6c65d81f12e915ef3e530db454c6c1be0c1012bddc5f0a67
+│                        │     │                   b735aaf681e 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
 │                        │     ├ Severity        : HIGH 
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
-│                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/865664                                 
-│                        │     │                  https://go.dev/cl/865947                                 
-│                        │     │                  https://go.dev/cl/867325                                 
-│                        │     │                  https://go.dev/issue/83349                               
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
-│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ╰ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-7049
 │                              ├ PkgID           : stdlib@v1.27.4 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
 │                              │                  ╰ UID : e49cd6d72da35608 
 │                              ├ InstalledVersion: v1.27.4 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.12, 1.27.5 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:c2bcd6c65d81f12e915ef3e530db454c6c1be0c1012bddc5f0a67
-│                              │                   b735aaf681e 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:61c72df900bfa988e96e8b5b0c1823d63798693136c44488305a0
+│                              │                   e5e1db2d3d2 
+│                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe
+│                              │                   the content  ... 
+│                              ├ Description     : Under certain circumstances, an HTTPS proxy could observe
+│                              │                   the content of HTTPS requests sent by a net/http client. If
+│                              │                   the client is configured to use an https:// proxy, and the
+│                              │                   client sends an unencrypted HTTP request to some target host
+│                              │                    via the proxy, the encrypted connection to the proxy was
+│                              │                   improperly placed in the client connection pool under the
+│                              │                   address of the target host. A subsequent encrypted HTTPS
+│                              │                   request to that target would then be sent directly to the
+│                              │                   proxy. 
+│                              ├ Severity        : HIGH 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
+│                              │                  CWE-923
+│                              ├ VendorSeverity   ╭ amazon     : 3 
+│                              │                  ╰ oracle-oval: 3 
 │                              ├ References                                                                
 │                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
+│                              │                  https://go.dev/cl/865664                                 
+│                              │                  https://go.dev/cl/865947                                 
+│                              │                  https://go.dev/cl/867325                                 
+│                              │                  https://go.dev/issue/83349                               
 │                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+│                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+│                              ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
 ├ [9]  ╭ Target         : usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_post
 │      │                  gresql_datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -2370,7 +2534,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -2380,6 +2545,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -2415,7 +2582,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -2425,6 +2593,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -2460,7 +2630,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -2470,6 +2641,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -2505,7 +2678,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -2515,6 +2689,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -2551,12 +2727,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -2589,19 +2768,70 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-7049
+│                        │     │                  GO-2026-7038
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:ad19a32c227fd4ec5179b2967420668be84f58acb4219672f59d2
+│                        │     │                   badf3b6346b 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7037
 │                        │     ├ PkgID           : stdlib@v1.27.3 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
@@ -2634,7 +2864,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/865664                                 
@@ -2642,152 +2873,113 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-6859
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 78ff9acc83d4ee90 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:dda251e815781e3b380bad404d899597805348346af63298e9626
-│                        │     │                   23fdb2c1ac6 
-│                        │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │     │                   condition when handling oversized HTTP/1 requests 
-│                        │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-│                        │     │                    "Connection: close" header is automatically set without
-│                        │     │                   synchronization, which might race with another header being
-│                        │     │                   set explicitly in the server handler. As a result, an HTTP/1
-│                        │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-│                        │     │                   crash due to runtime panic if its handler reads the request
-│                        │     │                   body concurrently with writing the response header. 
-│                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-362
-│                        │     │                  CWE-820
-│                        │     ├ VendorSeverity   ╭ alma       : 2 
-│                        │     │                  ├ amazon     : 3 
-│                        │     │                  ├ bitnami    : 2 
-│                        │     │                  ├ oracle-oval: 2 
-│                        │     │                  ├ photon     : 2 
-│                        │     │                  ├ redhat     : 2 
-│                        │     │                  ╰ rocky      : 2 
-│                        │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                  │         │           N/A:H 
-│                        │     │                  │         ╰ V3Score : 5.9 
-│                        │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                            │           N/A:H 
-│                        │     │                            ╰ V3Score : 5.9 
-│                        │     ├ References                                                                    
-│                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │     │                  https://bugzilla.redhat.com/2571442                          
-│                        │     │                  https://bugzilla.redhat.com/2571443                          
-│                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://bugzilla.redhat.com/2571446                          
-│                        │     │                  https://bugzilla.redhat.com/2571447                          
-│                        │     │                  https://bugzilla.redhat.com/2571448                          
-│                        │     │                  https://bugzilla.redhat.com/2571449                          
-│                        │     │                  https://bugzilla.redhat.com/2571450                          
-│                        │     │                  https://bugzilla.redhat.com/2571451                          
-│                        │     │                  https://bugzilla.redhat.com/2571452                          
-│                        │     │                  https://bugzilla.redhat.com/2571453                          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │     │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │     │                  https://go.dev/cl/862185                                     
-│                        │     │                  https://go.dev/issue/82563                                   
-│                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97054 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-6859
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : 78ff9acc83d4ee90 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.11, 1.27.4 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:ad19a32c227fd4ec5179b2967420668be84f58acb4219672f59d2
-│                              │                   badf3b6346b 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:dda251e815781e3b380bad404d899597805348346af63298e9626
+│                              │                   23fdb2c1ac6 
+│                              ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                              │                   condition when handling oversized HTTP/1 requests 
+│                              ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+│                              │                    "Connection: close" header is automatically set without
+│                              │                   synchronization, which might race with another header being
+│                              │                   set explicitly in the server handler. As a result, an HTTP/1
+│                              │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+│                              │                   crash due to runtime panic if its handler reads the request
+│                              │                   body concurrently with writing the response header. 
+│                              ├ Severity        : MEDIUM 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
-│                              ├ References                                                                
-│                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  CWE-362
+│                              │                  CWE-820
+│                              ├ VendorSeverity   ╭ alma       : 2 
+│                              │                  ├ amazon     : 3 
+│                              │                  ├ bitnami    : 2 
+│                              │                  ├ oracle-oval: 2 
+│                              │                  ├ photon     : 2 
+│                              │                  ├ redhat     : 2 
+│                              │                  ╰ rocky      : 2 
+│                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                  │         │           N/A:H 
+│                              │                  │         ╰ V3Score : 5.9 
+│                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                            │           N/A:H 
+│                              │                            ╰ V3Score : 5.9 
+│                              ├ References                                                                    
+│                              │                  ─────────────────────────────────────────────────────────────
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                              │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                              │                  https://bugzilla.redhat.com/2571442                          
+│                              │                  https://bugzilla.redhat.com/2571443                          
+│                              │                  https://bugzilla.redhat.com/2571444                          
+│                              │                  https://bugzilla.redhat.com/2571445                          
+│                              │                  https://bugzilla.redhat.com/2571446                          
+│                              │                  https://bugzilla.redhat.com/2571447                          
+│                              │                  https://bugzilla.redhat.com/2571448                          
+│                              │                  https://bugzilla.redhat.com/2571449                          
+│                              │                  https://bugzilla.redhat.com/2571450                          
+│                              │                  https://bugzilla.redhat.com/2571451                          
+│                              │                  https://bugzilla.redhat.com/2571452                          
+│                              │                  https://bugzilla.redhat.com/2571453                          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                              │                  https://creativecommons.org/licenses/by/4.0/                 
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                              │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                              │                  https://go.dev/cl/862185                                     
+│                              │                  https://go.dev/issue/82563                                   
+│                              │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                              │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                              │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [10] ╭ Target         : usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyros
 │      │                  cope-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -2825,7 +3017,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -2835,6 +3028,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -2870,7 +3065,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -2880,6 +3076,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -2915,7 +3113,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -2925,6 +3124,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -2960,7 +3161,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -2970,6 +3172,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -3006,12 +3210,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -3044,16 +3251,67 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7038
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:5cf297e3fd41366c2d91f527527dac21996268d2e6dd89599b9b9
+│                        │     │                   b3398d83cb1 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-7049
@@ -3089,7 +3347,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/865664                                 
@@ -3097,152 +3356,113 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-6859
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 85ec2cf042eec6bd 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:4a4d54210977e6649c987684ba5cfe89a871ab1c29d4b21aeb4e1
-│                        │     │                   9703f56af55 
-│                        │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │     │                   condition when handling oversized HTTP/1 requests 
-│                        │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-│                        │     │                    "Connection: close" header is automatically set without
-│                        │     │                   synchronization, which might race with another header being
-│                        │     │                   set explicitly in the server handler. As a result, an HTTP/1
-│                        │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-│                        │     │                   crash due to runtime panic if its handler reads the request
-│                        │     │                   body concurrently with writing the response header. 
-│                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-362
-│                        │     │                  CWE-820
-│                        │     ├ VendorSeverity   ╭ alma       : 2 
-│                        │     │                  ├ amazon     : 3 
-│                        │     │                  ├ bitnami    : 2 
-│                        │     │                  ├ oracle-oval: 2 
-│                        │     │                  ├ photon     : 2 
-│                        │     │                  ├ redhat     : 2 
-│                        │     │                  ╰ rocky      : 2 
-│                        │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                  │         │           N/A:H 
-│                        │     │                  │         ╰ V3Score : 5.9 
-│                        │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                            │           N/A:H 
-│                        │     │                            ╰ V3Score : 5.9 
-│                        │     ├ References                                                                    
-│                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │     │                  https://bugzilla.redhat.com/2571442                          
-│                        │     │                  https://bugzilla.redhat.com/2571443                          
-│                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://bugzilla.redhat.com/2571446                          
-│                        │     │                  https://bugzilla.redhat.com/2571447                          
-│                        │     │                  https://bugzilla.redhat.com/2571448                          
-│                        │     │                  https://bugzilla.redhat.com/2571449                          
-│                        │     │                  https://bugzilla.redhat.com/2571450                          
-│                        │     │                  https://bugzilla.redhat.com/2571451                          
-│                        │     │                  https://bugzilla.redhat.com/2571452                          
-│                        │     │                  https://bugzilla.redhat.com/2571453                          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │     │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │     │                  https://go.dev/cl/862185                                     
-│                        │     │                  https://go.dev/issue/82563                                   
-│                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97054 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-6859
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : 85ec2cf042eec6bd 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.11, 1.27.4 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:5cf297e3fd41366c2d91f527527dac21996268d2e6dd89599b9b9
-│                              │                   b3398d83cb1 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:4a4d54210977e6649c987684ba5cfe89a871ab1c29d4b21aeb4e1
+│                              │                   9703f56af55 
+│                              ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                              │                   condition when handling oversized HTTP/1 requests 
+│                              ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+│                              │                    "Connection: close" header is automatically set without
+│                              │                   synchronization, which might race with another header being
+│                              │                   set explicitly in the server handler. As a result, an HTTP/1
+│                              │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+│                              │                   crash due to runtime panic if its handler reads the request
+│                              │                   body concurrently with writing the response header. 
+│                              ├ Severity        : MEDIUM 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
-│                              ├ References                                                                
-│                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  CWE-362
+│                              │                  CWE-820
+│                              ├ VendorSeverity   ╭ alma       : 2 
+│                              │                  ├ amazon     : 3 
+│                              │                  ├ bitnami    : 2 
+│                              │                  ├ oracle-oval: 2 
+│                              │                  ├ photon     : 2 
+│                              │                  ├ redhat     : 2 
+│                              │                  ╰ rocky      : 2 
+│                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                  │         │           N/A:H 
+│                              │                  │         ╰ V3Score : 5.9 
+│                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                            │           N/A:H 
+│                              │                            ╰ V3Score : 5.9 
+│                              ├ References                                                                    
+│                              │                  ─────────────────────────────────────────────────────────────
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                              │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                              │                  https://bugzilla.redhat.com/2571442                          
+│                              │                  https://bugzilla.redhat.com/2571443                          
+│                              │                  https://bugzilla.redhat.com/2571444                          
+│                              │                  https://bugzilla.redhat.com/2571445                          
+│                              │                  https://bugzilla.redhat.com/2571446                          
+│                              │                  https://bugzilla.redhat.com/2571447                          
+│                              │                  https://bugzilla.redhat.com/2571448                          
+│                              │                  https://bugzilla.redhat.com/2571449                          
+│                              │                  https://bugzilla.redhat.com/2571450                          
+│                              │                  https://bugzilla.redhat.com/2571451                          
+│                              │                  https://bugzilla.redhat.com/2571452                          
+│                              │                  https://bugzilla.redhat.com/2571453                          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                              │                  https://creativecommons.org/licenses/by/4.0/                 
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                              │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                              │                  https://go.dev/cl/862185                                     
+│                              │                  https://go.dev/issue/82563                                   
+│                              │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                              │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                              │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [11] ╭ Target         : usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux
 │      │                  _amd64 
 │      ├ Class          : lang-pkgs 
@@ -3251,7 +3471,7 @@
 │      ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-128085 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
-│                        │      │                  GO-2026-7051       
+│                        │      │                  GHSA-q7gw-24fr-5p69
 │                        │      ├ PkgID           : go.opentelemetry.io/otel/sdk@v1.45.0 
 │                        │      ├ PkgName         : go.opentelemetry.io/otel/sdk 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/sdk@v1.45.0 
@@ -3438,7 +3658,8 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-770
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -3448,6 +3669,8 @@
 │                        │      │                  https://go.dev/cl/868822                                 
 │                        │      │                  https://go.dev/issue/82374                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -3483,7 +3706,8 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-407
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -3493,7 +3717,9 @@
 │                        │      │                  https://go.dev/cl/868821                                 
 │                        │      │                  https://go.dev/issue/82948                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
 │                        ├ [4]  ╭ VulnerabilityID : CVE-2026-97044 
@@ -3528,7 +3754,8 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-770
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -3538,6 +3765,8 @@
 │                        │      │                  https://go.dev/cl/868822                                 
 │                        │      │                  https://go.dev/issue/82374                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -3573,7 +3802,8 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-407
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -3583,6 +3813,8 @@
 │                        │      │                  https://go.dev/cl/868821                                 
 │                        │      │                  https://go.dev/issue/82948                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -3619,12 +3851,15 @@
 │                        │      ├ CweIDs                   
 │                        │      │                  ────────
 │                        │      │                  CWE-1325
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://go.dev/cl/870223                                 
 │                        │      │                  https://go.dev/issue/83243                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -3657,16 +3892,67 @@
 │                        │      │                   while only counting the field and file name against parsing
 │                        │      │                    limits. 
 │                        │      ├ Severity        : HIGH 
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-401
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://go.dev/cl/870224                                 
 │                        │      │                  https://go.dev/issue/83244                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [8]  ╭ VulnerabilityID : CVE-2026-97053 
+│                        │      ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [8]  ╭ VulnerabilityID : CVE-2026-97050 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7038
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : f9d23ae3a2c57249 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:dfcd99db18761bba1f2995d33b47d9b4df459317768c48c811e9
+│                        │      │                   565c94971032 
+│                        │      ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │      │                    (always se ... 
+│                        │      ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │      │                    (always set by encoding/json, off by default in
+│                        │      │                   encoding/json/v2), a malicious input could cause decoding
+│                        │      │                   to construct a large number of error values, leading to CPU
+│                        │      │                    and/or memory consumption disproportionate to the input
+│                        │      │                   size. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-405
+│                        │      ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://go.dev/cl/870225                                 
+│                        │      │                  https://go.dev/cl/871243                                 
+│                        │      │                  https://go.dev/issue/83251                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [9]  ╭ VulnerabilityID : CVE-2026-97053 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
 │                        │      │                  GO-2026-7049
@@ -3702,7 +3988,8 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-923
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://go.dev/cl/865664                                 
@@ -3710,153 +3997,114 @@
 │                        │      │                  https://go.dev/cl/867325                                 
 │                        │      │                  https://go.dev/issue/83349                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [9]  ╭ VulnerabilityID : CVE-2026-97054 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-6859
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : f9d23ae3a2c57249 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:3660ccc73c4945b3e665191059a445b2c7e7bd8c31753a3c8e69
-│                        │      │                   5e91462c95ce 
-│                        │      ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │      │                   condition when handling oversized HTTP/1 requests 
-│                        │      ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is
-│                        │      │                   exceeded, "Connection: close" header is automatically set
-│                        │      │                   without synchronization, which might race with another
-│                        │      │                   header being set explicitly in the server handler. As a
-│                        │      │                   result, an HTTP/1 server that utilizes MaxBytesReader or
-│                        │      │                   MaxBytesHandler can crash due to runtime panic if its
-│                        │      │                   handler reads the request body concurrently with writing
-│                        │      │                   the response header. 
-│                        │      ├ Severity        : MEDIUM 
-│                        │      ├ CweIDs                  
-│                        │      │                  ───────
-│                        │      │                  CWE-362
-│                        │      │                  CWE-820
-│                        │      ├ VendorSeverity   ╭ alma       : 2 
-│                        │      │                  ├ amazon     : 3 
-│                        │      │                  ├ bitnami    : 2 
-│                        │      │                  ├ oracle-oval: 2 
-│                        │      │                  ├ photon     : 2 
-│                        │      │                  ├ redhat     : 2 
-│                        │      │                  ╰ rocky      : 2 
-│                        │      ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
-│                        │      │                  │         │           :N/A:H 
-│                        │      │                  │         ╰ V3Score : 5.9 
-│                        │      │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
-│                        │      │                            │           :N/A:H 
-│                        │      │                            ╰ V3Score : 5.9 
-│                        │      ├ References                                                                    
-│                        │      │                  ─────────────────────────────────────────────────────────────
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │      │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │      │                  https://bugzilla.redhat.com/2571442                          
-│                        │      │                  https://bugzilla.redhat.com/2571443                          
-│                        │      │                  https://bugzilla.redhat.com/2571444                          
-│                        │      │                  https://bugzilla.redhat.com/2571445                          
-│                        │      │                  https://bugzilla.redhat.com/2571446                          
-│                        │      │                  https://bugzilla.redhat.com/2571447                          
-│                        │      │                  https://bugzilla.redhat.com/2571448                          
-│                        │      │                  https://bugzilla.redhat.com/2571449                          
-│                        │      │                  https://bugzilla.redhat.com/2571450                          
-│                        │      │                  https://bugzilla.redhat.com/2571451                          
-│                        │      │                  https://bugzilla.redhat.com/2571452                          
-│                        │      │                  https://bugzilla.redhat.com/2571453                          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │      │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │      │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │      │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │      │                  https://go.dev/cl/862185                                     
-│                        │      │                  https://go.dev/issue/82563                                   
-│                        │      │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │      ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │      ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [10] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [10] ╭ VulnerabilityID : CVE-2026-97054 
 │                               ├ VendorIDs                    
 │                               │                  ────────────
-│                               │                  GO-2026-7038
+│                               │                  GO-2026-6859
 │                               ├ PkgID           : stdlib@v1.27.3 
 │                               ├ PkgName         : stdlib 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                               │                  ╰ UID : f9d23ae3a2c57249 
 │                               ├ InstalledVersion: v1.27.3 
-│                               ├ FixedVersion    : 1.27.5 
+│                               ├ FixedVersion    : 1.26.11, 1.27.4 
 │                               ├ Status          : fixed 
 │                               ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
 │                               │                  │         d344b4a3b31a7a94032e6 
 │                               │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
 │                               │                            0fcda4dae9a767e27dd3b 
-│                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                               ├ DataSource       ╭ ID  : govulndb 
 │                               │                  ├ Name: The Go Vulnerability Database 
 │                               │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                               ├ Fingerprint     : sha256:dfcd99db18761bba1f2995d33b47d9b4df459317768c48c811e9
-│                               │                   565c94971032 
-│                               ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                               │                    (always se ... 
-│                               ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                               │                    (always set by encoding/json, off by default in
-│                               │                   encoding/json/v2), a malicious input could cause decoding
-│                               │                   to construct a large number of error values, leading to CPU
-│                               │                    and/or memory consumption disproportionate to the input
-│                               │                   size. 
-│                               ├ Severity        : UNKNOWN 
+│                               ├ Fingerprint     : sha256:3660ccc73c4945b3e665191059a445b2c7e7bd8c31753a3c8e69
+│                               │                   5e91462c95ce 
+│                               ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                               │                   condition when handling oversized HTTP/1 requests 
+│                               ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is
+│                               │                   exceeded, "Connection: close" header is automatically set
+│                               │                   without synchronization, which might race with another
+│                               │                   header being set explicitly in the server handler. As a
+│                               │                   result, an HTTP/1 server that utilizes MaxBytesReader or
+│                               │                   MaxBytesHandler can crash due to runtime panic if its
+│                               │                   handler reads the request body concurrently with writing
+│                               │                   the response header. 
+│                               ├ Severity        : MEDIUM 
 │                               ├ CweIDs                  
 │                               │                  ───────
-│                               │                  CWE-405
-│                               ├ References                                                                
-│                               │                  ─────────────────────────────────────────────────────────
-│                               │                  https://go.dev/cl/870225                                 
-│                               │                  https://go.dev/cl/871243                                 
-│                               │                  https://go.dev/issue/83251                               
-│                               │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                               │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                               ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                               ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                               │                  CWE-362
+│                               │                  CWE-820
+│                               ├ VendorSeverity   ╭ alma       : 2 
+│                               │                  ├ amazon     : 3 
+│                               │                  ├ bitnami    : 2 
+│                               │                  ├ oracle-oval: 2 
+│                               │                  ├ photon     : 2 
+│                               │                  ├ redhat     : 2 
+│                               │                  ╰ rocky      : 2 
+│                               ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                               │                  │         │           :N/A:H 
+│                               │                  │         ╰ V3Score : 5.9 
+│                               │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                               │                            │           :N/A:H 
+│                               │                            ╰ V3Score : 5.9 
+│                               ├ References                                                                    
+│                               │                  ─────────────────────────────────────────────────────────────
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                               │                  https://bugzilla.redhat.com/2571442                          
+│                               │                  https://bugzilla.redhat.com/2571443                          
+│                               │                  https://bugzilla.redhat.com/2571444                          
+│                               │                  https://bugzilla.redhat.com/2571445                          
+│                               │                  https://bugzilla.redhat.com/2571446                          
+│                               │                  https://bugzilla.redhat.com/2571447                          
+│                               │                  https://bugzilla.redhat.com/2571448                          
+│                               │                  https://bugzilla.redhat.com/2571449                          
+│                               │                  https://bugzilla.redhat.com/2571450                          
+│                               │                  https://bugzilla.redhat.com/2571451                          
+│                               │                  https://bugzilla.redhat.com/2571452                          
+│                               │                  https://bugzilla.redhat.com/2571453                          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                               │                  https://creativecommons.org/licenses/by/4.0/                 
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                               │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                               │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                               │                  https://go.dev/cl/862185                                     
+│                               │                  https://go.dev/issue/82563                                   
+│                               │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                               │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                               │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                               │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                               │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                               │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                               ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                               ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [12] ╭ Target         : usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -3893,7 +4141,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -3903,6 +4152,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -3938,7 +4189,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -3948,6 +4200,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -3983,7 +4237,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -3993,6 +4248,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -4028,7 +4285,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -4038,6 +4296,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -4074,12 +4334,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -4112,16 +4375,67 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7038
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f1bce7629babe35a 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:125711b6d8c02c2aaa26179585d31b2e8a6fdcdb8570d06a4d39b
+│                        │     │                   bee4e1eb5da 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-7049
@@ -4157,7 +4471,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/865664                                 
@@ -4165,152 +4480,113 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-6859
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f1bce7629babe35a 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:cd8555765cf2224a0657007c23a2b6121bc0f2a75701188afed94
-│                        │     │                   610569bdc37 
-│                        │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │     │                   condition when handling oversized HTTP/1 requests 
-│                        │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-│                        │     │                    "Connection: close" header is automatically set without
-│                        │     │                   synchronization, which might race with another header being
-│                        │     │                   set explicitly in the server handler. As a result, an HTTP/1
-│                        │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-│                        │     │                   crash due to runtime panic if its handler reads the request
-│                        │     │                   body concurrently with writing the response header. 
-│                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-362
-│                        │     │                  CWE-820
-│                        │     ├ VendorSeverity   ╭ alma       : 2 
-│                        │     │                  ├ amazon     : 3 
-│                        │     │                  ├ bitnami    : 2 
-│                        │     │                  ├ oracle-oval: 2 
-│                        │     │                  ├ photon     : 2 
-│                        │     │                  ├ redhat     : 2 
-│                        │     │                  ╰ rocky      : 2 
-│                        │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                  │         │           N/A:H 
-│                        │     │                  │         ╰ V3Score : 5.9 
-│                        │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                            │           N/A:H 
-│                        │     │                            ╰ V3Score : 5.9 
-│                        │     ├ References                                                                    
-│                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │     │                  https://bugzilla.redhat.com/2571442                          
-│                        │     │                  https://bugzilla.redhat.com/2571443                          
-│                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://bugzilla.redhat.com/2571446                          
-│                        │     │                  https://bugzilla.redhat.com/2571447                          
-│                        │     │                  https://bugzilla.redhat.com/2571448                          
-│                        │     │                  https://bugzilla.redhat.com/2571449                          
-│                        │     │                  https://bugzilla.redhat.com/2571450                          
-│                        │     │                  https://bugzilla.redhat.com/2571451                          
-│                        │     │                  https://bugzilla.redhat.com/2571452                          
-│                        │     │                  https://bugzilla.redhat.com/2571453                          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │     │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │     │                  https://go.dev/cl/862185                                     
-│                        │     │                  https://go.dev/issue/82563                                   
-│                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97054 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-6859
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : f1bce7629babe35a 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.11, 1.27.4 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:125711b6d8c02c2aaa26179585d31b2e8a6fdcdb8570d06a4d39b
-│                              │                   bee4e1eb5da 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:cd8555765cf2224a0657007c23a2b6121bc0f2a75701188afed94
+│                              │                   610569bdc37 
+│                              ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                              │                   condition when handling oversized HTTP/1 requests 
+│                              ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+│                              │                    "Connection: close" header is automatically set without
+│                              │                   synchronization, which might race with another header being
+│                              │                   set explicitly in the server handler. As a result, an HTTP/1
+│                              │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+│                              │                   crash due to runtime panic if its handler reads the request
+│                              │                   body concurrently with writing the response header. 
+│                              ├ Severity        : MEDIUM 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
-│                              ├ References                                                                
-│                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  CWE-362
+│                              │                  CWE-820
+│                              ├ VendorSeverity   ╭ alma       : 2 
+│                              │                  ├ amazon     : 3 
+│                              │                  ├ bitnami    : 2 
+│                              │                  ├ oracle-oval: 2 
+│                              │                  ├ photon     : 2 
+│                              │                  ├ redhat     : 2 
+│                              │                  ╰ rocky      : 2 
+│                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                  │         │           N/A:H 
+│                              │                  │         ╰ V3Score : 5.9 
+│                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                            │           N/A:H 
+│                              │                            ╰ V3Score : 5.9 
+│                              ├ References                                                                    
+│                              │                  ─────────────────────────────────────────────────────────────
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                              │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                              │                  https://bugzilla.redhat.com/2571442                          
+│                              │                  https://bugzilla.redhat.com/2571443                          
+│                              │                  https://bugzilla.redhat.com/2571444                          
+│                              │                  https://bugzilla.redhat.com/2571445                          
+│                              │                  https://bugzilla.redhat.com/2571446                          
+│                              │                  https://bugzilla.redhat.com/2571447                          
+│                              │                  https://bugzilla.redhat.com/2571448                          
+│                              │                  https://bugzilla.redhat.com/2571449                          
+│                              │                  https://bugzilla.redhat.com/2571450                          
+│                              │                  https://bugzilla.redhat.com/2571451                          
+│                              │                  https://bugzilla.redhat.com/2571452                          
+│                              │                  https://bugzilla.redhat.com/2571453                          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                              │                  https://creativecommons.org/licenses/by/4.0/                 
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                              │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                              │                  https://go.dev/cl/862185                                     
+│                              │                  https://go.dev/issue/82563                                   
+│                              │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                              │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                              │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [13] ╭ Target         : usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -4347,7 +4623,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -4357,6 +4634,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -4392,7 +4671,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -4402,6 +4682,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -4437,7 +4719,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -4447,6 +4730,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -4482,7 +4767,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -4492,6 +4778,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -4528,12 +4816,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -4566,16 +4857,67 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7038
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0e003c1978537b4 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:ce1f48ac1568fd005c769d646fc8197c6791ed4275fccbdc5d1a4
+│                        │     │                   456d63e5b28 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-7049
@@ -4611,7 +4953,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/865664                                 
@@ -4619,152 +4962,113 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-6859
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0e003c1978537b4 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:7f628867a1a16cc6fffa5a083005849fbe972fc22e5b27424896e
-│                        │     │                   d9fa8929b8d 
-│                        │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │     │                   condition when handling oversized HTTP/1 requests 
-│                        │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-│                        │     │                    "Connection: close" header is automatically set without
-│                        │     │                   synchronization, which might race with another header being
-│                        │     │                   set explicitly in the server handler. As a result, an HTTP/1
-│                        │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-│                        │     │                   crash due to runtime panic if its handler reads the request
-│                        │     │                   body concurrently with writing the response header. 
-│                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-362
-│                        │     │                  CWE-820
-│                        │     ├ VendorSeverity   ╭ alma       : 2 
-│                        │     │                  ├ amazon     : 3 
-│                        │     │                  ├ bitnami    : 2 
-│                        │     │                  ├ oracle-oval: 2 
-│                        │     │                  ├ photon     : 2 
-│                        │     │                  ├ redhat     : 2 
-│                        │     │                  ╰ rocky      : 2 
-│                        │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                  │         │           N/A:H 
-│                        │     │                  │         ╰ V3Score : 5.9 
-│                        │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                            │           N/A:H 
-│                        │     │                            ╰ V3Score : 5.9 
-│                        │     ├ References                                                                    
-│                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │     │                  https://bugzilla.redhat.com/2571442                          
-│                        │     │                  https://bugzilla.redhat.com/2571443                          
-│                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://bugzilla.redhat.com/2571446                          
-│                        │     │                  https://bugzilla.redhat.com/2571447                          
-│                        │     │                  https://bugzilla.redhat.com/2571448                          
-│                        │     │                  https://bugzilla.redhat.com/2571449                          
-│                        │     │                  https://bugzilla.redhat.com/2571450                          
-│                        │     │                  https://bugzilla.redhat.com/2571451                          
-│                        │     │                  https://bugzilla.redhat.com/2571452                          
-│                        │     │                  https://bugzilla.redhat.com/2571453                          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │     │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │     │                  https://go.dev/cl/862185                                     
-│                        │     │                  https://go.dev/issue/82563                                   
-│                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97054 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-6859
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : f0e003c1978537b4 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.11, 1.27.4 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:ce1f48ac1568fd005c769d646fc8197c6791ed4275fccbdc5d1a4
-│                              │                   456d63e5b28 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:7f628867a1a16cc6fffa5a083005849fbe972fc22e5b27424896e
+│                              │                   d9fa8929b8d 
+│                              ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                              │                   condition when handling oversized HTTP/1 requests 
+│                              ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+│                              │                    "Connection: close" header is automatically set without
+│                              │                   synchronization, which might race with another header being
+│                              │                   set explicitly in the server handler. As a result, an HTTP/1
+│                              │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+│                              │                   crash due to runtime panic if its handler reads the request
+│                              │                   body concurrently with writing the response header. 
+│                              ├ Severity        : MEDIUM 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
-│                              ├ References                                                                
-│                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  CWE-362
+│                              │                  CWE-820
+│                              ├ VendorSeverity   ╭ alma       : 2 
+│                              │                  ├ amazon     : 3 
+│                              │                  ├ bitnami    : 2 
+│                              │                  ├ oracle-oval: 2 
+│                              │                  ├ photon     : 2 
+│                              │                  ├ redhat     : 2 
+│                              │                  ╰ rocky      : 2 
+│                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                  │         │           N/A:H 
+│                              │                  │         ╰ V3Score : 5.9 
+│                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                            │           N/A:H 
+│                              │                            ╰ V3Score : 5.9 
+│                              ├ References       ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              │                  ...
+│                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [14] ╭ Target         : usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -4801,7 +5105,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -4811,6 +5116,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -4846,7 +5153,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -4856,6 +5164,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -4891,7 +5201,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -4901,6 +5212,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -4936,7 +5249,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -4946,6 +5260,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -4982,12 +5298,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -5020,16 +5339,67 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7038
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ca9811e69a206d44 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:922f7837e9a36e3a5a540311cfc5f00d430cb0af271c0e1ff1498
+│                        │     │                   7b54b111dd4 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-7049
@@ -5065,7 +5435,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/865664                                 
@@ -5073,152 +5444,113 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-6859
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ca9811e69a206d44 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:5815b1c41ac0c5189d5310633fc6604a50d0d38dd4f81013f7bda
-│                        │     │                   fddeb24cf75 
-│                        │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │     │                   condition when handling oversized HTTP/1 requests 
-│                        │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-│                        │     │                    "Connection: close" header is automatically set without
-│                        │     │                   synchronization, which might race with another header being
-│                        │     │                   set explicitly in the server handler. As a result, an HTTP/1
-│                        │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-│                        │     │                   crash due to runtime panic if its handler reads the request
-│                        │     │                   body concurrently with writing the response header. 
-│                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-362
-│                        │     │                  CWE-820
-│                        │     ├ VendorSeverity   ╭ alma       : 2 
-│                        │     │                  ├ amazon     : 3 
-│                        │     │                  ├ bitnami    : 2 
-│                        │     │                  ├ oracle-oval: 2 
-│                        │     │                  ├ photon     : 2 
-│                        │     │                  ├ redhat     : 2 
-│                        │     │                  ╰ rocky      : 2 
-│                        │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                  │         │           N/A:H 
-│                        │     │                  │         ╰ V3Score : 5.9 
-│                        │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                            │           N/A:H 
-│                        │     │                            ╰ V3Score : 5.9 
-│                        │     ├ References                                                                    
-│                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │     │                  https://bugzilla.redhat.com/2571442                          
-│                        │     │                  https://bugzilla.redhat.com/2571443                          
-│                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://bugzilla.redhat.com/2571446                          
-│                        │     │                  https://bugzilla.redhat.com/2571447                          
-│                        │     │                  https://bugzilla.redhat.com/2571448                          
-│                        │     │                  https://bugzilla.redhat.com/2571449                          
-│                        │     │                  https://bugzilla.redhat.com/2571450                          
-│                        │     │                  https://bugzilla.redhat.com/2571451                          
-│                        │     │                  https://bugzilla.redhat.com/2571452                          
-│                        │     │                  https://bugzilla.redhat.com/2571453                          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │     │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │     │                  https://go.dev/cl/862185                                     
-│                        │     │                  https://go.dev/issue/82563                                   
-│                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97054 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-7052
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : ca9811e69a206d44 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.11, 1.27.4 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:922f7837e9a36e3a5a540311cfc5f00d430cb0af271c0e1ff1498
-│                              │                   7b54b111dd4 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:5815b1c41ac0c5189d5310633fc6604a50d0d38dd4f81013f7bda
+│                              │                   fddeb24cf75 
+│                              ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                              │                   condition when handling oversized HTTP/1 requests 
+│                              ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+│                              │                    "Connection: close" header is automatically set without
+│                              │                   synchronization, which might race with another header being
+│                              │                   set explicitly in the server handler. As a result, an HTTP/1
+│                              │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+│                              │                   crash due to runtime panic if its handler reads the request
+│                              │                   body concurrently with writing the response header. 
+│                              ├ Severity        : MEDIUM 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
-│                              ├ References                                                                
-│                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  CWE-362
+│                              │                  CWE-820
+│                              ├ VendorSeverity   ╭ alma       : 2 
+│                              │                  ├ amazon     : 3 
+│                              │                  ├ bitnami    : 2 
+│                              │                  ├ oracle-oval: 2 
+│                              │                  ├ photon     : 2 
+│                              │                  ├ redhat     : 2 
+│                              │                  ╰ rocky      : 2 
+│                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                  │         │           N/A:H 
+│                              │                  │         ╰ V3Score : 5.9 
+│                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                            │           N/A:H 
+│                              │                            ╰ V3Score : 5.9 
+│                              ├ References                                                                    
+│                              │                  ─────────────────────────────────────────────────────────────
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                              │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                              │                  https://bugzilla.redhat.com/2571442                          
+│                              │                  https://bugzilla.redhat.com/2571443                          
+│                              │                  https://bugzilla.redhat.com/2571444                          
+│                              │                  https://bugzilla.redhat.com/2571445                          
+│                              │                  https://bugzilla.redhat.com/2571446                          
+│                              │                  https://bugzilla.redhat.com/2571447                          
+│                              │                  https://bugzilla.redhat.com/2571448                          
+│                              │                  https://bugzilla.redhat.com/2571449                          
+│                              │                  https://bugzilla.redhat.com/2571450                          
+│                              │                  https://bugzilla.redhat.com/2571451                          
+│                              │                  https://bugzilla.redhat.com/2571452                          
+│                              │                  https://bugzilla.redhat.com/2571453                          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                              │                  https://creativecommons.org/licenses/by/4.0/                 
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                              │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                              │                  https://go.dev/cl/862185                                     
+│                              │                  https://go.dev/issue/82563                                   
+│                              │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                              │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                              │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [15] ╭ Target         : usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -5255,7 +5587,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -5265,6 +5598,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -5300,7 +5635,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -5310,6 +5646,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -5345,7 +5683,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -5355,6 +5694,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -5390,7 +5731,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -5400,6 +5742,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -5436,12 +5780,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -5474,16 +5821,67 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7038
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : b744321f498edb18 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:c4cb70fecab4001ed2f27d49888a637321a78ca230ef13dedbdaa
+│                        │     │                   f37dab40a86 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-7049
@@ -5519,7 +5917,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/865664                                 
@@ -5527,152 +5926,113 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-6859
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : b744321f498edb18 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:74bb29ad7c8f0ed6be567e8622d6a21df0707251aec8a4e605446
-│                        │     │                   d83d3c2daee 
-│                        │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │     │                   condition when handling oversized HTTP/1 requests 
-│                        │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-│                        │     │                    "Connection: close" header is automatically set without
-│                        │     │                   synchronization, which might race with another header being
-│                        │     │                   set explicitly in the server handler. As a result, an HTTP/1
-│                        │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-│                        │     │                   crash due to runtime panic if its handler reads the request
-│                        │     │                   body concurrently with writing the response header. 
-│                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-362
-│                        │     │                  CWE-820
-│                        │     ├ VendorSeverity   ╭ alma       : 2 
-│                        │     │                  ├ amazon     : 3 
-│                        │     │                  ├ bitnami    : 2 
-│                        │     │                  ├ oracle-oval: 2 
-│                        │     │                  ├ photon     : 2 
-│                        │     │                  ├ redhat     : 2 
-│                        │     │                  ╰ rocky      : 2 
-│                        │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                  │         │           N/A:H 
-│                        │     │                  │         ╰ V3Score : 5.9 
-│                        │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                            │           N/A:H 
-│                        │     │                            ╰ V3Score : 5.9 
-│                        │     ├ References                                                                    
-│                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │     │                  https://bugzilla.redhat.com/2571442                          
-│                        │     │                  https://bugzilla.redhat.com/2571443                          
-│                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://bugzilla.redhat.com/2571446                          
-│                        │     │                  https://bugzilla.redhat.com/2571447                          
-│                        │     │                  https://bugzilla.redhat.com/2571448                          
-│                        │     │                  https://bugzilla.redhat.com/2571449                          
-│                        │     │                  https://bugzilla.redhat.com/2571450                          
-│                        │     │                  https://bugzilla.redhat.com/2571451                          
-│                        │     │                  https://bugzilla.redhat.com/2571452                          
-│                        │     │                  https://bugzilla.redhat.com/2571453                          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │     │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │     │                  https://go.dev/cl/862185                                     
-│                        │     │                  https://go.dev/issue/82563                                   
-│                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97054 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-6859
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : b744321f498edb18 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.11, 1.27.4 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:c4cb70fecab4001ed2f27d49888a637321a78ca230ef13dedbdaa
-│                              │                   f37dab40a86 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:74bb29ad7c8f0ed6be567e8622d6a21df0707251aec8a4e605446
+│                              │                   d83d3c2daee 
+│                              ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                              │                   condition when handling oversized HTTP/1 requests 
+│                              ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+│                              │                    "Connection: close" header is automatically set without
+│                              │                   synchronization, which might race with another header being
+│                              │                   set explicitly in the server handler. As a result, an HTTP/1
+│                              │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+│                              │                   crash due to runtime panic if its handler reads the request
+│                              │                   body concurrently with writing the response header. 
+│                              ├ Severity        : MEDIUM 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
-│                              ├ References                                                                
-│                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  CWE-362
+│                              │                  CWE-820
+│                              ├ VendorSeverity   ╭ alma       : 2 
+│                              │                  ├ amazon     : 3 
+│                              │                  ├ bitnami    : 2 
+│                              │                  ├ oracle-oval: 2 
+│                              │                  ├ photon     : 2 
+│                              │                  ├ redhat     : 2 
+│                              │                  ╰ rocky      : 2 
+│                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                  │         │           N/A:H 
+│                              │                  │         ╰ V3Score : 5.9 
+│                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                            │           N/A:H 
+│                              │                            ╰ V3Score : 5.9 
+│                              ├ References                                                                    
+│                              │                  ─────────────────────────────────────────────────────────────
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                              │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                              │                  https://bugzilla.redhat.com/2571442                          
+│                              │                  https://bugzilla.redhat.com/2571443                          
+│                              │                  https://bugzilla.redhat.com/2571444                          
+│                              │                  https://bugzilla.redhat.com/2571445                          
+│                              │                  https://bugzilla.redhat.com/2571446                          
+│                              │                  https://bugzilla.redhat.com/2571447                          
+│                              │                  https://bugzilla.redhat.com/2571448                          
+│                              │                  https://bugzilla.redhat.com/2571449                          
+│                              │                  https://bugzilla.redhat.com/2571450                          
+│                              │                  https://bugzilla.redhat.com/2571451                          
+│                              │                  https://bugzilla.redhat.com/2571452                          
+│                              │                  https://bugzilla.redhat.com/2571453                          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                              │                  https://creativecommons.org/licenses/by/4.0/                 
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                              │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                              │                  https://go.dev/cl/862185                                     
+│                              │                  https://go.dev/issue/82563                                   
+│                              │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                              │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                              │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [16] ╭ Target         : usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux
 │      │                  _amd64 
 │      ├ Class          : lang-pkgs 
@@ -5710,7 +6070,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -5720,6 +6081,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -5755,7 +6118,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -5765,6 +6129,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -5800,7 +6166,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -5810,6 +6177,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -5845,7 +6214,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -5855,6 +6225,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -5891,12 +6263,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -5929,16 +6304,67 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7038
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:4977152d73b8cb8bdf41222bac37c149013adcdaec2ab82066194
+│                        │     │                   17461c0def0 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-7049
@@ -5974,7 +6400,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/865664                                 
@@ -5982,152 +6409,113 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-6859
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : 52c09fc8b7fb6f6f 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:45662f9c257e1b867356fee80af5d65fd082cb8bf82407c80972c
-│                        │     │                   27fb76ec023 
-│                        │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │     │                   condition when handling oversized HTTP/1 requests 
-│                        │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-│                        │     │                    "Connection: close" header is automatically set without
-│                        │     │                   synchronization, which might race with another header being
-│                        │     │                   set explicitly in the server handler. As a result, an HTTP/1
-│                        │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-│                        │     │                   crash due to runtime panic if its handler reads the request
-│                        │     │                   body concurrently with writing the response header. 
-│                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-362
-│                        │     │                  CWE-820
-│                        │     ├ VendorSeverity   ╭ alma       : 2 
-│                        │     │                  ├ amazon     : 3 
-│                        │     │                  ├ bitnami    : 2 
-│                        │     │                  ├ oracle-oval: 2 
-│                        │     │                  ├ photon     : 2 
-│                        │     │                  ├ redhat     : 2 
-│                        │     │                  ╰ rocky      : 2 
-│                        │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                  │         │           N/A:H 
-│                        │     │                  │         ╰ V3Score : 5.9 
-│                        │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                            │           N/A:H 
-│                        │     │                            ╰ V3Score : 5.9 
-│                        │     ├ References                                                                    
-│                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │     │                  https://bugzilla.redhat.com/2571442                          
-│                        │     │                  https://bugzilla.redhat.com/2571443                          
-│                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://bugzilla.redhat.com/2571446                          
-│                        │     │                  https://bugzilla.redhat.com/2571447                          
-│                        │     │                  https://bugzilla.redhat.com/2571448                          
-│                        │     │                  https://bugzilla.redhat.com/2571449                          
-│                        │     │                  https://bugzilla.redhat.com/2571450                          
-│                        │     │                  https://bugzilla.redhat.com/2571451                          
-│                        │     │                  https://bugzilla.redhat.com/2571452                          
-│                        │     │                  https://bugzilla.redhat.com/2571453                          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │     │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │     │                  https://go.dev/cl/862185                                     
-│                        │     │                  https://go.dev/issue/82563                                   
-│                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97054 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-6859
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : 52c09fc8b7fb6f6f 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.11, 1.27.4 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:4977152d73b8cb8bdf41222bac37c149013adcdaec2ab82066194
-│                              │                   17461c0def0 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:45662f9c257e1b867356fee80af5d65fd082cb8bf82407c80972c
+│                              │                   27fb76ec023 
+│                              ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                              │                   condition when handling oversized HTTP/1 requests 
+│                              ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+│                              │                    "Connection: close" header is automatically set without
+│                              │                   synchronization, which might race with another header being
+│                              │                   set explicitly in the server handler. As a result, an HTTP/1
+│                              │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+│                              │                   crash due to runtime panic if its handler reads the request
+│                              │                   body concurrently with writing the response header. 
+│                              ├ Severity        : MEDIUM 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
-│                              ├ References                                                                
-│                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  CWE-362
+│                              │                  CWE-820
+│                              ├ VendorSeverity   ╭ alma       : 2 
+│                              │                  ├ amazon     : 3 
+│                              │                  ├ bitnami    : 2 
+│                              │                  ├ oracle-oval: 2 
+│                              │                  ├ photon     : 2 
+│                              │                  ├ redhat     : 2 
+│                              │                  ╰ rocky      : 2 
+│                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                  │         │           N/A:H 
+│                              │                  │         ╰ V3Score : 5.9 
+│                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                            │           N/A:H 
+│                              │                            ╰ V3Score : 5.9 
+│                              ├ References                                                                    
+│                              │                  ─────────────────────────────────────────────────────────────
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                              │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                              │                  https://bugzilla.redhat.com/2571442                          
+│                              │                  https://bugzilla.redhat.com/2571443                          
+│                              │                  https://bugzilla.redhat.com/2571444                          
+│                              │                  https://bugzilla.redhat.com/2571445                          
+│                              │                  https://bugzilla.redhat.com/2571446                          
+│                              │                  https://bugzilla.redhat.com/2571447                          
+│                              │                  https://bugzilla.redhat.com/2571448                          
+│                              │                  https://bugzilla.redhat.com/2571449                          
+│                              │                  https://bugzilla.redhat.com/2571450                          
+│                              │                  https://bugzilla.redhat.com/2571451                          
+│                              │                  https://bugzilla.redhat.com/2571452                          
+│                              │                  https://bugzilla.redhat.com/2571453                          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                              │                  https://creativecommons.org/licenses/by/4.0/                 
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                              │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                              │                  https://go.dev/cl/862185                                     
+│                              │                  https://go.dev/issue/82563                                   
+│                              │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                              │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                              │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [17] ╭ Target         : usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_l
 │      │                  inux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -6165,7 +6553,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -6175,6 +6564,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -6210,7 +6601,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -6220,6 +6612,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -6255,7 +6649,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -6265,6 +6660,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -6300,7 +6697,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -6310,6 +6708,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -6346,12 +6746,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -6384,16 +6787,67 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7038
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:88bd316c54050b0e7adaac27f0ef8de3a69e4d07865c7297ac17c
+│                        │     │                   da73cc91a76 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-7049
@@ -6429,7 +6883,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/865664                                 
@@ -6437,152 +6892,113 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-6859
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : ce4af04ba0ce8c57 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:1617a616868c2436b2e53a33b20ed375a498be4941244b889b1c8
-│                        │     │                   66c74690d8c 
-│                        │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │     │                   condition when handling oversized HTTP/1 requests 
-│                        │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-│                        │     │                    "Connection: close" header is automatically set without
-│                        │     │                   synchronization, which might race with another header being
-│                        │     │                   set explicitly in the server handler. As a result, an HTTP/1
-│                        │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-│                        │     │                   crash due to runtime panic if its handler reads the request
-│                        │     │                   body concurrently with writing the response header. 
-│                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-362
-│                        │     │                  CWE-820
-│                        │     ├ VendorSeverity   ╭ alma       : 2 
-│                        │     │                  ├ amazon     : 3 
-│                        │     │                  ├ bitnami    : 2 
-│                        │     │                  ├ oracle-oval: 2 
-│                        │     │                  ├ photon     : 2 
-│                        │     │                  ├ redhat     : 2 
-│                        │     │                  ╰ rocky      : 2 
-│                        │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                  │         │           N/A:H 
-│                        │     │                  │         ╰ V3Score : 5.9 
-│                        │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                            │           N/A:H 
-│                        │     │                            ╰ V3Score : 5.9 
-│                        │     ├ References                                                                    
-│                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │     │                  https://bugzilla.redhat.com/2571442                          
-│                        │     │                  https://bugzilla.redhat.com/2571443                          
-│                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://bugzilla.redhat.com/2571446                          
-│                        │     │                  https://bugzilla.redhat.com/2571447                          
-│                        │     │                  https://bugzilla.redhat.com/2571448                          
-│                        │     │                  https://bugzilla.redhat.com/2571449                          
-│                        │     │                  https://bugzilla.redhat.com/2571450                          
-│                        │     │                  https://bugzilla.redhat.com/2571451                          
-│                        │     │                  https://bugzilla.redhat.com/2571452                          
-│                        │     │                  https://bugzilla.redhat.com/2571453                          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │     │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │     │                  https://go.dev/cl/862185                                     
-│                        │     │                  https://go.dev/issue/82563                                   
-│                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [8] ╭ VulnerabilityID : CVE-2026-97054 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-6859
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : ce4af04ba0ce8c57 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.11, 1.27.4 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:88bd316c54050b0e7adaac27f0ef8de3a69e4d07865c7297ac17c
-│                              │                   da73cc91a76 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:1617a616868c2436b2e53a33b20ed375a498be4941244b889b1c8
+│                              │                   66c74690d8c 
+│                              ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                              │                   condition when handling oversized HTTP/1 requests 
+│                              ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+│                              │                    "Connection: close" header is automatically set without
+│                              │                   synchronization, which might race with another header being
+│                              │                   set explicitly in the server handler. As a result, an HTTP/1
+│                              │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+│                              │                   crash due to runtime panic if its handler reads the request
+│                              │                   body concurrently with writing the response header. 
+│                              ├ Severity        : MEDIUM 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
-│                              ├ References                                                                
-│                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  CWE-362
+│                              │                  CWE-820
+│                              ├ VendorSeverity   ╭ alma       : 2 
+│                              │                  ├ amazon     : 3 
+│                              │                  ├ bitnami    : 2 
+│                              │                  ├ oracle-oval: 2 
+│                              │                  ├ photon     : 2 
+│                              │                  ├ redhat     : 2 
+│                              │                  ╰ rocky      : 2 
+│                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                  │         │           N/A:H 
+│                              │                  │         ╰ V3Score : 5.9 
+│                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                            │           N/A:H 
+│                              │                            ╰ V3Score : 5.9 
+│                              ├ References                                                                    
+│                              │                  ─────────────────────────────────────────────────────────────
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                              │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                              │                  https://bugzilla.redhat.com/2571442                          
+│                              │                  https://bugzilla.redhat.com/2571443                          
+│                              │                  https://bugzilla.redhat.com/2571444                          
+│                              │                  https://bugzilla.redhat.com/2571445                          
+│                              │                  https://bugzilla.redhat.com/2571446                          
+│                              │                  https://bugzilla.redhat.com/2571447                          
+│                              │                  https://bugzilla.redhat.com/2571448                          
+│                              │                  https://bugzilla.redhat.com/2571449                          
+│                              │                  https://bugzilla.redhat.com/2571450                          
+│                              │                  https://bugzilla.redhat.com/2571451                          
+│                              │                  https://bugzilla.redhat.com/2571452                          
+│                              │                  https://bugzilla.redhat.com/2571453                          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                              │                  https://creativecommons.org/licenses/by/4.0/                 
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                              │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                              │                  https://go.dev/cl/862185                                     
+│                              │                  https://go.dev/issue/82563                                   
+│                              │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                              │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                              │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [18] ╭ Target         : usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_dataso
 │      │                  urce_linux_amd64 
 │      ├ Class          : lang-pkgs 
@@ -6654,7 +7070,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -6664,6 +7081,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -6699,7 +7118,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -6709,6 +7129,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -6744,7 +7166,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-770
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -6754,6 +7177,8 @@
 │                        │     │                  https://go.dev/cl/868822                                 
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -6789,7 +7214,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -6799,6 +7225,8 @@
 │                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/issue/82948                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -6835,12 +7263,15 @@
 │                        │     ├ CweIDs                   
 │                        │     │                  ────────
 │                        │     │                  CWE-1325
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870223                                 
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -6873,16 +7304,67 @@
 │                        │     │                   only counting the field and file name against parsing
 │                        │     │                   limits. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-401
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/870224                                 
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
+│                        │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [7] ╭ VulnerabilityID : CVE-2026-97050 
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7038
+│                        │     ├ PkgID           : stdlib@v1.27.3 
+│                        │     ├ PkgName         : stdlib 
+│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │     │                  ╰ UID : f0c39c3481aefdd7 
+│                        │     ├ InstalledVersion: v1.27.3 
+│                        │     ├ FixedVersion    : 1.27.5 
+│                        │     ├ Status          : fixed 
+│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+│                        │     │                  │         344b4a3b31a7a94032e6 
+│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+│                        │     │                            fcda4dae9a767e27dd3b 
+│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │     ├ DataSource       ╭ ID  : govulndb 
+│                        │     │                  ├ Name: The Go Vulnerability Database 
+│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │     ├ Fingerprint     : sha256:7b2170ac96ec5132a5145d001daba5f2398351f09c66afd3f1873
+│                        │     │                   44cf8e85306 
+│                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always se ... 
+│                        │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │     │                   (always set by encoding/json, off by default in
+│                        │     │                   encoding/json/v2), a malicious input could cause decoding to
+│                        │     │                    construct a large number of error values, leading to CPU
+│                        │     │                   and/or memory consumption disproportionate to the input
+│                        │     │                   size. 
+│                        │     ├ Severity        : HIGH 
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-405
+│                        │     ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │     ├ References                                                                
+│                        │     │                  ─────────────────────────────────────────────────────────
+│                        │     │                  https://go.dev/cl/870225                                 
+│                        │     │                  https://go.dev/cl/871243                                 
+│                        │     │                  https://go.dev/issue/83251                               
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [8] ╭ VulnerabilityID : CVE-2026-97053 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
 │                        │     │                  GO-2026-7049
@@ -6918,7 +7400,8 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-923
-│                        │     ├ VendorSeverity   ─ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon     : 3 
+│                        │     │                  ╰ oracle-oval: 3 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://go.dev/cl/865664                                 
@@ -6926,152 +7409,113 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [8] ╭ VulnerabilityID : CVE-2026-97054 
-│                        │     ├ VendorIDs                    
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-6859
-│                        │     ├ PkgID           : stdlib@v1.27.3 
-│                        │     ├ PkgName         : stdlib 
-│                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │     │                  ╰ UID : f0c39c3481aefdd7 
-│                        │     ├ InstalledVersion: v1.27.3 
-│                        │     ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │     ├ Status          : fixed 
-│                        │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-│                        │     │                  │         344b4a3b31a7a94032e6 
-│                        │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-│                        │     │                            fcda4dae9a767e27dd3b 
-│                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │     ├ DataSource       ╭ ID  : govulndb 
-│                        │     │                  ├ Name: The Go Vulnerability Database 
-│                        │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │     ├ Fingerprint     : sha256:bc3879ef45ce17f83853e8b75eed683e82b105e5dc73de70f38a3
-│                        │     │                   fde5473a092 
-│                        │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │     │                   condition when handling oversized HTTP/1 requests 
-│                        │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-│                        │     │                    "Connection: close" header is automatically set without
-│                        │     │                   synchronization, which might race with another header being
-│                        │     │                   set explicitly in the server handler. As a result, an HTTP/1
-│                        │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-│                        │     │                   crash due to runtime panic if its handler reads the request
-│                        │     │                   body concurrently with writing the response header. 
-│                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-362
-│                        │     │                  CWE-820
-│                        │     ├ VendorSeverity   ╭ alma       : 2 
-│                        │     │                  ├ amazon     : 3 
-│                        │     │                  ├ bitnami    : 2 
-│                        │     │                  ├ oracle-oval: 2 
-│                        │     │                  ├ photon     : 2 
-│                        │     │                  ├ redhat     : 2 
-│                        │     │                  ╰ rocky      : 2 
-│                        │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                  │         │           N/A:H 
-│                        │     │                  │         ╰ V3Score : 5.9 
-│                        │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                        │     │                            │           N/A:H 
-│                        │     │                            ╰ V3Score : 5.9 
-│                        │     ├ References                                                                    
-│                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │     │                  https://bugzilla.redhat.com/2571442                          
-│                        │     │                  https://bugzilla.redhat.com/2571443                          
-│                        │     │                  https://bugzilla.redhat.com/2571444                          
-│                        │     │                  https://bugzilla.redhat.com/2571445                          
-│                        │     │                  https://bugzilla.redhat.com/2571446                          
-│                        │     │                  https://bugzilla.redhat.com/2571447                          
-│                        │     │                  https://bugzilla.redhat.com/2571448                          
-│                        │     │                  https://bugzilla.redhat.com/2571449                          
-│                        │     │                  https://bugzilla.redhat.com/2571450                          
-│                        │     │                  https://bugzilla.redhat.com/2571451                          
-│                        │     │                  https://bugzilla.redhat.com/2571452                          
-│                        │     │                  https://bugzilla.redhat.com/2571453                          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │     │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │     │                  https://go.dev/cl/862185                                     
-│                        │     │                  https://go.dev/issue/82563                                   
-│                        │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [9] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [9] ╭ VulnerabilityID : CVE-2026-97054 
 │                              ├ VendorIDs                    
 │                              │                  ────────────
-│                              │                  GO-2026-7038
+│                              │                  GO-2026-6859
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                              │                  ╰ UID : f0c39c3481aefdd7 
 │                              ├ InstalledVersion: v1.27.3 
-│                              ├ FixedVersion    : 1.27.5 
+│                              ├ FixedVersion    : 1.26.11, 1.27.4 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
 │                              │                  │         344b4a3b31a7a94032e6 
 │                              │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
 │                              │                            fcda4dae9a767e27dd3b 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                              ├ DataSource       ╭ ID  : govulndb 
 │                              │                  ├ Name: The Go Vulnerability Database 
 │                              │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                              ├ Fingerprint     : sha256:7b2170ac96ec5132a5145d001daba5f2398351f09c66afd3f1873
-│                              │                   44cf8e85306 
-│                              ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always se ... 
-│                              ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                              │                   (always set by encoding/json, off by default in
-│                              │                   encoding/json/v2), a malicious input could cause decoding to
-│                              │                    construct a large number of error values, leading to CPU
-│                              │                   and/or memory consumption disproportionate to the input
-│                              │                   size. 
-│                              ├ Severity        : UNKNOWN 
+│                              ├ Fingerprint     : sha256:bc3879ef45ce17f83853e8b75eed683e82b105e5dc73de70f38a3
+│                              │                   fde5473a092 
+│                              ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                              │                   condition when handling oversized HTTP/1 requests 
+│                              ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+│                              │                    "Connection: close" header is automatically set without
+│                              │                   synchronization, which might race with another header being
+│                              │                   set explicitly in the server handler. As a result, an HTTP/1
+│                              │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+│                              │                   crash due to runtime panic if its handler reads the request
+│                              │                   body concurrently with writing the response header. 
+│                              ├ Severity        : MEDIUM 
 │                              ├ CweIDs                  
 │                              │                  ───────
-│                              │                  CWE-405
-│                              ├ References                                                                
-│                              │                  ─────────────────────────────────────────────────────────
-│                              │                  https://go.dev/cl/870225                                 
-│                              │                  https://go.dev/cl/871243                                 
-│                              │                  https://go.dev/issue/83251                               
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                              │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                              ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                              ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                              │                  CWE-362
+│                              │                  CWE-820
+│                              ├ VendorSeverity   ╭ alma       : 2 
+│                              │                  ├ amazon     : 3 
+│                              │                  ├ bitnami    : 2 
+│                              │                  ├ oracle-oval: 2 
+│                              │                  ├ photon     : 2 
+│                              │                  ├ redhat     : 2 
+│                              │                  ╰ rocky      : 2 
+│                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                  │         │           N/A:H 
+│                              │                  │         ╰ V3Score : 5.9 
+│                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                              │                            │           N/A:H 
+│                              │                            ╰ V3Score : 5.9 
+│                              ├ References                                                                    
+│                              │                  ─────────────────────────────────────────────────────────────
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                              │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                              │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                              │                  https://bugzilla.redhat.com/2571442                          
+│                              │                  https://bugzilla.redhat.com/2571443                          
+│                              │                  https://bugzilla.redhat.com/2571444                          
+│                              │                  https://bugzilla.redhat.com/2571445                          
+│                              │                  https://bugzilla.redhat.com/2571446                          
+│                              │                  https://bugzilla.redhat.com/2571447                          
+│                              │                  https://bugzilla.redhat.com/2571448                          
+│                              │                  https://bugzilla.redhat.com/2571449                          
+│                              │                  https://bugzilla.redhat.com/2571450                          
+│                              │                  https://bugzilla.redhat.com/2571451                          
+│                              │                  https://bugzilla.redhat.com/2571452                          
+│                              │                  https://bugzilla.redhat.com/2571453                          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                              │                  https://creativecommons.org/licenses/by/4.0/                 
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                              │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                              │                  https://go.dev/cl/862185                                     
+│                              │                  https://go.dev/issue/82563                                   
+│                              │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                              │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                              │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                              ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                              ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ├ [19] ╭ Target         : usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64 
 │      ├ Class          : lang-pkgs 
 │      ├ Type           : gobinary 
@@ -7244,7 +7688,8 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-770
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -7254,6 +7699,8 @@
 │                        │      │                  https://go.dev/cl/868822                                 
 │                        │      │                  https://go.dev/issue/82374                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -7289,7 +7736,8 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-407
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -7299,6 +7747,8 @@
 │                        │      │                  https://go.dev/cl/868821                                 
 │                        │      │                  https://go.dev/issue/82948                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -7334,7 +7784,8 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-770
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -7344,6 +7795,8 @@
 │                        │      │                  https://go.dev/cl/868822                                 
 │                        │      │                  https://go.dev/issue/82374                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -7379,7 +7832,8 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-407
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -7389,6 +7843,8 @@
 │                        │      │                  https://go.dev/cl/868821                                 
 │                        │      │                  https://go.dev/issue/82948                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -7425,12 +7881,15 @@
 │                        │      ├ CweIDs                   
 │                        │      │                  ────────
 │                        │      │                  CWE-1325
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://go.dev/cl/870223                                 
 │                        │      │                  https://go.dev/issue/83243                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -7463,16 +7922,67 @@
 │                        │      │                   while only counting the field and file name against parsing
 │                        │      │                    limits. 
 │                        │      ├ Severity        : HIGH 
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-401
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://go.dev/cl/870224                                 
 │                        │      │                  https://go.dev/issue/83244                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-│                        │      ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-│                        ├ [8]  ╭ VulnerabilityID : CVE-2026-97053 
+│                        │      ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+│                        ├ [8]  ╭ VulnerabilityID : CVE-2026-97050 
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-7038
+│                        │      ├ PkgID           : stdlib@v1.27.3 
+│                        │      ├ PkgName         : stdlib 
+│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+│                        │      │                  ╰ UID : 227ea72f486f7562 
+│                        │      ├ InstalledVersion: v1.27.3 
+│                        │      ├ FixedVersion    : 1.27.5 
+│                        │      ├ Status          : fixed 
+│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
+│                        │      │                  │         d344b4a3b31a7a94032e6 
+│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
+│                        │      │                            0fcda4dae9a767e27dd3b 
+│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                        │      ├ DataSource       ╭ ID  : govulndb 
+│                        │      │                  ├ Name: The Go Vulnerability Database 
+│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
+│                        │      ├ Fingerprint     : sha256:c64d43174b37ac614ee48ed5a3fbfc8108931a8d28f3cb631037
+│                        │      │                   9c65e23ec049 
+│                        │      ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │      │                    (always se ... 
+│                        │      ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+│                        │      │                    (always set by encoding/json, off by default in
+│                        │      │                   encoding/json/v2), a malicious input could cause decoding
+│                        │      │                   to construct a large number of error values, leading to CPU
+│                        │      │                    and/or memory consumption disproportionate to the input
+│                        │      │                   size. 
+│                        │      ├ Severity        : HIGH 
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-405
+│                        │      ├ VendorSeverity   ─ oracle-oval: 3 
+│                        │      ├ References                                                                
+│                        │      │                  ─────────────────────────────────────────────────────────
+│                        │      │                  https://go.dev/cl/870225                                 
+│                        │      │                  https://go.dev/cl/871243                                 
+│                        │      │                  https://go.dev/issue/83251                               
+│                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+│                        │      ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+│                        │      ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                        ├ [9]  ╭ VulnerabilityID : CVE-2026-97053 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
 │                        │      │                  GO-2026-7049
@@ -7508,7 +8018,8 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-923
-│                        │      ├ VendorSeverity   ─ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon     : 3 
+│                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://go.dev/cl/865664                                 
@@ -7516,153 +8027,114 @@
 │                        │      │                  https://go.dev/cl/867325                                 
 │                        │      │                  https://go.dev/issue/83349                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
 │                        │      ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-│                        ├ [9]  ╭ VulnerabilityID : CVE-2026-97054 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-6859
-│                        │      ├ PkgID           : stdlib@v1.27.3 
-│                        │      ├ PkgName         : stdlib 
-│                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-│                        │      │                  ╰ UID : 227ea72f486f7562 
-│                        │      ├ InstalledVersion: v1.27.3 
-│                        │      ├ FixedVersion    : 1.26.11, 1.27.4 
-│                        │      ├ Status          : fixed 
-│                        │      ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
-│                        │      │                  │         d344b4a3b31a7a94032e6 
-│                        │      │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
-│                        │      │                            0fcda4dae9a767e27dd3b 
-│                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-│                        │      ├ DataSource       ╭ ID  : govulndb 
-│                        │      │                  ├ Name: The Go Vulnerability Database 
-│                        │      │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                        │      ├ Fingerprint     : sha256:6856884518185dc63f9e5a6c17daba16441c30e2007b4e6dfdb2
-│                        │      │                   c1178b99f787 
-│                        │      ├ Title           : net/http: golang: net/http: Denial of Service via race
-│                        │      │                   condition when handling oversized HTTP/1 requests 
-│                        │      ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is
-│                        │      │                   exceeded, "Connection: close" header is automatically set
-│                        │      │                   without synchronization, which might race with another
-│                        │      │                   header being set explicitly in the server handler. As a
-│                        │      │                   result, an HTTP/1 server that utilizes MaxBytesReader or
-│                        │      │                   MaxBytesHandler can crash due to runtime panic if its
-│                        │      │                   handler reads the request body concurrently with writing
-│                        │      │                   the response header. 
-│                        │      ├ Severity        : MEDIUM 
-│                        │      ├ CweIDs                  
-│                        │      │                  ───────
-│                        │      │                  CWE-362
-│                        │      │                  CWE-820
-│                        │      ├ VendorSeverity   ╭ alma       : 2 
-│                        │      │                  ├ amazon     : 3 
-│                        │      │                  ├ bitnami    : 2 
-│                        │      │                  ├ oracle-oval: 2 
-│                        │      │                  ├ photon     : 2 
-│                        │      │                  ├ redhat     : 2 
-│                        │      │                  ╰ rocky      : 2 
-│                        │      ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
-│                        │      │                  │         │           :N/A:H 
-│                        │      │                  │         ╰ V3Score : 5.9 
-│                        │      │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
-│                        │      │                            │           :N/A:H 
-│                        │      │                            ╰ V3Score : 5.9 
-│                        │      ├ References                                                                    
-│                        │      │                  ─────────────────────────────────────────────────────────────
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                        │      │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │      │                  https://bugzilla.redhat.com/2571442                          
-│                        │      │                  https://bugzilla.redhat.com/2571443                          
-│                        │      │                  https://bugzilla.redhat.com/2571444                          
-│                        │      │                  https://bugzilla.redhat.com/2571445                          
-│                        │      │                  https://bugzilla.redhat.com/2571446                          
-│                        │      │                  https://bugzilla.redhat.com/2571447                          
-│                        │      │                  https://bugzilla.redhat.com/2571448                          
-│                        │      │                  https://bugzilla.redhat.com/2571449                          
-│                        │      │                  https://bugzilla.redhat.com/2571450                          
-│                        │      │                  https://bugzilla.redhat.com/2571451                          
-│                        │      │                  https://bugzilla.redhat.com/2571452                          
-│                        │      │                  https://bugzilla.redhat.com/2571453                          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-│                        │      │                  https://creativecommons.org/licenses/by/4.0/                 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                        │      │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-│                        │      │                  https://errata.rockylinux.org/RLSA-2026:102586               
-│                        │      │                  https://go.dev/cl/862185                                     
-│                        │      │                  https://go.dev/issue/82563                                   
-│                        │      │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-│                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-│                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-│                        │      ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-│                        │      ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-│                        ╰ [10] ╭ VulnerabilityID : CVE-2026-97050 
+│                        ╰ [10] ╭ VulnerabilityID : CVE-2026-97054 
 │                               ├ VendorIDs                    
 │                               │                  ────────────
-│                               │                  GO-2026-7038
+│                               │                  GO-2026-6859
 │                               ├ PkgID           : stdlib@v1.27.3 
 │                               ├ PkgName         : stdlib 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
 │                               │                  ╰ UID : 227ea72f486f7562 
 │                               ├ InstalledVersion: v1.27.3 
-│                               ├ FixedVersion    : 1.27.5 
+│                               ├ FixedVersion    : 1.26.11, 1.27.4 
 │                               ├ Status          : fixed 
 │                               ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aa
 │                               │                  │         d344b4a3b31a7a94032e6 
 │                               │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da0
 │                               │                            0fcda4dae9a767e27dd3b 
-│                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+│                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
 │                               ├ DataSource       ╭ ID  : govulndb 
 │                               │                  ├ Name: The Go Vulnerability Database 
 │                               │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                               ├ Fingerprint     : sha256:c64d43174b37ac614ee48ed5a3fbfc8108931a8d28f3cb631037
-│                               │                   9c65e23ec049 
-│                               ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-│                               │                    (always se ... 
-│                               ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-│                               │                    (always set by encoding/json, off by default in
-│                               │                   encoding/json/v2), a malicious input could cause decoding
-│                               │                   to construct a large number of error values, leading to CPU
-│                               │                    and/or memory consumption disproportionate to the input
-│                               │                   size. 
-│                               ├ Severity        : UNKNOWN 
+│                               ├ Fingerprint     : sha256:6856884518185dc63f9e5a6c17daba16441c30e2007b4e6dfdb2
+│                               │                   c1178b99f787 
+│                               ├ Title           : net/http: golang: net/http: Denial of Service via race
+│                               │                   condition when handling oversized HTTP/1 requests 
+│                               ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is
+│                               │                   exceeded, "Connection: close" header is automatically set
+│                               │                   without synchronization, which might race with another
+│                               │                   header being set explicitly in the server handler. As a
+│                               │                   result, an HTTP/1 server that utilizes MaxBytesReader or
+│                               │                   MaxBytesHandler can crash due to runtime panic if its
+│                               │                   handler reads the request body concurrently with writing
+│                               │                   the response header. 
+│                               ├ Severity        : MEDIUM 
 │                               ├ CweIDs                  
 │                               │                  ───────
-│                               │                  CWE-405
-│                               ├ References                                                                
-│                               │                  ─────────────────────────────────────────────────────────
-│                               │                  https://go.dev/cl/870225                                 
-│                               │                  https://go.dev/cl/871243                                 
-│                               │                  https://go.dev/issue/83251                               
-│                               │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                               │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-│                               ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-│                               ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+│                               │                  CWE-362
+│                               │                  CWE-820
+│                               ├ VendorSeverity   ╭ alma       : 2 
+│                               │                  ├ amazon     : 3 
+│                               │                  ├ bitnami    : 2 
+│                               │                  ├ oracle-oval: 2 
+│                               │                  ├ photon     : 2 
+│                               │                  ├ redhat     : 2 
+│                               │                  ╰ rocky      : 2 
+│                               ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                               │                  │         │           :N/A:H 
+│                               │                  │         ╰ V3Score : 5.9 
+│                               │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                               │                            │           :N/A:H 
+│                               │                            ╰ V3Score : 5.9 
+│                               ├ References                                                                    
+│                               │                  ─────────────────────────────────────────────────────────────
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+│                               │                  https://bugzilla.redhat.com/2571442                          
+│                               │                  https://bugzilla.redhat.com/2571443                          
+│                               │                  https://bugzilla.redhat.com/2571444                          
+│                               │                  https://bugzilla.redhat.com/2571445                          
+│                               │                  https://bugzilla.redhat.com/2571446                          
+│                               │                  https://bugzilla.redhat.com/2571447                          
+│                               │                  https://bugzilla.redhat.com/2571448                          
+│                               │                  https://bugzilla.redhat.com/2571449                          
+│                               │                  https://bugzilla.redhat.com/2571450                          
+│                               │                  https://bugzilla.redhat.com/2571451                          
+│                               │                  https://bugzilla.redhat.com/2571452                          
+│                               │                  https://bugzilla.redhat.com/2571453                          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+│                               │                  https://creativecommons.org/licenses/by/4.0/                 
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+│                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+│                               │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+│                               │                  https://errata.rockylinux.org/RLSA-2026:102587               
+│                               │                  https://go.dev/cl/862185                                     
+│                               │                  https://go.dev/issue/82563                                   
+│                               │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                               │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+│                               │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+│                               │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+│                               │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+│                               │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+│                               ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+│                               ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ╰ [20] ╭ Target         : usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64 
        ├ Class          : lang-pkgs 
        ├ Type           : gobinary 
@@ -7699,7 +8171,8 @@
                          │     ├ CweIDs                  
                          │     │                  ───────
                          │     │                  CWE-770
-                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ VendorSeverity   ╭ amazon     : 3 
+                         │     │                  ╰ oracle-oval: 3 
                          │     ├ References                                                                
                          │     │                  ─────────────────────────────────────────────────────────
                          │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -7709,6 +8182,8 @@
                          │     │                  https://go.dev/cl/868822                                 
                          │     │                  https://go.dev/issue/82374                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
                          │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -7744,7 +8219,8 @@
                          │     ├ CweIDs                  
                          │     │                  ───────
                          │     │                  CWE-407
-                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ VendorSeverity   ╭ amazon     : 3 
+                         │     │                  ╰ oracle-oval: 3 
                          │     ├ References                                                                
                          │     │                  ─────────────────────────────────────────────────────────
                          │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -7754,6 +8230,8 @@
                          │     │                  https://go.dev/cl/868821                                 
                          │     │                  https://go.dev/issue/82948                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
                          │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -7789,7 +8267,8 @@
                          │     ├ CweIDs                  
                          │     │                  ───────
                          │     │                  CWE-770
-                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ VendorSeverity   ╭ amazon     : 3 
+                         │     │                  ╰ oracle-oval: 3 
                          │     ├ References                                                                
                          │     │                  ─────────────────────────────────────────────────────────
                          │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
@@ -7799,6 +8278,8 @@
                          │     │                  https://go.dev/cl/868822                                 
                          │     │                  https://go.dev/issue/82374                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
                          │     ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
@@ -7834,7 +8315,8 @@
                          │     ├ CweIDs                  
                          │     │                  ───────
                          │     │                  CWE-407
-                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ VendorSeverity   ╭ amazon     : 3 
+                         │     │                  ╰ oracle-oval: 3 
                          │     ├ References                                                                
                          │     │                  ─────────────────────────────────────────────────────────
                          │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
@@ -7844,6 +8326,8 @@
                          │     │                  https://go.dev/cl/868821                                 
                          │     │                  https://go.dev/issue/82948                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html         
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
                          │     ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
@@ -7880,12 +8364,15 @@
                          │     ├ CweIDs                   
                          │     │                  ────────
                          │     │                  CWE-1325
-                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ VendorSeverity   ╭ amazon     : 3 
+                         │     │                  ╰ oracle-oval: 3 
                          │     ├ References                                                                
                          │     │                  ─────────────────────────────────────────────────────────
                          │     │                  https://go.dev/cl/870223                                 
                          │     │                  https://go.dev/issue/83243                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
                          │     ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
@@ -7918,16 +8405,67 @@
                          │     │                   only counting the field and file name against parsing
                          │     │                   limits. 
                          │     ├ Severity        : HIGH 
-                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ CweIDs                  
+                         │     │                  ───────
+                         │     │                  CWE-401
+                         │     ├ VendorSeverity   ╭ amazon     : 3 
+                         │     │                  ╰ oracle-oval: 3 
                          │     ├ References                                                                
                          │     │                  ─────────────────────────────────────────────────────────
                          │     │                  https://go.dev/cl/870224                                 
                          │     │                  https://go.dev/issue/83244                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-                         │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
-                         ├ [6] ╭ VulnerabilityID : CVE-2026-97053 
+                         │     ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+                         ├ [6] ╭ VulnerabilityID : CVE-2026-97050 
+                         │     ├ VendorIDs                    
+                         │     │                  ────────────
+                         │     │                  GO-2026-7038
+                         │     ├ PkgID           : stdlib@v1.27.3 
+                         │     ├ PkgName         : stdlib 
+                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
+                         │     │                  ╰ UID : 7182452de0c4fa6 
+                         │     ├ InstalledVersion: v1.27.3 
+                         │     ├ FixedVersion    : 1.27.5 
+                         │     ├ Status          : fixed 
+                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
+                         │     │                  │         344b4a3b31a7a94032e6 
+                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
+                         │     │                            fcda4dae9a767e27dd3b 
+                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+                         │     ├ DataSource       ╭ ID  : govulndb 
+                         │     │                  ├ Name: The Go Vulnerability Database 
+                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
+                         │     ├ Fingerprint     : sha256:cd05948470c2eca4c0c542a0e89c46f6f7930fbbc08d0921ae92c
+                         │     │                   54a762c1c0c 
+                         │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+                         │     │                   (always se ... 
+                         │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
+                         │     │                   (always set by encoding/json, off by default in
+                         │     │                   encoding/json/v2), a malicious input could cause decoding to
+                         │     │                    construct a large number of error values, leading to CPU
+                         │     │                   and/or memory consumption disproportionate to the input
+                         │     │                   size. 
+                         │     ├ Severity        : HIGH 
+                         │     ├ CweIDs                  
+                         │     │                  ───────
+                         │     │                  CWE-405
+                         │     ├ VendorSeverity   ─ oracle-oval: 3 
+                         │     ├ References                                                                
+                         │     │                  ─────────────────────────────────────────────────────────
+                         │     │                  https://go.dev/cl/870225                                 
+                         │     │                  https://go.dev/cl/871243                                 
+                         │     │                  https://go.dev/issue/83251                               
+                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+                         │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+                         │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+                         │     ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+                         ├ [7] ╭ VulnerabilityID : CVE-2026-97053 
                          │     ├ VendorIDs                    
                          │     │                  ────────────
                          │     │                  GO-2026-7049
@@ -7963,7 +8501,8 @@
                          │     ├ CweIDs                  
                          │     │                  ───────
                          │     │                  CWE-923
-                         │     ├ VendorSeverity   ─ amazon: 3 
+                         │     ├ VendorSeverity   ╭ amazon     : 3 
+                         │     │                  ╰ oracle-oval: 3 
                          │     ├ References                                                                
                          │     │                  ─────────────────────────────────────────────────────────
                          │     │                  https://go.dev/cl/865664                                 
@@ -7971,150 +8510,111 @@
                          │     │                  https://go.dev/cl/867325                                 
                          │     │                  https://go.dev/issue/83349                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                         │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
                          │     ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
-                         ├ [7] ╭ VulnerabilityID : CVE-2026-97054 
-                         │     ├ VendorIDs                    
-                         │     │                  ────────────
-                         │     │                  GO-2026-6859
-                         │     ├ PkgID           : stdlib@v1.27.3 
-                         │     ├ PkgName         : stdlib 
-                         │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
-                         │     │                  ╰ UID : 7182452de0c4fa6 
-                         │     ├ InstalledVersion: v1.27.3 
-                         │     ├ FixedVersion    : 1.26.11, 1.27.4 
-                         │     ├ Status          : fixed 
-                         │     ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
-                         │     │                  │         344b4a3b31a7a94032e6 
-                         │     │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
-                         │     │                            fcda4dae9a767e27dd3b 
-                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
-                         │     ├ DataSource       ╭ ID  : govulndb 
-                         │     │                  ├ Name: The Go Vulnerability Database 
-                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                         │     ├ Fingerprint     : sha256:8cb3cdaa0cc66ef208b5d7a911633e99ad6c422109e486d69f12c
-                         │     │                   44f2c8a0b30 
-                         │     ├ Title           : net/http: golang: net/http: Denial of Service via race
-                         │     │                   condition when handling oversized HTTP/1 requests 
-                         │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
-                         │     │                    "Connection: close" header is automatically set without
-                         │     │                   synchronization, which might race with another header being
-                         │     │                   set explicitly in the server handler. As a result, an HTTP/1
-                         │     │                    server that utilizes MaxBytesReader or MaxBytesHandler can
-                         │     │                   crash due to runtime panic if its handler reads the request
-                         │     │                   body concurrently with writing the response header. 
-                         │     ├ Severity        : MEDIUM 
-                         │     ├ CweIDs                  
-                         │     │                  ───────
-                         │     │                  CWE-362
-                         │     │                  CWE-820
-                         │     ├ VendorSeverity   ╭ alma       : 2 
-                         │     │                  ├ amazon     : 3 
-                         │     │                  ├ bitnami    : 2 
-                         │     │                  ├ oracle-oval: 2 
-                         │     │                  ├ photon     : 2 
-                         │     │                  ├ redhat     : 2 
-                         │     │                  ╰ rocky      : 2 
-                         │     ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-                         │     │                  │         │           N/A:H 
-                         │     │                  │         ╰ V3Score : 5.9 
-                         │     │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
-                         │     │                            │           N/A:H 
-                         │     │                            ╰ V3Score : 5.9 
-                         │     ├ References                                                                    
-                         │     │                  ─────────────────────────────────────────────────────────────
-                         │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
-                         │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-                         │     │                  https://bugzilla.redhat.com/2571442                          
-                         │     │                  https://bugzilla.redhat.com/2571443                          
-                         │     │                  https://bugzilla.redhat.com/2571444                          
-                         │     │                  https://bugzilla.redhat.com/2571445                          
-                         │     │                  https://bugzilla.redhat.com/2571446                          
-                         │     │                  https://bugzilla.redhat.com/2571447                          
-                         │     │                  https://bugzilla.redhat.com/2571448                          
-                         │     │                  https://bugzilla.redhat.com/2571449                          
-                         │     │                  https://bugzilla.redhat.com/2571450                          
-                         │     │                  https://bugzilla.redhat.com/2571451                          
-                         │     │                  https://bugzilla.redhat.com/2571452                          
-                         │     │                  https://bugzilla.redhat.com/2571453                          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
-                         │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
-                         │     │                  https://creativecommons.org/licenses/by/4.0/                 
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
-                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-                         │     │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-                         │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
-                         │     │                  https://go.dev/cl/862185                                     
-                         │     │                  https://go.dev/issue/82563                                   
-                         │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
-                         │     │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
-                         │     │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
-                         │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
-                         │     │                  https://pkg.go.dev/vuln/GO-2026-6859                         
-                         │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
-                         │     ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
-                         │     ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-                         ╰ [8] ╭ VulnerabilityID : CVE-2026-97050 
+                         ╰ [8] ╭ VulnerabilityID : CVE-2026-97054 
                                ├ VendorIDs                    
                                │                  ────────────
-                               │                  GO-2026-7038
+                               │                  GO-2026-6859
                                ├ PkgID           : stdlib@v1.27.3 
                                ├ PkgName         : stdlib 
                                ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
                                │                  ╰ UID : 7182452de0c4fa6 
                                ├ InstalledVersion: v1.27.3 
-                               ├ FixedVersion    : 1.27.5 
+                               ├ FixedVersion    : 1.26.11, 1.27.4 
                                ├ Status          : fixed 
                                ├ Layer            ╭ Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad
                                │                  │         344b4a3b31a7a94032e6 
                                │                  ╰ DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00
                                │                            fcda4dae9a767e27dd3b 
-                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
+                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
                                ├ DataSource       ╭ ID  : govulndb 
                                │                  ├ Name: The Go Vulnerability Database 
                                │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                               ├ Fingerprint     : sha256:cd05948470c2eca4c0c542a0e89c46f6f7930fbbc08d0921ae92c
-                               │                   54a762c1c0c 
-                               ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
-                               │                   (always se ... 
-                               ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
-                               │                   (always set by encoding/json, off by default in
-                               │                   encoding/json/v2), a malicious input could cause decoding to
-                               │                    construct a large number of error values, leading to CPU
-                               │                   and/or memory consumption disproportionate to the input
-                               │                   size. 
-                               ├ Severity        : UNKNOWN 
+                               ├ Fingerprint     : sha256:8cb3cdaa0cc66ef208b5d7a911633e99ad6c422109e486d69f12c
+                               │                   44f2c8a0b30 
+                               ├ Title           : net/http: golang: net/http: Denial of Service via race
+                               │                   condition when handling oversized HTTP/1 requests 
+                               ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
+                               │                    "Connection: close" header is automatically set without
+                               │                   synchronization, which might race with another header being
+                               │                   set explicitly in the server handler. As a result, an HTTP/1
+                               │                    server that utilizes MaxBytesReader or MaxBytesHandler can
+                               │                   crash due to runtime panic if its handler reads the request
+                               │                   body concurrently with writing the response header. 
+                               ├ Severity        : MEDIUM 
                                ├ CweIDs                  
                                │                  ───────
-                               │                  CWE-405
-                               ├ References                                                                
-                               │                  ─────────────────────────────────────────────────────────
-                               │                  https://go.dev/cl/870225                                 
-                               │                  https://go.dev/cl/871243                                 
-                               │                  https://go.dev/issue/83251                               
-                               │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                               │                  https://pkg.go.dev/vuln/GO-2026-7038                     
-                               ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-                               ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+                               │                  CWE-362
+                               │                  CWE-820
+                               ├ VendorSeverity   ╭ alma       : 2 
+                               │                  ├ amazon     : 3 
+                               │                  ├ bitnami    : 2 
+                               │                  ├ oracle-oval: 2 
+                               │                  ├ photon     : 2 
+                               │                  ├ redhat     : 2 
+                               │                  ╰ rocky      : 2 
+                               ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+                               │                  │         │           N/A:H 
+                               │                  │         ╰ V3Score : 5.9 
+                               │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+                               │                            │           N/A:H 
+                               │                            ╰ V3Score : 5.9 
+                               ├ References                                                                    
+                               │                  ─────────────────────────────────────────────────────────────
+                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
+                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
+                               │                  https://bugzilla.redhat.com/2571442                          
+                               │                  https://bugzilla.redhat.com/2571443                          
+                               │                  https://bugzilla.redhat.com/2571444                          
+                               │                  https://bugzilla.redhat.com/2571445                          
+                               │                  https://bugzilla.redhat.com/2571446                          
+                               │                  https://bugzilla.redhat.com/2571447                          
+                               │                  https://bugzilla.redhat.com/2571448                          
+                               │                  https://bugzilla.redhat.com/2571449                          
+                               │                  https://bugzilla.redhat.com/2571450                          
+                               │                  https://bugzilla.redhat.com/2571451                          
+                               │                  https://bugzilla.redhat.com/2571452                          
+                               │                  https://bugzilla.redhat.com/2571453                          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
+                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571453          
+                               │                  https://creativecommons.org/licenses/by/4.0/                 
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97033
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97034
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
+                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
+                               │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+                               │                  https://errata.rockylinux.org/RLSA-2026:102587               
+                               │                  https://go.dev/cl/862185                                     
+                               │                  https://go.dev/issue/82563                                   
+                               │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+                               │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
+                               │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
+                               │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
+                               │                  https://pkg.go.dev/vuln/GO-2026-6859                         
+                               │                  https://www.cve.org/CVERecord?id=CVE-2026-97054              
+                               ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
+                               ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ```
