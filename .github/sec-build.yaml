@@ -41,6 +41,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -49,6 +50,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -79,6 +82,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -87,6 +91,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -117,6 +123,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -125,6 +132,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -155,6 +164,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -163,6 +173,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -193,10 +205,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -223,15 +238,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.4
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.4
+      UID: 2076d26db3c2c4fa
+    InstalledVersion: v1.27.4
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:0e265501db8349719525aed580facc069a62f2f7f368e3411e675a198ee778ec
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -259,48 +316,18 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.4
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.4
-      UID: 2076d26db3c2c4fa
-    InstalledVersion: v1.27.4
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:0e265501db8349719525aed580facc069a62f2f7f368e3411e675a198ee778ec
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/bin/promtool
   Class: lang-pkgs
   Type: gobinary
@@ -333,6 +360,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -341,6 +369,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -371,6 +401,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -379,6 +410,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -409,6 +442,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -417,6 +451,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -447,6 +483,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -455,6 +492,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -485,10 +524,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -515,15 +557,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.4
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.4
+      UID: 7aa912e51a881ac2
+    InstalledVersion: v1.27.4
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:f437730d1a35e2fa63b1c6f0c0f3a0e8f3420f88010c5c1f060bff92bca253e0
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -551,48 +635,18 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.4
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.4
-      UID: 7aa912e51a881ac2
-    InstalledVersion: v1.27.4
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:f437730d1a35e2fa63b1c6f0c0f3a0e8f3420f88010c5c1f060bff92bca253e0
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/bin/grafana
   Class: lang-pkgs
   Type: gobinary
@@ -625,6 +679,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -633,6 +688,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -663,6 +720,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -671,6 +729,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -701,6 +761,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -709,6 +770,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -739,6 +802,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -747,6 +811,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -777,10 +843,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -807,15 +876,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.4
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.4
+      UID: b54fb7aef4f36323
+    InstalledVersion: v1.27.4
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:c2a64dccf1b6de92e3115515671c68b57af611de890373db492249a440a4dcf9
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -843,48 +954,18 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.4
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.4
-      UID: b54fb7aef4f36323
-    InstalledVersion: v1.27.4
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:c2a64dccf1b6de92e3115515671c68b57af611de890373db492249a440a4dcf9
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -917,6 +998,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -925,6 +1007,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -955,6 +1039,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -963,6 +1048,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -993,6 +1080,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -1001,6 +1089,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -1031,6 +1121,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -1039,6 +1130,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -1069,10 +1162,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -1099,15 +1195,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: 1dd1a71c78bd7fc2
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:9a8a4038f3baa55a6bcd7b320c4f7aa3d95b9a539199f088e0b61e0a4496da54
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -1135,12 +1273,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -1187,6 +1328,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -1226,7 +1368,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -1237,39 +1379,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: 1dd1a71c78bd7fc2
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:9a8a4038f3baa55a6bcd7b320c4f7aa3d95b9a539199f088e0b61e0a4496da54
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -1302,6 +1411,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -1310,6 +1420,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -1340,6 +1452,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -1348,6 +1461,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -1378,6 +1493,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -1386,6 +1502,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -1416,6 +1534,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -1424,6 +1543,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -1454,10 +1575,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -1484,15 +1608,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: 42c697bd1adfd28c
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:7a3bbff32c7107d268d816bb117065d61042986c00b89c5506e5568eed2244ab
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -1520,12 +1686,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -1572,6 +1741,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -1611,7 +1781,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -1622,39 +1792,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: 42c697bd1adfd28c
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:7a3bbff32c7107d268d816bb117065d61042986c00b89c5506e5568eed2244ab
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -1687,6 +1824,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -1695,6 +1833,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -1725,6 +1865,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -1733,6 +1874,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -1763,6 +1906,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -1771,6 +1915,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -1801,6 +1947,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -1809,6 +1956,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -1839,10 +1988,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -1869,15 +2021,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.4
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.4
+      UID: e49cd6d72da35608
+    InstalledVersion: v1.27.4
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:c2bcd6c65d81f12e915ef3e530db454c6c1be0c1012bddc5f0a67b735aaf681e
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -1905,48 +2099,18 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.4
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.4
-      UID: e49cd6d72da35608
-    InstalledVersion: v1.27.4
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:c2bcd6c65d81f12e915ef3e530db454c6c1be0c1012bddc5f0a67b735aaf681e
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -1979,6 +2143,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -1987,6 +2152,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -2017,6 +2184,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -2025,6 +2193,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -2055,6 +2225,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -2063,6 +2234,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -2093,6 +2266,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -2101,6 +2275,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -2131,10 +2307,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -2161,15 +2340,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: 78ff9acc83d4ee90
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:ad19a32c227fd4ec5179b2967420668be84f58acb4219672f59d2badf3b6346b
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -2197,12 +2418,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -2249,6 +2473,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -2288,7 +2513,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -2299,39 +2524,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: 78ff9acc83d4ee90
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:ad19a32c227fd4ec5179b2967420668be84f58acb4219672f59d2badf3b6346b
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -2364,6 +2556,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -2372,6 +2565,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -2402,6 +2597,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -2410,6 +2606,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -2440,6 +2638,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -2448,6 +2647,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -2478,6 +2679,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -2486,6 +2688,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -2516,10 +2720,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -2546,15 +2753,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: 85ec2cf042eec6bd
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:5cf297e3fd41366c2d91f527527dac21996268d2e6dd89599b9b9b3398d83cb1
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -2582,12 +2831,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -2634,6 +2886,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -2673,7 +2926,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -2684,39 +2937,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: 85ec2cf042eec6bd
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:5cf297e3fd41366c2d91f527527dac21996268d2e6dd89599b9b9b3398d83cb1
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -2853,6 +3073,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -2861,6 +3082,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -2891,6 +3114,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -2899,6 +3123,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -2929,6 +3155,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -2937,6 +3164,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -2967,6 +3196,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -2975,6 +3205,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -3005,10 +3237,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -3035,15 +3270,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: f9d23ae3a2c57249
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:dfcd99db18761bba1f2995d33b47d9b4df459317768c48c811e9565c94971032
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -3071,12 +3348,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -3123,6 +3403,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -3162,7 +3443,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -3173,39 +3454,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: f9d23ae3a2c57249
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:dfcd99db18761bba1f2995d33b47d9b4df459317768c48c811e9565c94971032
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -3238,6 +3486,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -3246,6 +3495,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -3276,6 +3527,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -3284,6 +3536,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -3314,6 +3568,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -3322,6 +3577,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -3352,6 +3609,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -3360,6 +3618,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -3390,10 +3650,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -3420,15 +3683,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: f1bce7629babe35a
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:125711b6d8c02c2aaa26179585d31b2e8a6fdcdb8570d06a4d39bbee4e1eb5da
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -3456,12 +3761,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -3508,6 +3816,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -3547,7 +3856,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -3558,39 +3867,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: f1bce7629babe35a
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:125711b6d8c02c2aaa26179585d31b2e8a6fdcdb8570d06a4d39bbee4e1eb5da
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -3623,6 +3899,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -3631,6 +3908,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -3661,6 +3940,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -3669,6 +3949,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -3699,6 +3981,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -3707,6 +3990,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -3737,6 +4022,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -3745,6 +4031,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -3775,10 +4063,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -3805,15 +4096,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: f0e003c1978537b4
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:ce1f48ac1568fd005c769d646fc8197c6791ed4275fccbdc5d1a4456d63e5b28
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -3841,12 +4174,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -3893,6 +4229,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -3932,7 +4269,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -3943,39 +4280,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: f0e003c1978537b4
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:ce1f48ac1568fd005c769d646fc8197c6791ed4275fccbdc5d1a4456d63e5b28
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -4008,6 +4312,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -4016,6 +4321,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -4046,6 +4353,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -4054,6 +4362,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -4084,6 +4394,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -4092,6 +4403,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -4122,6 +4435,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -4130,6 +4444,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -4160,10 +4476,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -4190,15 +4509,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: ca9811e69a206d44
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:922f7837e9a36e3a5a540311cfc5f00d430cb0af271c0e1ff14987b54b111dd4
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -4226,12 +4587,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -4278,6 +4642,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -4317,7 +4682,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -4328,39 +4693,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: ca9811e69a206d44
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:922f7837e9a36e3a5a540311cfc5f00d430cb0af271c0e1ff14987b54b111dd4
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -4393,6 +4725,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -4401,6 +4734,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -4431,6 +4766,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -4439,6 +4775,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -4469,6 +4807,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -4477,6 +4816,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -4507,6 +4848,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -4515,6 +4857,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -4545,10 +4889,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -4575,15 +4922,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: b744321f498edb18
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:c4cb70fecab4001ed2f27d49888a637321a78ca230ef13dedbdaaf37dab40a86
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -4611,12 +5000,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -4663,6 +5055,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -4702,7 +5095,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -4713,39 +5106,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: b744321f498edb18
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:c4cb70fecab4001ed2f27d49888a637321a78ca230ef13dedbdaaf37dab40a86
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -4778,6 +5138,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -4786,6 +5147,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -4816,6 +5179,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -4824,6 +5188,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -4854,6 +5220,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -4862,6 +5229,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -4892,6 +5261,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -4900,6 +5270,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -4930,10 +5302,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -4960,15 +5335,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: 52c09fc8b7fb6f6f
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:4977152d73b8cb8bdf41222bac37c149013adcdaec2ab8206619417461c0def0
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -4996,12 +5413,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -5048,6 +5468,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -5087,7 +5508,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -5098,39 +5519,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: 52c09fc8b7fb6f6f
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:4977152d73b8cb8bdf41222bac37c149013adcdaec2ab8206619417461c0def0
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -5163,6 +5551,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -5171,6 +5560,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -5201,6 +5592,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -5209,6 +5601,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -5239,6 +5633,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -5247,6 +5642,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -5277,6 +5674,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -5285,6 +5683,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -5315,10 +5715,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -5345,15 +5748,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: ce4af04ba0ce8c57
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:88bd316c54050b0e7adaac27f0ef8de3a69e4d07865c7297ac17cda73cc91a76
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -5381,12 +5826,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -5433,6 +5881,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -5472,7 +5921,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -5483,39 +5932,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: ce4af04ba0ce8c57
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:88bd316c54050b0e7adaac27f0ef8de3a69e4d07865c7297ac17cda73cc91a76
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -5575,6 +5991,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -5583,6 +6000,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -5613,6 +6032,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -5621,6 +6041,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -5651,6 +6073,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -5659,6 +6082,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -5689,6 +6114,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -5697,6 +6123,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -5727,10 +6155,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -5757,15 +6188,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: f0c39c3481aefdd7
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:7b2170ac96ec5132a5145d001daba5f2398351f09c66afd3f187344cf8e85306
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -5793,12 +6266,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -5845,6 +6321,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -5884,7 +6361,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -5895,39 +6372,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: f0c39c3481aefdd7
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:7b2170ac96ec5132a5145d001daba5f2398351f09c66afd3f187344cf8e85306
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -6070,6 +6514,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -6078,6 +6523,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -6108,6 +6555,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -6116,6 +6564,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -6146,6 +6596,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -6154,6 +6605,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -6184,6 +6637,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -6192,6 +6646,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -6222,10 +6678,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -6252,15 +6711,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: 227ea72f486f7562
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:c64d43174b37ac614ee48ed5a3fbfc8108931a8d28f3cb6310379c65e23ec049
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -6288,12 +6789,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -6340,6 +6844,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -6379,7 +6884,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -6390,39 +6895,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: 227ea72f486f7562
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:c64d43174b37ac614ee48ed5a3fbfc8108931a8d28f3cb6310379c65e23ec049
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
 - Target: usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64
   Class: lang-pkgs
   Type: gobinary
@@ -6455,6 +6927,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -6463,6 +6936,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -6493,6 +6968,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -6501,6 +6977,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -6531,6 +7009,7 @@
     - CWE-770
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97044
     - https://go.dev/cl/851666
@@ -6539,6 +7018,8 @@
     - https://go.dev/cl/868822
     - https://go.dev/issue/82374
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97044.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7051
     PublishedDate: '2026-12-10T22:21:08.41Z'
     LastModifiedDate: '2026-12-15T19:19:46.767Z'
@@ -6569,6 +7050,7 @@
     - CWE-407
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
     - https://go.dev/cl/862201
@@ -6577,6 +7059,8 @@
     - https://go.dev/cl/868821
     - https://go.dev/issue/82948
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7052
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-15T19:19:47.487Z'
@@ -6607,10 +7091,13 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97048.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-15T19:19:48.137Z'
@@ -6637,15 +7124,57 @@
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: HIGH
+    CweIDs:
+    - CWE-401
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97049.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
-    LastModifiedDate: '2026-12-10T22:21:08.75Z'
+    LastModifiedDate: '2026-12-16T16:20:00.517Z'
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: 7182452de0c4fa6
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
+      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:cd05948470c2eca4c0c542a0e89c46f6f7930fbbc08d0921ae92c54a762c1c0c
+    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: HIGH
+    CweIDs:
+    - CWE-405
+    VendorSeverity:
+      oracle-oval: 3
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97050.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://pkg.go.dev/vuln/GO-2026-7038
+    PublishedDate: '2026-12-10T22:21:08.867Z'
+    LastModifiedDate: '2026-12-15T19:19:48.76Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -6673,12 +7202,15 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      oracle-oval: 3
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
     - https://go.dev/cl/867325
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97053.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-15T19:19:49.403Z'
@@ -6725,6 +7257,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -6764,7 +7297,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102587
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -6775,36 +7308,3 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: 7182452de0c4fa6
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:de82e37ffae3cad76309176a86349efb35989ca99aad344b4a3b31a7a94032e6
-      DiffID: sha256:4ce2019917cc2ed1ed16074d1609ba62ed491341da00fcda4dae9a767e27dd3b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:cd05948470c2eca4c0c542a0e89c46f6f7930fbbc08d0921ae92c54a762c1c0c
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-405
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-15T19:19:48.76Z'
