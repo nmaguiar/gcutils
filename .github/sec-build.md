@@ -68,7 +68,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -134,7 +134,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -144,9 +144,9 @@
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │     ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
 │                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
-│                        │     ├ VendorIDs                                                             
-│                        │     │                  ─────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97044
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7051
 │                        │     ├ PkgID           : stdlib@v1.27.4 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
@@ -192,12 +192,12 @@
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
 │                        │     │                  https://go.dev/cl/851666                                 
 │                        │     │                  https://go.dev/cl/851765                                 
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
+│                        │     │                  https://go.dev/cl/868821                                 
 │                        │     │                  https://go.dev/cl/868822                                 
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -248,7 +248,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -297,7 +297,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -347,7 +347,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -402,7 +402,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -467,7 +467,7 @@
 │                              │                                                                               
 │                              │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                              │                                                                               
-│                              │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                              │                                                                               
 │                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                              │                                                                               
@@ -534,7 +534,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -600,7 +600,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -663,7 +663,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -714,7 +714,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -763,7 +763,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -813,7 +813,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -868,7 +868,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -933,7 +933,7 @@
 │                              │                                                                               
 │                              │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                              │                                                                               
-│                              │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                              │                                                                               
 │                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                              │                                                                               
@@ -1000,7 +1000,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -1066,7 +1066,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -1129,7 +1129,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -1180,7 +1180,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -1229,7 +1229,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -1279,7 +1279,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -1334,7 +1334,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -1399,7 +1399,7 @@
 │                              │                                                                               
 │                              │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                              │                                                                               
-│                              │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                              │                                                                               
 │                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                              │                                                                               
@@ -1467,7 +1467,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -1533,7 +1533,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -1596,7 +1596,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -1647,7 +1647,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -1696,7 +1696,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -1746,7 +1746,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -1801,7 +1801,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -1866,7 +1866,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -2035,7 +2035,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -2101,7 +2101,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -2164,7 +2164,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -2215,7 +2215,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -2264,7 +2264,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -2314,7 +2314,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -2369,7 +2369,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -2434,7 +2434,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -2603,7 +2603,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -2669,7 +2669,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -2732,7 +2732,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -2783,7 +2783,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -2832,7 +2832,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -2882,7 +2882,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -2937,7 +2937,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -3002,7 +3002,7 @@
 │                              │                                                                               
 │                              │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                              │                                                                               
-│                              │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                              │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                              │                                                                               
 │                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                              │                                                                               
@@ -3070,7 +3070,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -3136,7 +3136,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -3199,7 +3199,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -3250,7 +3250,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -3299,7 +3299,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -3349,7 +3349,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -3404,7 +3404,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -3469,7 +3469,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -3638,7 +3638,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -3704,7 +3704,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -3716,7 +3716,7 @@
 │                        ├ [2] ╭ VulnerabilityID : CVE-2026-97044 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
+│                        │     │                  GO-2026-7049
 │                        │     ├ PkgID           : stdlib@v1.27.3 
 │                        │     ├ PkgName         : stdlib 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
@@ -3767,7 +3767,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -3818,7 +3818,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -3867,7 +3867,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -3917,7 +3917,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -3971,8 +3971,8 @@
 │                        │     │                  https://go.dev/cl/867325                                 
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -4037,7 +4037,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -4214,7 +4214,7 @@
 │                        │      ├ References                                                                   
 │                        │      │                  ────────────────────────────────────────────────────────────
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-128085      
-│                        │      │                  https://linux.oracle.com/cve/CVE-2026-97044.html            
+│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-128085             
 │                        │      │                  https://github.com/open-telemetry/opentelemetry-go          
 │                        │      │                  https://github.com/open-telemetry/opentelemetry-go/commit/01
 │                        │      │                  7b08c7f1018b619991aaf6b2299d4beb9da1d3                      
@@ -4365,7 +4365,7 @@
 │                        │      │                  https://go.dev/issue/82374                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -4431,7 +4431,7 @@
 │                        │      │                                                                              
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97047.html            
 │                        │      │                                                                              
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html       
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html       
 │                        │      │                                                                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047             
 │                        │      │                                                                              
@@ -4495,7 +4495,7 @@
 │                        │      │                  https://go.dev/issue/82374                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -4546,7 +4546,7 @@
 │                        │      │                  https://go.dev/issue/83243                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -4595,7 +4595,7 @@
 │                        │      │                  https://go.dev/issue/83244                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -4645,7 +4645,7 @@
 │                        │      │                  https://go.dev/issue/83251                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -4700,7 +4700,7 @@
 │                        │      │                  https://go.dev/issue/83349                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -4765,7 +4765,7 @@
 │                        │      │                                                                              
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97047.html            
 │                        │      │                                                                              
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html       
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html       
 │                        │      │                                                                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047             
 │                        │      │                                                                              
@@ -4775,9 +4775,9 @@
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
 │                        │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
 │                        ╰ [10] ╭ VulnerabilityID : CVE-2026-97054 
-│                               ├ VendorIDs                    
-│                               │                  ────────────
-│                               │                  GO-2026-6859
+│                               ├ VendorIDs                                           
+│                               │                  ───────────────────────────────────
+│                               │                  https://bugzilla.redhat.com/2571442
 │                               ├ PkgID           : stdlib@v1.27.3 
 │                               ├ PkgName         : stdlib 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
@@ -4934,7 +4934,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -5000,7 +5000,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -5063,7 +5063,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -5114,7 +5114,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -5163,7 +5163,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -5213,7 +5213,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -5268,7 +5268,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -5333,7 +5333,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -5501,7 +5501,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -5567,7 +5567,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -5630,7 +5630,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -5681,7 +5681,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -5730,7 +5730,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -5780,7 +5780,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -5835,7 +5835,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -5900,7 +5900,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -6068,7 +6068,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -6116,7 +6116,7 @@
 │                        │     │                            ╰ V3Score : 7.5 
 │                        │     ├ References                                                                    
 │                        │     │                  ─────────────────────────────────────────────────────────────
-│                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047               
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                  https://github.com/golang/go/issues/82948                    
 │                        │     │                  https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904
 │                        │     │                  075ed846bc851f4d%20%28v0.64.0%29                             
@@ -6134,7 +6134,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -6197,7 +6197,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -6248,7 +6248,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -6297,7 +6297,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -6347,7 +6347,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -6402,7 +6402,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -6467,7 +6467,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -6635,7 +6635,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -6701,7 +6701,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -6764,7 +6764,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -6815,7 +6815,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -6864,7 +6864,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -6914,7 +6914,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -6969,7 +6969,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -7034,7 +7034,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -7203,7 +7203,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -7269,7 +7269,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI    
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -7332,7 +7332,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -7383,7 +7383,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -7432,7 +7432,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -7482,7 +7482,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -7537,7 +7537,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -7602,7 +7602,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -7771,7 +7771,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -7837,7 +7837,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -7900,7 +7900,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -7951,7 +7951,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -8000,7 +8000,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -8050,7 +8050,7 @@
 │                        │     │                  https://go.dev/issue/83251                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -8090,7 +8090,7 @@
 │                        │     ├ Severity        : HIGH 
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
-│                        │     │                  CWE-923
+│                        │     │                  CWE-407
 │                        │     ├ VendorSeverity   ╭ amazon     : 3 
 │                        │     │                  ├ bitnami    : 1 
 │                        │     │                  ╰ oracle-oval: 3 
@@ -8105,7 +8105,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -8170,7 +8170,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -8373,7 +8373,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -8439,7 +8439,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -8502,7 +8502,7 @@
 │                        │     │                  https://go.dev/issue/82374                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -8553,7 +8553,7 @@
 │                        │     │                  https://go.dev/issue/83243                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -8602,7 +8602,7 @@
 │                        │     │                  https://go.dev/issue/83244                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -8650,9 +8650,9 @@
 │                        │     │                  https://go.dev/cl/870225                                 
 │                        │     │                  https://go.dev/cl/871243                                 
 │                        │     │                  https://go.dev/issue/83251                               
-│                        │     │                  GO-2026-7051                                             
+│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -8707,7 +8707,7 @@
 │                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -8772,7 +8772,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
 │                        │     │                                                                               
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
 │                        │     │                                                                               
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
 │                        │     │                                                                               
@@ -9077,7 +9077,7 @@
 │                        │      │                  https://go.dev/issue/82374                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -9143,7 +9143,7 @@
 │                        │      │                                                                              
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97047.html            
 │                        │      │                                                                              
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html       
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html       
 │                        │      │                                                                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047             
 │                        │      │                                                                              
@@ -9207,7 +9207,7 @@
 │                        │      │                  https://go.dev/issue/82374                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7051                     
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -9258,7 +9258,7 @@
 │                        │      │                  https://go.dev/issue/83243                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7037                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -9307,7 +9307,7 @@
 │                        │      │                  https://go.dev/issue/83244                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7039                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -9357,7 +9357,7 @@
 │                        │      │                  https://go.dev/issue/83251                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -9412,7 +9412,7 @@
 │                        │      │                  https://go.dev/issue/83349                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-7049                     
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -9477,7 +9477,7 @@
 │                        │      │                                                                              
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97047.html            
 │                        │      │                                                                              
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-115888.html       
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html       
 │                        │      │                                                                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047             
 │                        │      │                                                                              
@@ -9646,7 +9646,7 @@
                          │     │                  https://go.dev/issue/82374                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                          │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
                          │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
                          │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -9712,7 +9712,7 @@
                          │     │                                                                               
                          │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
                          │     │                                                                               
-                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
                          │     │                                                                               
                          │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
                          │     │                                                                               
@@ -9775,7 +9775,7 @@
                          │     │                  https://go.dev/issue/82374                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                          │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
                          │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
                          │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -9826,7 +9826,7 @@
                          │     │                  https://go.dev/issue/83243                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                          │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
                          │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -9875,7 +9875,7 @@
                          │     │                  https://go.dev/issue/83244                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                          │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
                          │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -9925,7 +9925,7 @@
                          │     │                  https://go.dev/issue/83251                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                          │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
                          │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -9980,7 +9980,7 @@
                          │     │                  https://go.dev/issue/83349                               
                          │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                          │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
                          │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
                          │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
                          │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -10045,7 +10045,7 @@
                          │     │                                                                               
                          │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html             
                          │     │                                                                               
-                         │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html        
+                         │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
                          │     │                                                                               
                          │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047              
                          │     │                                                                               
