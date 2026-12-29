@@ -625,9 +625,9 @@
 │                        │     │                   server. The server now handles deduplication of large
 │                        │     │                   numbers of trailers more efficiently. 
 │                        │     ├ Severity        : MEDIUM 
-│                        │     ├ CweIDs                       
-│                        │     │                  ────────────
-│                        │     │                  GO-2026-7051
+│                        │     ├ CweIDs                  
+│                        │     │                  ───────
+│                        │     │                  CWE-407
 │                        │     ├ VendorSeverity   ╭ amazon     : 3 
 │                        │     │                  ├ azure      : 2 
 │                        │     │                  ├ bitnami    : 3 
@@ -907,9 +907,9 @@
 │                        │     │                   request to that target would then be sent directly to the
 │                        │     │                   proxy. 
 │                        │     ├ Severity        : HIGH 
-│                        │     ├ CweIDs                  
-│                        │     │                  ───────
-│                        │     │                  CWE-923
+│                        │     ├ CweIDs                                               
+│                        │     │                  ────────────────────────────────────
+│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052
 │                        │     ├ VendorSeverity   ╭ amazon     : 3 
 │                        │     │                  ├ bitnami    : 1 
 │                        │     │                  ╰ oracle-oval: 3 
@@ -1837,7 +1837,7 @@
 │                        │     │                  https://go.dev/cl/865664                                 
 │                        │     │                  https://go.dev/cl/865947                                 
 │                        │     │                  https://go.dev/cl/867325                                 
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     │                  https://go.dev/issue/83349                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
 │                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
@@ -6491,7 +6491,7 @@
 │                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
 │                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571447          
 │                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571448          
-│                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI    
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571449          
 │                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450          
 │                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571451          
 │                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571452          
@@ -6754,15 +6754,15 @@
 │                        │     ├ CVSS             ─ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                        │     │                            │           N/A:H 
 │                        │     │                            ╰ V3Score : 7.5 
-│                        │     ├ References                                                                
-│                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://go.dev/cl/870223                                 
-│                        │     │                  https://go.dev/issue/83243                               
-│                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-│                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-│                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
-│                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
-│                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+│                        │     ├ References       ...
+│                        │     │                  ...
+│                        │     │                  ...
+│                        │     │                  ...
+│                        │     │                  ...
+│                        │     │                  ...
+│                        │     │                  ...
+│                        │     │                  ...
+│                        │     │                  ...
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
 │                        │     ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
 │                        ├ [4] ╭ VulnerabilityID : CVE-2026-97049 
@@ -7156,9 +7156,9 @@
 │                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │     ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
 │                        ├ [1] ╭ VulnerabilityID : CVE-2026-97047 
-│                        │     ├ VendorIDs                                
-│                        │     │                  ────────────────────────
-│                        │     │                  https://go.dev/cl/870224
+│                        │     ├ VendorIDs                    
+│                        │     │                  ────────────
+│                        │     │                  GO-2026-7052
 │                        │     ├ PkgID           : golang.org/x/net@v0.63.0 
 │                        │     ├ PkgName         : golang.org/x/net 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.63.0 
@@ -8043,7 +8043,7 @@
 │                        ├ [6]  ╭ VulnerabilityID : CVE-2026-97049 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
-│                        │      │                  CWE-1325    
+│                        │      │                  GO-2026-7039
 │                        │      ├ PkgID           : stdlib@v1.27.3 
 │                        │      ├ PkgName         : stdlib 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
@@ -8314,7 +8314,7 @@
 │                               │                            ╰ V3Score : 5.9 
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
+│                               │                  GO-2026-7037                                                 
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
@@ -8591,7 +8591,7 @@
                          │     ├ Severity        : HIGH 
                          │     ├ CweIDs                   
                          │     │                  ────────
-                         │     │                  CWE-407 
+                         │     │                  CWE-1325
                          │     ├ VendorSeverity   ╭ amazon     : 3 
                          │     │                  ├ bitnami    : 3 
                          │     │                  ╰ oracle-oval: 3 
