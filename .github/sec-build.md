@@ -9,7 +9,7 @@
 │      ╰ Vulnerabilities ─ [0] ╭ VulnerabilityID : CVE-2026-142242 
 │                              ├ VendorIDs                           
 │                              │                  ───────────────────
-│                              │                  GHSA-j78m-9g88-c867
+│                              │                  GHSA-49pp-h3pg-v763
 │                              ├ PkgName         : io.jsonwebtoken:jjwt-impl 
 │                              ├ PkgPath         : openaf/openaf.jar 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:maven/io.jsonwebtoken/jjwt-impl@0.13.0 
@@ -94,8 +94,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:4eb5d55115637a6066a72e886ccf74e2e537755e2bbd673ab172
 │                        │      │                   2a7037607deb 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -168,8 +168,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:f628694875124fcefd63637be32508a61fe396b56388a38fb6c6
 │                        │      │                   d44ae6d1c860 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -217,7 +217,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -244,8 +244,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:93ec81f86bf35e9b8fe78aecfd5e9c2e6bdca73f56be29951bbc
 │                        │      │                   39fe3ce78c71 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -318,8 +318,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:b0c7f3e1aa57d40b420a012af3c3f385d738b5be860861415ebc
 │                        │      │                   9fc049068758 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -389,8 +389,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:2585e51ca26003ad6fd49ead0ca12d004f06182c83d31e5c57c1
 │                        │      │                   58c4a12b55b7 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -438,7 +438,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [5]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -465,8 +465,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:e8dc0382b271c04829e9de7367a3eb17cba2cf6b50a0f41dca56
 │                        │      │                   8c0c73dd55fe 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -539,8 +539,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:2fce8c9532bc6a4dc2261358a0989177dd488c515d917eec2d60
 │                        │      │                   f38057fc9179 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -717,7 +717,7 @@
 │                        ├ [9]  ╭ VulnerabilityID : CVE-2026-97044 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
-│                        │      │                  GO-2026-7039
+│                        │      │                  GO-2026-7051
 │                        │      ├ PkgID           : stdlib@v1.27.4 
 │                        │      ├ PkgName         : stdlib 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.4 
@@ -1543,8 +1543,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:02682b83419bff89ffe874b904272697719abe0dee5bde92f57d
 │                        │      │                   2f7beaaca658 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -1592,7 +1592,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [1]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -1618,8 +1618,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:bcdbfc9bddef72fbbbdcdcc961b44cde16ab56548010eba87cb7
 │                        │      │                   495dad10cb2f 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -1691,8 +1691,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:b5d070e4b69d05110abf5a586e2f795e80aeb82cf80f47b7ab8f
 │                        │      │                   1d105b75c13e 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -1761,8 +1761,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:e8e89b633af7ae669bb24d0afb4fc3471b682c72825fd4e28ad3
 │                        │      │                   988a55cd1c1b 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -1810,7 +1810,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [4]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -1836,8 +1836,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:0aa379ebdeccbdb611b68f4e68352023887145b0c31ef15ded94
 │                        │      │                   4c252cfab646 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -1909,8 +1909,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:e36a9686ecb684b8d178400e8b5d5f409a411828452d76cca981
 │                        │      │                   1f7adc7f9ef3 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -1932,7 +1932,7 @@
 │                        │      ├ Severity        : MEDIUM 
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
-│                        │      │                  CWE-407
+│                        │      │                  CWE-200
 │                        │      │                  CWE-532
 │                        │      ├ VendorSeverity   ─ ghsa: 2 
 │                        │      ├ CVSS             ─ ghsa ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/V
@@ -1980,8 +1980,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:e72352a124fb57779d7ed789c5337c413b101f2c1441fa613aec
 │                        │      │                   543124d24188 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -2029,7 +2029,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [7]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -2056,8 +2056,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:b1f2c1ed37013b56a60f25e4215417f782fff96b4b25d931c035
 │                        │      │                   9021ca69c93d 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -2130,8 +2130,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:6cd564c46ca41a27b672f90527eac266aa11d00a9e33bd198b11
 │                        │      │                   9f8c4bd3a640 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -2201,8 +2201,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:eb70c5c6f93c4c040acc8df21783acffe411489b4b16451fabe3
 │                        │      │                   ba276cc5b3a6 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -2250,7 +2250,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [10] ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -2277,8 +2277,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:6b3c99520633ce8c860fc34029cab55788a3658df3770a971a58
 │                        │      │                   1600e02e4800 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -2351,8 +2351,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:297cc7e427e950766cbb1707dc6da8e32d86ab1c0ed356159fbb
 │                        │      │                   89640792ae0f 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -2389,8 +2389,8 @@
 │                        │      │                  tag/exporters/otlp/otlplog/otlploggrpc/v0.24.0              
 │                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/
 │                        │      │                  tag/exporters/otlp/otlptrace/otlptracehttp/v1.48.0          
-│                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/
-│                        │      │                  tag/v1.48.0                                                 
+│                        │      │                  https://github.com/open-telemetry/opentelemetry-go/commit/27
+│                        │      │                  3e786fe2aae64cda7146a280a780677d53fb46                      
 │                        │      │                  https://github.com/open-telemetry/opentelemetry-go/security/
 │                        │      │                  advisories/GHSA-g3pw-h497-xqr9                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162195            
@@ -2420,8 +2420,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:58917b2a561a5b20f1256026d7e503a280b71c3e3dd235b78ab5
 │                        │      │                   accf2e731d03 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -2494,8 +2494,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:dab84f0c2002dbe919df75fd60a2caecee53eba67bb144215346
 │                        │      │                   4118b8b650ce 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -2543,7 +2543,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [14] ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -2570,8 +2570,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:b941f11570e3e691cbba45654f6584749965aa2be2fda404360d
 │                        │      │                   519ade0e7666 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -2644,8 +2644,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:4076a047eef593b46da4111f7d97758adecbba19cfa3c054baae
 │                        │      │                   39cc68d6ad5f 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -2715,8 +2715,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:9c555ee5ca973199219b29de82e5a1b95f548875a0418b8fd2de
 │                        │      │                   d2bcc47503ae 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -2764,7 +2764,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [17] ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -2791,8 +2791,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:1e930cd3db0806ce6fd38c01241f92105d01f6c943792dfe5315
 │                        │      │                   ebef004abce9 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -2865,8 +2865,8 @@
 │                               │                          ecosystem%3Ago 
 │                               ├ Fingerprint     : sha256:6d897e0dc7deb5ca2c944380bc754e1fca8a63b3518782134dc5
 │                               │                   5c508d9ccf75 
-│                               ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                               │                   disclose credentials in application logs 
+│                               ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                               │                    From 0.34. ... 
 │                               ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                               │                    From 0.34.0 until 1.48.0, malformed
 │                               │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -2939,8 +2939,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:4f874006756bf19303e835c44a76c461beab515a18d0c89c3490
 │                        │      │                   8b7c523d106a 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -3013,8 +3013,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:810796caad164052a69bf043ae61e3a788dfb4dc2b45ad5f2db5
 │                        │      │                   ade372f99427 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -3062,7 +3062,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -3089,8 +3089,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:87766136be63fe7bf3683f59e67159e15dec21664f2a881e3ae2
 │                        │      │                   d3d61c42c6f4 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -3163,8 +3163,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:6c06efbdcb755c9462f786e385051b6dd40ec43bee9579c1fe9f
 │                        │      │                   2f7615b8a952 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -3724,7 +3724,7 @@
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
 │                               │                  https://bugzilla.redhat.com/2571443                          
@@ -3763,7 +3763,7 @@
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+│                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
 │                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                               │                  https://go.dev/cl/862185                                     
 │                               │                  https://go.dev/issue/82563                                   
@@ -4147,8 +4147,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:a49898e2b67d21e4ce40b449c58e4845c4d23e2a1786790b288b
 │                        │      │                   078109abb597 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -4221,8 +4221,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:2050ae5a5db4cd5ee7fd312a8d785ad7a84cb0794618b53359ab
 │                        │      │                   681dad678caf 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -4270,7 +4270,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -4297,8 +4297,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:f2e7e1faa40658c1963303a4d527020df33e65d88d76ec1c4fd8
 │                        │      │                   76b6e98d834c 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -4371,8 +4371,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:396e39997afafd81c72f51e32cbba1296ba9d33319e685609d30
 │                        │      │                   5cbd6506c575 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -4909,8 +4909,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:a3361aa525740c65a7bee7aca98b4e8cf65549f39a24fd1de5cf
 │                        │      │                   eab07b60266a 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -4983,8 +4983,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:541b96fd2dca609e3843be6dd93fe42d75d8925ce7ca452e33e5
 │                        │      │                   bd16afdd3c1f 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -5015,23 +5015,24 @@
 │                        │      │                         ╰ V40Score : 6.9 
 │                        │      ├ References                                                                   
 │                        │      │                  ────────────────────────────────────────────────────────────
-│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047              
-│                        │      │                  https://github.com/golang/go/issues/82948                   
-│                        │      │                  https://github.com/golang/net/commit/b0d03812f6bfadbe84b1390
-│                        │      │                  4075ed846bc851f4d%20%28v0.64.0%29                           
-│                        │      │                  https://go.dev/cl/862201                                    
+│                        │      │                  https://github.com/open-telemetry/opentelemetry-go          
+│                        │      │                  https://github.com/open-telemetry/opentelemetry-go/commit/46
+│                        │      │                  cb0502fa0e4f7f3ace44d9f6bea9f0f24b402c                      
+│                        │      │                  https://github.com/open-telemetry/opentelemetry-go/issues/87
+│                        │      │                  81                                                          
+│                        │      │                  https://github.com/open-telemetry/opentelemetry-go/pull/9632
 │                        │      │                                                                              
-│                        │      │                  https://go.dev/cl/868107                                    
-│                        │      │                                                                              
-│                        │      │                  https://go.dev/cl/868481                                    
-│                        │      │                                                                              
+│                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/
+│                        │      │                  tag/exporters/otlp/otlplog/otlploggrpc/v0.24.0              
+│                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/
+│                        │      │                  tag/exporters/otlp/otlptrace/otlptracehttp/v1.48.0          
 │                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/
 │                        │      │                  tag/v1.48.0                                                 
 │                        │      │                  https://github.com/open-telemetry/opentelemetry-go/security/
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -5058,8 +5059,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:12bd4a2e6852209acba72e8484cbbbbe9a6615e509aac2a41150
 │                        │      │                   d115adecb32c 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -5132,8 +5133,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:49d96f4c4a92ebc147829a9ce0a0661b5153610e064f429aa09e
 │                        │      │                   4c32c1c90e0e 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -5497,9 +5498,9 @@
 │                        │      │                    and/or memory consumption disproportionate to the input
 │                        │      │                   size. 
 │                        │      ├ Severity        : HIGH 
-│                        │      ├ CweIDs                  
-│                        │      │                  ───────
-│                        │      │                  CWE-405
+│                        │      ├ CweIDs           ...
+│                        │      │                  ...
+│                        │      │                  ...
 │                        │      ├ VendorSeverity   ╭ bitnami    : 3 
 │                        │      │                  ╰ oracle-oval: 3 
 │                        │      ├ CVSS             ─ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
@@ -5693,7 +5694,7 @@
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
 │                               │                  https://bugzilla.redhat.com/2571443                          
@@ -5732,7 +5733,7 @@
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+│                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
 │                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                               │                  https://go.dev/cl/862185                                     
 │                               │                  https://go.dev/issue/82563                                   
@@ -5773,8 +5774,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:d58a72bca46df35c4f0372dcd2210850195d80fb42f6cbe0c593
 │                        │      │                   a556ab409fd1 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -5847,8 +5848,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:dedcb49063cc5abb74bc441b8df1930330a6aa4f64d5fc909d3e
 │                        │      │                   51c8842ea70e 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -5896,7 +5897,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -5923,8 +5924,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:f4ba0b6e6fdbc6b47a146a44f3c01c83ba664684e756da7ca450
 │                        │      │                   b5658a1c2ac1 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -5997,8 +5998,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:97728a282ab121774a02e4722fe520bf09c210263d0544d93d37
 │                        │      │                   8e64c6f062d6 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -6584,7 +6585,7 @@
 │                        │      │                            ╰ V3Score : 3.7 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://go.dev/cl/865664                                 
+│                        │      │                  https://bugzilla.redhat.com/2571452                      
 │                        │      │                  https://go.dev/cl/865947                                 
 │                        │      │                  https://go.dev/cl/867325                                 
 │                        │      │                  https://go.dev/issue/83349                               
@@ -6696,10 +6697,10 @@
 │                               │                   handler reads the request body concurrently with writing
 │                               │                   the response header. 
 │                               ├ Severity        : MEDIUM 
-│                               ├ CweIDs                       
-│                               │                  ────────────
-│                               │                  GO-2026-7039
-│                               │                  CWE-820     
+│                               ├ CweIDs                  
+│                               │                  ───────
+│                               │                  CWE-362
+│                               │                  CWE-820
 │                               ├ VendorSeverity   ╭ alma       : 2 
 │                               │                  ├ amazon     : 3 
 │                               │                  ├ bitnami    : 2 
@@ -6716,7 +6717,7 @@
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
 │                               │                  https://bugzilla.redhat.com/2571443                          
@@ -6755,7 +6756,7 @@
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+│                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
 │                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                               │                  https://go.dev/cl/862185                                     
 │                               │                  https://go.dev/issue/82563                                   
@@ -6795,8 +6796,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:d0dc4c0bfcc63c9d71d4bc562f0feb35b3cd5c9176dce79175ec
 │                        │      │                   da6c1cd6cefb 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -6869,8 +6870,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:0fe803529db4e841bda02a2f53380a026ccff92d52539064a398
 │                        │      │                   0d9d7eb52ad8 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -6918,7 +6919,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -6945,8 +6946,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:64d61cb619d41c3bb0d3ed4afd8b5b3f60282dc45eebf649a40a
 │                        │      │                   12d4c41fbdd5 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -7019,8 +7020,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:3469c51ce477bf0466e3c1021e69d545dd1aff3b71b7269b100b
 │                        │      │                   7a20abb56f5a 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -7580,7 +7581,7 @@
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
 │                               │                  https://bugzilla.redhat.com/2571443                          
@@ -7619,7 +7620,7 @@
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+│                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
 │                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                               │                  https://go.dev/cl/862185                                     
 │                               │                  https://go.dev/issue/82563                                   
@@ -7660,8 +7661,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:7ea913d761f6a6d7ab7affcf870eead0b16e1d40048de740f768
 │                        │      │                   af3c1341eff9 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -7709,7 +7710,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [1]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -7735,8 +7736,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:998a07d03cc846bb3ebf1879f23fb6a80c7352fd8f674fea5315
 │                        │      │                   b8c0d5f17a29 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -7808,8 +7809,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:2433bcfd102aefe4018bd51eb509b2beef18743c5b5ae7436465
 │                        │      │                   4ab70ce9b239 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -7878,8 +7879,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:456b41515119ade423a6b98f07ebf69c963b5c7c9ab6422739c1
 │                        │      │                   621186258146 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -7927,7 +7928,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [4]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -7953,8 +7954,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:6546d2d0b8647dd7dd80fd2d8a8ac951f216f03e8f393e67bba3
 │                        │      │                   4eff2af8ef19 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -8026,8 +8027,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:0807e123c64cc52d2605622975de874ac6e1bbe86b9a9fe20b27
 │                        │      │                   90584d6add8a 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -8097,8 +8098,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:168f5065ccf3c88539bba694bf552b1762a7f598da911b4c655f
 │                        │      │                   699d4dbd1fc7 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -8146,7 +8147,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [7]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -8173,8 +8174,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:44ecc4be81f91352446bd57ecce5b7cb7e07e009582fe0c6db97
 │                        │      │                   fda5d7b3d6bf 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -8247,8 +8248,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:d21a5a0a2bd0933c0f9d975b8e4db58e9f56990b2946f6fb6235
 │                        │      │                   b681e969120d 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -8318,8 +8319,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:61d5115c60d30f14ff9de03e65fdb0c3ad10a047cd286f8f8c83
 │                        │      │                   526d01af4a60 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -8367,7 +8368,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [10] ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -8394,8 +8395,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:6b62b74850342e5a4d0a3ebb02a17b759822435c8a6f90903d80
 │                        │      │                   6e3b1855d9a4 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -8468,8 +8469,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:a9cd746675b61b56f04bd5bd380f080c75b37b001ad89db5774e
 │                        │      │                   803314be3519 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -8516,7 +8517,7 @@
 │                        ├ [12] ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
-│                        │      │                  GHSA-g3pw-h497-xqr9
+│                        │      │                  GHSA-49pp-h3pg-v763
 │                        │      ├ PkgID           : go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.47.0 
 │                        │      ├ PkgName         : go.opentelemetry.io/otel/exporters/otlp/otlptrace 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/o
@@ -8537,8 +8538,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:c656ff2cb0e68da85ac0b67288c1c64461783688709843082978
 │                        │      │                   32d7a2cbe180 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -8611,8 +8612,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:6c1cd16251a74f285b81f9c38bd2dfe0e9e7a5a959ec6f28451a
 │                        │      │                   d3e5de6ea9db 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -8660,7 +8661,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [14] ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -8687,8 +8688,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:b720fb85a51a39f9b3b1ebd7266c7f2f9ba002b9629bde849b93
 │                        │      │                   bdd6034b1b23 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -8761,8 +8762,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:e571685f8f9773363136305bb30303f495cea300349e938bf4fd
 │                        │      │                   fb03bcd76d35 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -8832,8 +8833,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:70d5ba1b7fd77d1c7d056549290fee8d432873f963e3f77e416e
 │                        │      │                   ec5b94103096 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -8881,7 +8882,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [17] ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -8908,8 +8909,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:68a9e1ef92a2a091c6b2441341d9c6d5724c12bed02c7b97bb42
 │                        │      │                   f95520887214 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -8982,8 +8983,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:1f5eae1b5d79caa5fd8104553e8fa3c011c97c01c5a3a8905175
 │                        │      │                   819b6264fcc1 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -9221,7 +9222,7 @@
 │                        ├ [22] ╭ VulnerabilityID : CVE-2026-97048 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
-│                        │      │                  GO-2026-7037
+│                        │      │                  CWE-1325    
 │                        │      ├ PkgID           : stdlib@v1.27.3 
 │                        │      ├ PkgName         : stdlib 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
@@ -9543,7 +9544,7 @@
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
 │                               │                  https://bugzilla.redhat.com/2571443                          
@@ -9582,7 +9583,7 @@
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+│                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
 │                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                               │                  https://go.dev/cl/862185                                     
 │                               │                  https://go.dev/issue/82563                                   
@@ -9622,8 +9623,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:7519c662244acfc40ffa1714293f7eebed9b31e46e0f73021366
 │                        │      │                   0036cea165b3 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -9696,8 +9697,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:897c79a8f167d20321ac397f8c65553f6fc12df4b9e564a77885
 │                        │      │                   cd9add8c6f18 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -9745,7 +9746,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -9772,8 +9773,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:359567707e06eaa7a63423836b8e9bf01e4da71fe4941a8e5a03
 │                        │      │                   5cfce7c50823 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -9846,8 +9847,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:186c5511e2e69480aafa21d57fdd1a8a95bf8eae2749d122a614
 │                        │      │                   a1d6da6f1a35 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -10407,7 +10408,7 @@
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
 │                               │                  https://bugzilla.redhat.com/2571443                          
@@ -10446,7 +10447,7 @@
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+│                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
 │                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                               │                  https://go.dev/cl/862185                                     
 │                               │                  https://go.dev/issue/82563                                   
@@ -10486,8 +10487,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:d507904685d1c2fed5a58a5bda4b00feaa5709da8a3504739b05
 │                        │      │                   0e5b127e9478 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -10560,8 +10561,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:2f46eb1154ff215694da6bda6f488b877525a06a06b983330004
 │                        │      │                   dc2358805734 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -10609,7 +10610,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -10636,8 +10637,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:28240b481acaeb37e71b3aae2f6dd1c59452865e0439b0bc9c33
 │                        │      │                   e616639f7cac 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -10710,8 +10711,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:816eb1434f2cc7326b32faba2100f58f604c098c72376ea07bde
 │                        │      │                   2f2b79362741 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -11271,7 +11272,7 @@
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
 │                               │                  https://bugzilla.redhat.com/2571443                          
@@ -11310,7 +11311,7 @@
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+│                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
 │                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                               │                  https://go.dev/cl/862185                                     
 │                               │                  https://go.dev/issue/82563                                   
@@ -11351,8 +11352,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:bf55261e3f318d1f2126e929d9709bae85bddce04d78d0428c00
 │                        │      │                   7db995ea0924 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -11425,8 +11426,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:f255bfe735bfff82e9ef9bb5669ebd1b00fb3f7686b124f3e42d
 │                        │      │                   e9111ed6662a 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -11474,7 +11475,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -11501,8 +11502,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:ab8bd7b105c0997e861273551c8d4f0f06e90343fd9ff13d565b
 │                        │      │                   66765dcce8da 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -11575,8 +11576,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:d7f4144eae551a0cb8f03a42bc5c79b2833fb5d2915a3845e84d
 │                        │      │                   196aef60ef66 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -12079,7 +12080,7 @@
 │                        │      │                                                                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047             
 │                        │      │                                                                              
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                        
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-121178.html       
 │                        │      │                                                                              
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97047             
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
@@ -12136,7 +12137,7 @@
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
 │                               │                  https://bugzilla.redhat.com/2571443                          
@@ -12175,7 +12176,7 @@
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+│                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
 │                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                               │                  https://go.dev/cl/862185                                     
 │                               │                  https://go.dev/issue/82563                                   
@@ -12216,8 +12217,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:ff368a52c0e7acf4a77cc99b17ba6685e57674a967719f756fb6
 │                        │      │                   6725811a2d48 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -12290,8 +12291,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:2cfcc9847138a86d61521c3437a97b5a62f46ec8a0518cb9c6bc
 │                        │      │                   f0c3c30b1079 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -12339,7 +12340,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -12366,8 +12367,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:cb6b8ca6c7b5f7635c697d6d06883d916f38111bc6f132a5e1bc
 │                        │      │                   59e9eabb12cc 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -12440,8 +12441,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:348e1b1000af0cbcc6d7a1c1d46418acf4af2a0c992af64541c9
 │                        │      │                   db8ae09f08b8 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -12717,7 +12718,7 @@
 │                        │      │                            ╰ V3Score : 7.5 
 │                        │      ├ References                                                                
 │                        │      │                  ─────────────────────────────────────────────────────────
-│                        │      │                  https://go.dev/cl/870223                                 
+│                        │      │                  GHSA-49pp-h3pg-v763                                      
 │                        │      │                  https://go.dev/issue/83243                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
@@ -13001,7 +13002,7 @@
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
 │                               │                  https://bugzilla.redhat.com/2571443                          
@@ -13040,7 +13041,7 @@
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+│                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
 │                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                               │                  https://go.dev/cl/862185                                     
 │                               │                  https://go.dev/issue/82563                                   
@@ -13081,8 +13082,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:30bf6e541d2f69be1b1a4250c6029b9d347aae5920a5b85b08cf
 │                        │      │                   5ed4979be04f 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -13155,8 +13156,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:ba844096fb08c04bd82d7bf7f525e72d325e0cacc3d0712d728a
 │                        │      │                   36b81bf96009 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -13204,7 +13205,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -13231,8 +13232,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:c0bce18ee741833888ac487d39b73800c57cdac9ffcc00600286
 │                        │      │                   c00b48affa06 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -13305,8 +13306,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:eb2da95ea29cd749ef19ad674093c2e8afe4187635465b987b8c
 │                        │      │                   15249f2bf7e7 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -13866,7 +13867,7 @@
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
 │                               │                  https://bugzilla.redhat.com/2571443                          
@@ -13905,7 +13906,7 @@
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+│                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
 │                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                               │                  https://go.dev/cl/862185                                     
 │                               │                  https://go.dev/issue/82563                                   
@@ -14081,8 +14082,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:184db72683cbbc6ecae3e80e5d7e3a4ac3102d42d0d4cee42c56
 │                        │      │                   6e9a7afd0502 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -14155,8 +14156,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:84ea9f4eecc50f2c4f55a48f696978911501bf577efce30b9a93
 │                        │      │                   895ae8b0b855 
-│                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-│                        │      │                   throttle can block exports 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to 1 ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
 │                        │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -14204,7 +14205,7 @@
 │                        │      │                  advisories/GHSA-fjhj-hvgg-j937                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
 │                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-│                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+│                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
 │                        ├ [4]  ╭ VulnerabilityID : CVE-2026-162188 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
@@ -14231,8 +14232,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:700a7b875d00bd37950f8eacde134b665d1a2b9bdca71722e1c1
 │                        │      │                   64703472c6b1 
-│                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-│                        │      │                   unrelated spans in an OTLP export batch 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    Prior to s ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    Prior to stable exporter version 1.48.0 and log exporter
 │                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -14305,8 +14306,8 @@
 │                        │      │                          ecosystem%3Ago 
 │                        │      ├ Fingerprint     : sha256:b515411446d91219ba9477d3b7a01e62cedbf9097acb7cfc64c4
 │                        │      │                   39f1d9b637dd 
-│                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-│                        │      │                   disclose credentials in application logs 
+│                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+│                        │      │                    From 0.34. ... 
 │                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
 │                        │      │                    From 0.34.0 until 1.48.0, malformed
 │                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -14866,7 +14867,7 @@
 │                               ├ References                                                                    
 │                               │                  ─────────────────────────────────────────────────────────────
 │                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-│                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+│                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
 │                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
 │                               │                  https://bugzilla.redhat.com/2571442                          
 │                               │                  https://bugzilla.redhat.com/2571443                          
@@ -14905,7 +14906,7 @@
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
 │                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-│                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+│                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
 │                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                               │                  https://go.dev/cl/862185                                     
 │                               │                  https://go.dev/issue/82563                                   
@@ -14945,8 +14946,8 @@
                          │      │                          ecosystem%3Ago 
                          │      ├ Fingerprint     : sha256:2e8fbc4b63ae1f1394e1798073b694bce1e02730a5caccf8f51e
                          │      │                   11813bce3dfd 
-                         │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-                         │      │                   unrelated spans in an OTLP export batch 
+                         │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                         │      │                    Prior to s ... 
                          │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
                          │      │                    Prior to stable exporter version 1.48.0 and log exporter
                          │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -15019,8 +15020,8 @@
                          │      │                          ecosystem%3Ago 
                          │      ├ Fingerprint     : sha256:1e2dfa091b6249661f1ead7e7ed13ca29a4af84bf4a10d0db3d2
                          │      │                   40a03bfa47db 
-                         │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-                         │      │                   throttle can block exports 
+                         │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                         │      │                    Prior to 1 ... 
                          │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
                          │      │                    Prior to 1.48.0, the shared OTLP retry loop generated from
                          │      │                    internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -15068,7 +15069,7 @@
                          │      │                  advisories/GHSA-fjhj-hvgg-j937                              
                          │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
                          │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-                         │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+                         │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
                          ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
                          │      ├ VendorIDs                           
                          │      │                  ───────────────────
@@ -15095,8 +15096,8 @@
                          │      │                          ecosystem%3Ago 
                          │      ├ Fingerprint     : sha256:ab08d948e3d9de53280767fb585cb63b7b8600943569bdf61b7d
                          │      │                   21b05df40f36 
-                         │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-                         │      │                   unrelated spans in an OTLP export batch 
+                         │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                         │      │                    Prior to s ... 
                          │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
                          │      │                    Prior to stable exporter version 1.48.0 and log exporter
                          │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -15169,8 +15170,8 @@
                          │      │                          ecosystem%3Ago 
                          │      ├ Fingerprint     : sha256:ae5ede66345b0c0c16cae5f38b6a24f9a4cb866803f9b5e0a6e6
                          │      │                   6369ceeb287f 
-                         │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-                         │      │                   disclose credentials in application logs 
+                         │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                         │      │                    From 0.34. ... 
                          │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
                          │      │                    From 0.34.0 until 1.48.0, malformed
                          │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -15557,7 +15558,7 @@
                          ├ [10] ╭ VulnerabilityID : CVE-2026-97053 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
-                         │      │                  CWE-923     
+                         │      │                  GO-2026-7049
                          │      ├ PkgID           : stdlib@v1.27.3 
                          │      ├ PkgName         : stdlib 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 
@@ -15730,7 +15731,7 @@
                                 ├ References                                                                    
                                 │                  ─────────────────────────────────────────────────────────────
                                 │                  https://access.redhat.com/errata/RHSA-2026:102586            
-                                │                  https://access.redhat.com/errata/RHSA-2026:102587            
+                                │                  https://access.redhat.com/errata/RHSA-2026:102592            
                                 │                  https://access.redhat.com/security/cve/CVE-2026-97054        
                                 │                  https://bugzilla.redhat.com/2571442                          
                                 │                  https://bugzilla.redhat.com/2571443                          
@@ -15769,7 +15770,7 @@
                                 │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
                                 │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
                                 │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-                                │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+                                │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
                                 │                  https://errata.rockylinux.org/RLSA-2026:102586               
                                 │                  https://go.dev/cl/862185                                     
                                 │                  https://go.dev/issue/82563                                   
